@@ -1,0 +1,19 @@
+Doggerland — credits for third-party material
+
+Style and engine: Lemo-Opuscar "3D Map Explainer" style (github.com/lemomo-ai/lemo-opuscar); post.js copied from the style's demo.
+three.js r170 (MIT), served from the library.
+
+Elevation and bathymetry: AWS Terrain Tiles / Mapzen terrain (terrarium encoding), which combines SRTM, GMTED2010, ETOPO1,
+GEBCO and other public sources. Free to use with attribution; see https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+Voice-over: ElevenLabs text-to-speech, model eleven_multilingual_v2, voice ID CwhRBWXzGAHq8TQ4Fs17 (the user's chosen voice;
+use is subject to the user's ElevenLabs plan and terms).
+
+Script: written for the channel to vidIQ's script guidance; length checked with vidIQ.
+
+Music: original score (music/score.py), performed with samples from
+  - VCSL: harp, glockenspiel, vibraphone — CC0 1.0
+  - VSCO 2 Community Edition: horn, cellos, violas, violins, contrabass, pizzicato and spiccato strings — CC0 1.0
+
+Font: Barlow Condensed (Jeremy Tribby), SIL Open Font License 1.1 (fonts/OFL.txt).
+Facts and the sea-level curve: see FACTS.md.

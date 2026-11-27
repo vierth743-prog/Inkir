@@ -1,0 +1,6 @@
+out/
+raw/
+assets/height.bin
+voice/*.wav
+music/score.wav
+fonts/*.ttf

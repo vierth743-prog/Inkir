@@ -1,0 +1,277 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Doggerland</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<style>
+@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-Regular.ttf);font-weight:400}
+@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-Medium.ttf);font-weight:500}
+@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-SemiBold.ttf);font-weight:600}
+html,body{margin:0;background:#05080c;overflow:hidden}
+canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+</style></head>
+<body>
+<script type="module">
+// "Doggerland" — 3D Map Explainer style, vertical 1080×1920, 24 fps. One timeline (see TREATMENT.md).
+// The terrain is real elevation/bathymetry; the sea surface is the only thing that moves.
+import * as THREE from 'three';
+import { makePost } from './post.js';
+import { clamp, lerp, seg, ss, eio, eo, monotone, track, mulberry, env } from '/core/lib.js';
+
+const Wd = 1080, Ht = 1920, Q = new URLSearchParams(location.search);
+const DUR = 51.5;
+const J = u => fetch(u).then(r => r.json()), B = u => fetch(u).then(r => r.arrayBuffer());
+const [meta, hraw, LINES, DURS] = await Promise.all([J('assets/meta.json'), B('assets/height.bin'), J('lines.json'), J('voice/dur.json')]);
+const hbuf = new Float32Array(hraw);
+const { GW, GH, km_px, width_km: WK, height_km: HK } = meta;
+const [MX0, MY0] = meta.merc;
+const EX = 10, D2R = Math.PI / 180;
+function merc(lon, lat) { const n = 2 ** meta.z * 256; return [(lon + 180) / 360 * n, (1 - Math.asinh(Math.tan(lat * D2R)) / Math.PI) / 2 * n]; }
+function xz(lon, lat) { const [mx, my] = merc(lon, lat); return [(mx - MX0) * km_px - WK / 2, (my - MY0) * km_px - HK / 2]; }
+function hAt(X, Z) {
+  const gx = (X + WK / 2) / WK * (GW - 1), gz = (Z + HK / 2) / HK * (GH - 1);
+  const x0 = Math.max(0, Math.min(GW - 2, Math.floor(gx))), z0 = Math.max(0, Math.min(GH - 2, Math.floor(gz))), fx = clamp(gx - x0), fz = clamp(gz - z0);
+  const a = hbuf[z0 * GW + x0], b = hbuf[z0 * GW + x0 + 1], c = hbuf[(z0 + 1) * GW + x0], d = hbuf[(z0 + 1) * GW + x0 + 1];
+  return (a * (1 - fx) + b * fx) * (1 - fz) + (c * (1 - fx) + d * fx) * fz;
+}
+
+// ---------- timeline ----------
+const VO = { L01: .8, L02: 8.1, L03: 16.7, L04: 24.9, L05: 30.2, L06: 39.4, L07: 43.6 };
+const SEA = monotone([[0, 0], [15.8, 0], [19.6, -60], [24.6, -60], [30, -24], [33.5, -20], [38.6, -18], [42.6, 0]]);
+const YRS = [[0, 0], [-4, 7000], [-15, 8000], [-18, 8200], [-30, 9000], [-45, 10000], [-60, 11500]];
+function yearsAgo(s) { if (s > -.5) return 0; for (let i = 1; i < YRS.length; i++) if (s >= YRS[i][0]) { const k = (s - YRS[i - 1][0]) / (YRS[i][0] - YRS[i - 1][0]); return lerp(YRS[i - 1][1], YRS[i][1], k); } return 11500; }
+const T_SLIDE = 33.4, STOREGGA = [5.0, 63.0], COLINDA = [2.05, 53.15], DOGGER = [2.2, 54.75];
+// camera: target lon, lat, distance (km, log-interpolated), pitch°, heading°
+const CK = [
+  [0, [2.05, 53.15, 260, 32, -8]], [8, [2.05, 53.15, 205, 36, 4]], [15.6, [2.1, 53.2, 180, 40, 14]],
+  [21, [2.8, 54.6, 1150, 58, 4]], [25, [3.0, 54.8, 1350, 62, 0]], [30, [3.0, 55.0, 1400, 62, 0]],
+  [32.6, [4.0, 59.4, 1500, 58, 0]], [34.2, [4.0, 59.3, 1500, 58, 0]], [38.6, [2.8, 55.2, 1450, 60, 0]],
+  [39.3, [2.4, 54.8, 1300, 60, 0]], [42.8, [2.2, 54.6, 820, 55, 0]], [43.6, [2.2, 54.3, 720, 50, 0]], [DUR, [2.35, 53.6, 380, 36, -6]],
+];
+const camT = track(CK.map(([t, v]) => [t, [v[0], v[1], Math.log(v[2]), v[3], v[4]]]));
+
+// ---------- renderer ----------
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(Wd, Ht);
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.15;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const HAZE = new THREE.Color(0x1a2530);
+scene.background = HAZE.clone();
+const camera = new THREE.PerspectiveCamera(46, Wd / Ht, 1, 9000);
+
+// height texture (half float, linear filterable)
+const half = new Uint16Array(GW * GH); for (let i = 0; i < GW * GH; i++) half[i] = THREE.DataUtils.toHalfFloat(hbuf[i]);
+const hTex = new THREE.DataTexture(half, GW, GH, THREE.RedFormat, THREE.HalfFloatType);
+hTex.magFilter = hTex.minFilter = THREE.LinearFilter; hTex.needsUpdate = true;
+
+const U = {
+  hTex: { value: hTex }, sea: { value: 0 }, EX: { value: EX }, texel: { value: new THREE.Vector2(1 / GW, 1 / GH) }, kmpx: { value: km_px },
+  sun: { value: new THREE.Vector3(-.74, .36, -.34).normalize() }, glow: { value: 0 }, haze: { value: HAZE }, camPos: { value: new THREE.Vector3() },
+  rings: { value: [new THREE.Vector4(), new THREE.Vector4(), new THREE.Vector4()] },
+};
+const VS = `
+uniform sampler2D hTex; uniform float sea, EX; varying vec2 vUv; varying float vH; varying vec3 vW;
+void main(){
+  vUv = vec2(uv.x, 1. - uv.y);
+  float h = texture2D(hTex, vUv).r; vH = h;
+  vec3 p = position; p.y = max(h, sea) * EX / 1000.;
+  vec4 w = modelMatrix * vec4(p, 1.); vW = w.xyz;
+  gl_Position = projectionMatrix * viewMatrix * w;
+}`;
+const FS = `
+uniform sampler2D hTex; uniform float sea, EX, kmpx, glow; uniform vec2 texel; uniform vec3 sun, haze, camPos; uniform vec4 rings[3];
+varying vec2 vUv; varying float vH; varying vec3 vW;
+float H(vec2 o){ return max(texture2D(hTex, vUv + o*texel).r, sea); }
+void main(){
+  float h = vH, e = h - sea;
+  float dx = (H(vec2(1.,0.)) - H(vec2(-1.,0.))) * EX / 1000. / (2.*kmpx);
+  float dz = (H(vec2(0.,1.)) - H(vec2(0.,-1.))) * EX / 1000. / (2.*kmpx);
+  vec3 n = normalize(vec3(-dx, 1., -dz));
+  vec3 col;
+  if (e >= 0.) {
+    vec3 low = vec3(.30,.36,.20), mid = vec3(.44,.37,.25), hi = vec3(.55,.52,.47), shore = vec3(.58,.52,.37);
+    col = mix(low, mid, smoothstep(60., 400., e));
+    col = mix(col, hi, smoothstep(700., 1500., e));
+    // former sea floor reads a touch paler (sediment), the fringe at the waterline sandy
+    if (h < 0.) col = mix(col, vec3(.40,.42,.27), .45);
+    col = mix(shore, col, smoothstep(0., 6., e));
+    float L = max(dot(n, sun), 0.);
+    col *= (.24 + .82 * L + .10 * n.y) * .85;
+  } else {
+    float d = -e;
+    vec3 teal = vec3(.045,.20,.22), midc = vec3(.018,.075,.12), deep = vec3(.008,.028,.06);
+    col = mix(teal, midc, smoothstep(0., 45., d));
+    col = mix(col, deep, smoothstep(60., 350., d));
+    // tsunami rings (amber, additive, only on water)
+    for (int i = 0; i < 3; i++) { vec4 r = rings[i]; if (r.w > 0.) { float q = abs(length(vW.xz - r.xy) - r.z); col += vec3(1.,.62,.22) * r.w * .7 * exp(-q*q/(2.*3.5*3.5)); } }
+  }
+  // the shoreline: a constant-width amber line where water meets ground
+  float fw = max(fwidth(h), .02), ln = 1. - smoothstep(fw*.6, fw*1.8, abs(h - sea));
+  col += vec3(1.,.64,.24) * ln * glow * .85;
+  // haze with distance
+  float dist = length(vW - camPos);
+  col = mix(col, haze, clamp((dist - 600.) / 2600., 0., .75));
+  gl_FragColor = vec4(col, 1.);
+}`;
+const mat = new THREE.ShaderMaterial({ uniforms: U, vertexShader: VS, fragmentShader: FS, extensions: { derivatives: true } });
+const geom = new THREE.PlaneGeometry(WK, HK, 620, 1000); geom.rotateX(-Math.PI / 2);
+scene.add(new THREE.Mesh(geom, mat));
+
+const post = makePost(renderer, scene, camera, Wd, Ht, { ssaa: 1, ao: false });
+post.dof.maxCoc = 4; post.bloom.strength = .42; post.bloom.radius = .5; post.bloom.threshold = .9;
+const VU = post.vig.uniforms; VU.amt.value = .38; VU.warm.value = .2; VU.sat.value = .95; VU.contrast.value = .1;
+
+// ---------- overlay ----------
+const oc = document.createElement('canvas'); oc.width = Wd; oc.height = Ht; document.body.appendChild(oc);
+const g = oc.getContext('2d');
+await Promise.all(['400 40px Barlow', '500 40px Barlow', '600 40px Barlow'].map(s => document.fonts.load(s)));
+const v3 = new THREE.Vector3();
+function scr(lon, lat, yKm = null) { const [X, Z] = xz(lon, lat); const y = yKm ?? Math.max(hAt(X, Z), U.sea.value) * EX / 1000; v3.set(X, y, Z).project(camera); return [(v3.x + 1) / 2 * Wd, (1 - v3.y) / 2 * Ht, v3.z]; }
+const AMBER = '#FFA63D', AMBERC = '#FFC36B', SEAT = '#BCDBE6', WARM = '#F4E6CF';
+function label(txt, lon, lat, o = {}) {
+  const a = o.a ?? 1; if (a <= 0) return; const [x, y, z] = scr(lon, lat); if (z > 1 || x < -200 || x > Wd + 200) return;
+  g.save(); g.globalAlpha = a; g.font = `${o.w || 600} ${o.size || 34}px Barlow`; g.letterSpacing = (o.ls ?? .3) * (o.size || 34) + 'px';
+  g.fillStyle = o.color || WARM; g.textAlign = 'center'; g.textBaseline = 'middle';
+  if (o.shadow !== false) { g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 8; }
+  g.fillText(txt, x, y + (o.dy || 0)); g.restore();
+}
+function glowDot(x, y, r, a, col = '255,180,90') { const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, `rgba(255,240,215,${a})`); gr.addColorStop(.25, `rgba(${col},${a * .8})`); gr.addColorStop(1, `rgba(${col},0)`); g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); }
+function wrap(str, maxW) { const ws = str.split(' '), out = []; let cur = ''; for (const w of ws) { const t = cur ? cur + ' ' + w : w; if (g.measureText(t).width > maxW && cur) { out.push(cur); cur = w; } else cur = t; } if (cur) out.push(cur); return out; }
+function subs() {
+  const ids = Object.keys(VO);
+  return ids.map((id, i) => { const t0 = VO[id]; let t1 = Math.max(t0 + DURS[id] + .6, t0 + 1.8); const nx = ids[i + 1]; if (nx) t1 = Math.min(t1, VO[nx] - .08); return { t0, t1, text: LINES.find(l => l.id === id).sub }; });
+}
+const SUBS = subs();
+const TX = [];
+function shelf(t) {
+  for (const s of SUBS) {
+    const a = Math.min(seg(t, s.t0, s.t0 + .25), 1 - seg(t, s.t1, s.t1 + .25)); if (a <= 0) continue;
+    g.save(); g.font = '500 46px Barlow'; g.letterSpacing = '0px';
+    const ls = wrap(s.text, 860), y0 = 1500 - ls.length * 58;
+    const gr = g.createLinearGradient(0, y0 - 60, 0, 1620); gr.addColorStop(0, 'rgba(5,10,16,0)'); gr.addColorStop(.35, `rgba(5,10,16,${.55 * a})`); gr.addColorStop(1, `rgba(5,10,16,${.6 * a})`);
+    g.fillStyle = gr; g.fillRect(0, y0 - 60, Wd, Ht - y0 + 60);
+    g.globalAlpha = a; g.fillStyle = AMBER; g.fillRect(64, y0 - 6, 5, ls.length * 58 + 4);
+    g.fillStyle = '#F6EEE0'; g.textBaseline = 'top'; ls.forEach((l, i) => g.fillText(l, 92, y0 + i * 58));
+    TX.push({ id: 'sub' + s.t0, text: s.text, x0: 92, y0, x1: 980, y1: y0 + ls.length * 58 });
+    g.restore();
+  }
+}
+function readout(t, sea) {
+  const a = env(t, 15.2, 43.6, .5, .6); if (a <= 0) return;
+  g.save(); { const gr = g.createLinearGradient(0, 0, 0, 420); gr.addColorStop(0, `rgba(5,10,16,${.6 * a})`); gr.addColorStop(.7, `rgba(5,10,16,${.35 * a})`); gr.addColorStop(1, 'rgba(5,10,16,0)'); g.fillStyle = gr; g.fillRect(0, 0, Wd, 420); }
+  g.globalAlpha = a; g.textBaseline = 'alphabetic';
+  g.font = '600 22px Barlow'; g.letterSpacing = '6px'; g.fillStyle = '#D9E6EE'; g.fillText('SEA LEVEL VS TODAY', 70, 150);
+  g.font = '600 104px Barlow'; g.letterSpacing = '0px'; g.fillStyle = AMBERC;
+  const s = Math.round(sea); g.fillText((s < 0 ? '−' : '') + Math.abs(s), 66, 255); const w = g.measureText((s < 0 ? '−' : '') + Math.abs(s)).width;
+  g.font = '600 46px Barlow'; g.fillText('m', 76 + w, 255);
+  const y = yearsAgo(sea); g.font = '500 34px Barlow'; g.letterSpacing = '2px'; g.fillStyle = '#F6EEE0';
+  g.fillText(y < 100 ? 'TODAY' : `≈ ${(Math.round(y / 100) * 100).toLocaleString('en-US')} YEARS AGO`, 70, 304);
+  g.font = '400 19px Barlow'; g.letterSpacing = '1.5px'; g.fillStyle = 'rgba(217,230,238,.75)';
+  g.fillText('GLOBAL MEAN, APPROXIMATE · APPLIED TO TODAY’S SEA FLOOR', 70, 336);
+  g.restore();
+}
+function sources(t) {
+  const a = env(t, 1.0, DUR - 3.6, .6, .6); if (a <= 0) return;
+  g.save(); g.globalAlpha = a * .8; g.font = '400 18px Barlow'; g.letterSpacing = '1.5px'; g.fillStyle = '#D9E6EE'; g.textAlign = 'right';
+  g.fillText('ELEVATION: AWS TERRAIN TILES (SRTM · ETOPO1 · GEBCO) · VERTICAL ×10', Wd - 40, 1660);
+  g.fillText('PAST SHORELINES APPROXIMATE', Wd - 40, 1684); g.restore();
+}
+// find points on the southern sea floor (schematic)
+const FINDS = (() => { const r = mulberry(31), out = []; let k = 0; while (out.length < 46 && k < 5000) { k++; const lon = .2 + r() * 6.2, lat = 52.6 + r() * 3.0; const [X, Z] = xz(lon, lat), h = hAt(X, Z); if (h < -12 && h > -55) out.push([lon, lat, out.length]); } return out; })();
+const T_FIND0 = 44.4, T_FIND1 = 47.6;
+
+function overlay(t, sea) {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, Wd, Ht); TX.length = 0;
+  // pin: Colinda 1931
+  const ap = env(t, .6, 16.0, .4, .6);
+  if (ap > 0) {
+    const [x, y] = scr(...COLINDA);
+    const pulse = (t - .6) % 2.2 / 2.2; g.save(); g.globalAlpha = ap;
+    g.strokeStyle = `rgba(255,195,107,${1 - pulse})`; g.lineWidth = 2.5; g.beginPath(); g.ellipse(x, y, 12 + 60 * pulse, (12 + 60 * pulse) * .5, 0, 0, Math.PI * 2); g.stroke();
+    glowDot(x, y, 26, 1);
+    const lx = x + 40, ly = y - 230, k = eo(seg(t, 1.2, 2.0));
+    g.strokeStyle = 'rgba(246,238,224,.9)'; g.lineWidth = 2; g.beginPath(); g.moveTo(x, y - 10); g.lineTo(lerp(x, lx, k), lerp(y - 10, ly, k)); g.stroke();
+    if (k >= 1) {
+      const a2 = seg(t, 2.0, 2.5); g.globalAlpha = ap * a2;
+      g.font = '600 50px Barlow'; g.letterSpacing = '6px'; g.fillStyle = WARM; g.fillText('COLINDA · 1931', lx + 12, ly - 8);
+      g.font = '500 28px Barlow'; g.letterSpacing = '2px'; g.fillStyle = SEAT; g.fillText('LEMAN & OWER BANKS, NORTH SEA', lx + 14, ly + 30);
+      const a3 = seg(t, 9.0, 9.6); g.globalAlpha = ap * a3; g.fillStyle = AMBERC; g.fillText('ANTLER POINT · STONE AGE', lx + 14, ly + 66);
+      TX.push({ id: 'pin', text: 'COLINDA · 1931 LEMAN & OWER BANKS', x0: lx, y0: ly - 50, x1: lx + 420, y1: ly + 40 });
+    }
+    g.restore();
+  }
+  // names
+  const today = clamp(1 + sea / 6);
+  label('NORTH SEA', 3.2, 57.2, { color: SEAT, size: 34, w: 500, a: env(t, 16.5, 47.6, .6, .5) * today * clamp((t > 43 ? 1 : 0) + (t < 20 ? 1 : 0)) });
+  label('BRITAIN', -0.7, 53.3, { size: 36, a: env(t, 18.5, 43.2, .6, .6) });
+  label('NORWAY', 8.6, 61.2, { size: 34, a: env(t, 30.5, 38.8, .6, .6) });
+  label('MAINLAND EUROPE', 5.4, 52.5, { size: 32, a: env(t, 19.5, 30.0, .6, .6) });
+  label('DOGGERLAND', 3.6, 54.1, { color: AMBERC, size: 56, ls: .35, a: env(t, 18.8, 30.2, .8, .8) });
+  label('DOGGER BANK', DOGGER[0], DOGGER[1], { color: AMBERC, size: 34, dy: -40, a: env(t, 39.6, 42.6, .5, .6) });
+  label('BRITAIN — AN ISLAND', -0.5, 53.2, { size: 38, a: env(t, 41.3, 43.6, .5, .5) });
+  // Storegga
+  if (t > 32.6 && t < 39) {
+    const [x, y] = scr(...STOREGGA); const a = env(t, 32.8, 38.9, .4, .5), fl = Math.exp(-Math.max(0, t - T_SLIDE) * 2.2) * (t >= T_SLIDE ? 1 : 0);
+    g.save(); g.globalAlpha = a; glowDot(x, y, 22 + 140 * fl, .9);
+    g.font = '600 38px Barlow'; g.letterSpacing = '5px'; g.fillStyle = WARM; g.textAlign = 'center'; g.fillText('STOREGGA SLIDE', x, y - 64);
+    g.font = '500 26px Barlow'; g.letterSpacing = '2px'; g.fillStyle = AMBERC; g.fillText('≈ 8,200 YEARS AGO', x, y - 30);
+    TX.push({ id: 'storegga', text: 'STOREGGA SLIDE ≈ 8,200 YEARS AGO', x0: x - 160, y0: y - 100, x1: x + 160, y1: y - 20 });
+    g.restore();
+  }
+  // finds
+  const af = env(t, T_FIND0 - .2, DUR, .3, .1);
+  if (af > 0) {
+    for (const [lon, lat, i] of FINDS) { const ti = T_FIND0 + (T_FIND1 - T_FIND0) * i / FINDS.length; const k = seg(t, ti, ti + .25); if (k <= 0) continue; const [x, y, z] = scr(lon, lat); if (z > 1) continue; glowDot(x, y, 14 + 18 * Math.exp(-(t - ti) * 4), af * k); }
+    g.save(); g.globalAlpha = af * seg(t, 45.6, 46.2); g.font = '500 26px Barlow'; g.letterSpacing = '3px'; g.fillStyle = SEAT; g.textAlign = 'center';
+    g.fillText('FINDS RAISED BY FISHING NETS · SCHEMATIC', Wd / 2, 1170); g.restore();
+  }
+  // title
+  const at = seg(t, 47.8, 48.6);
+  if (at > 0) {
+    g.save(); g.globalAlpha = at; g.textAlign = 'center'; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 12;
+    g.font = '600 132px Barlow'; g.letterSpacing = '22px'; g.fillStyle = WARM; g.fillText('DOGGERLAND', Wd / 2 + 11, 330);
+    g.font = '500 38px Barlow'; g.letterSpacing = '8px'; g.fillStyle = SEAT; g.fillText('THE LAND UNDER THE NORTH SEA', Wd / 2 + 4, 395);
+    TX.push({ id: 'title', text: 'DOGGERLAND THE LAND UNDER THE NORTH SEA', x0: 80, y0: 220, x1: 1000, y1: 410 });
+    g.restore();
+  }
+  readout(t, sea);
+  sources(t);
+  if (!Q.has('nosubs')) shelf(t);
+}
+
+// ---------- frame ----------
+function frame(t) {
+  const sea = SEA(t); U.sea.value = sea;
+  U.glow.value = env(t, 15.6, 43.2, .6, .8) * .9 + .0;
+  const [lon, lat, ld, pitch, head] = camT(t), dist = Math.exp(ld);
+  const [TXk, TZk] = xz(lon, lat), ty = Math.max(hAt(TXk, TZk), sea) * EX / 1000;
+  const p = pitch * D2R, hd = head * D2R, fx = Math.sin(hd), fz = -Math.cos(hd);
+  camera.position.set(TXk - fx * dist * Math.cos(p), ty + dist * Math.sin(p), TZk - fz * dist * Math.cos(p));
+  camera.up.set(0, 1, 0); camera.lookAt(TXk, ty, TZk); camera.near = Math.max(1, dist * .05); camera.far = dist * 6 + 2000; camera.updateProjectionMatrix();
+  U.camPos.value.copy(camera.position);
+  // tsunami rings
+  const [SX, SZ] = xz(...STOREGGA);
+  for (let i = 0; i < 3; i++) { const dt = t - T_SLIDE - i * .35; const R = dt * 230; const a = dt > 0 && dt < 6 ? clamp(dt * 3) * (1 - clamp((R - 700) / 500)) * .9 : 0; U.rings.value[i].set(SX, SZ, R, a); }
+  post.dof.focus = dist; post.dof.aper = dist * 2.5;
+  post.composer.render();
+  overlay(t, sea);
+}
+window.render = t => frame(t);
+window.TEXTS = t => { window.render(t); return TX.map(o => ({ ...o })); };
+window.DUR = DUR;
+window.SUBS = SUBS;
+window.EV = (() => {
+  const ev = [{ t: 0, type: 'seabed', d: DUR }];
+  for (const [id, t] of Object.entries(VO)) ev.push({ t, type: 'vo', id });
+  ev.push({ t: .6, type: 'tick' }, { t: 2.0, type: 'tick' }, { t: 9.0, type: 'tick' });
+  ev.push({ t: 15.8, type: 'drain', d: 3.8 }, { t: 16.0, type: 'whoosh', d: 1.2 }, { t: 16.2, type: 'air', d: 14 });
+  ev.push({ t: 24.6, type: 'rise', d: 5.4 }, { t: 30.0, type: 'whoosh', d: 1.4 });
+  ev.push({ t: T_SLIDE - .3, type: 'tear', d: 1.2 }, { t: T_SLIDE, type: 'thump' }, { t: T_SLIDE + .2, type: 'surge', d: 5.0 });
+  ev.push({ t: 38.6, type: 'rise', d: 4.0 }, { t: 42.6, type: 'wash', d: 8.9 });
+  FINDS.forEach(([, , i]) => { if (i % 2 === 0) ev.push({ t: T_FIND0 + (T_FIND1 - T_FIND0) * i / FINDS.length, type: 'ping', v: .5 + .5 * (i / FINDS.length) }); });
+  return ev.sort((a, b) => a.t - b.t);
+})();
+window.render(0);
+window.READY = true;
+</script>
+</body></html>
