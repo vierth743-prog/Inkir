@@ -1,0 +1,19 @@
+The City With No Kings — credits for third-party material
+
+Style and engine: Lemo-Opuscar "Blueprint" style (github.com/lemomo-ai/lemo-opuscar). paper.js and draw.js are copied
+from styles/blueprint/demo with small changes (vertical frame, lights-off pass); foley functions in mix.py are adapted
+from the same demo. See the library's LICENSE and LICENSES/ for their terms.
+
+Voice-over: ElevenLabs text-to-speech, model eleven_multilingual_v2, voice ID CwhRBWXzGAHq8TQ4Fs17 (the user's chosen voice;
+use is subject to the user's ElevenLabs plan and terms).
+
+Script: written for the channel to vidIQ's script guidance; topic chosen from vidIQ outlier research.
+
+Music: original score (music/score.py), performed with samples from
+  - VCSL (Versilian Community Sample Library): harpsichord — CC0 1.0
+  - VSCO 2 Community Edition: bassoon, cellos, violas, violins, pizzicato strings — CC0 1.0
+
+Fonts (SIL Open Font License 1.1, fonts/OFL.txt): Architects Daughter (Kimberly Geswein), B612 / B612 Mono (Airbus / PolarSys).
+
+Facts: see FACTS.md. Inscription signs on screen are invented generic marks, not real Indus signs.
+The "Priest-King" drawing is a schematic, not a copy of any photograph.

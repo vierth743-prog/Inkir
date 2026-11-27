@@ -1,0 +1,13 @@
+import { W, H, inkC, fxC, ovC, ov } from './draw.js';
+import { makePaper } from './paper.js';
+import { renderFilm, DUR, EV, setLines, subs } from './film.js';
+const out = document.getElementById('c');
+const comp = makePaper(out, W, H);
+const Q = new URLSearchParams(location.search);
+await Promise.all(['400 40px Architects', '400 40px B612', '700 40px B612', '400 40px B612Mono'].map(s => document.fonts.load(s)));
+const lines = await (await fetch('lines.json')).json();
+const durs = await (await fetch('voice/dur.json')).json();
+setLines(lines, durs);
+window.render = t => { const o = renderFilm(t, { nosub: Q.has('nosub') }); comp(inkC, fxC, ovC, o); };
+window.DUR = DUR; window.EV = EV; window.SUBS = subs();
+window.READY = true;
