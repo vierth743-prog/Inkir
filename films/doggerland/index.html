@@ -38,7 +38,7 @@ function hAt(X, Z) {
 const VO = { L01: .8, L02: 8.1, L03: 16.7, L04: 24.9, L05: 30.2, L06: 39.4, L07: 43.6 };
 const SEA = monotone([[0, 0], [15.8, 0], [19.6, -60], [24.6, -60], [30, -24], [33.5, -20], [38.6, -18], [42.6, 0]]);
 const YRS = [[0, 0], [-4, 7000], [-15, 8000], [-18, 8200], [-30, 9000], [-45, 10000], [-60, 11500]];
-function yearsAgo(s) { if (s > -.5) return 0; for (let i = 1; i < YRS.length; i++) if (s >= YRS[i][0]) { const k = (s - YRS[i - 1][0]) / (YRS[i][0] - YRS[i - 1][0]); return lerp(YRS[i - 1][1], YRS[i][1], k); } return 11500; }
+function yearsAgo(s) { if (s > -.5) return 0; if (s > -4) return 7000; for (let i = 1; i < YRS.length; i++) if (s >= YRS[i][0]) { const k = (s - YRS[i - 1][0]) / (YRS[i][0] - YRS[i - 1][0]); return lerp(YRS[i - 1][1], YRS[i][1], k); } return 11500; }
 const T_SLIDE = 33.4, STOREGGA = [5.0, 63.0], COLINDA = [2.05, 53.15], DOGGER = [2.2, 54.75];
 // camera: target lon, lat, distance (km, log-interpolated), pitch°, heading°
 const CK = [
@@ -203,16 +203,16 @@ function overlay(t, sea) {
   // names
   const today = clamp(1 + sea / 6);
   label('NORTH SEA', 3.2, 57.2, { color: SEAT, size: 34, w: 500, a: env(t, 16.5, 47.6, .6, .5) * today * clamp((t > 43 ? 1 : 0) + (t < 20 ? 1 : 0)) });
-  label('BRITAIN', -0.7, 53.3, { size: 36, a: env(t, 18.5, 43.2, .6, .6) });
+  label('BRITAIN', -0.7, 53.3, { size: 36, a: env(t, 18.5, 41.2, .6, .5) });
   label('NORWAY', 8.6, 61.2, { size: 34, a: env(t, 30.5, 38.8, .6, .6) });
-  label('MAINLAND EUROPE', 5.4, 52.5, { size: 32, a: env(t, 19.5, 30.0, .6, .6) });
+  label('MAINLAND EUROPE', 5.6, 53.35, { size: 32, a: env(t, 19.5, 30.0, .6, .6) });
   label('DOGGERLAND', 3.6, 54.1, { color: AMBERC, size: 56, ls: .35, a: env(t, 18.8, 30.2, .8, .8) });
   label('DOGGER BANK', DOGGER[0], DOGGER[1], { color: AMBERC, size: 34, dy: -40, a: env(t, 39.6, 42.6, .5, .6) });
-  label('BRITAIN — AN ISLAND', -0.5, 53.2, { size: 38, a: env(t, 41.3, 43.6, .5, .5) });
+  label('BRITAIN — AN ISLAND', 0.9, 53.75, { size: 36, ls: .2, a: env(t, 41.3, 43.6, .5, .5) });
   // Storegga
   if (t > 32.6 && t < 39) {
     const [x, y] = scr(...STOREGGA); const a = env(t, 32.8, 38.9, .4, .5), fl = Math.exp(-Math.max(0, t - T_SLIDE) * 2.2) * (t >= T_SLIDE ? 1 : 0);
-    g.save(); g.globalAlpha = a; glowDot(x, y, 22 + 140 * fl, .9);
+    g.save(); g.globalAlpha = a; glowDot(x, y, 22 + 80 * fl, .9);
     g.font = '600 38px Barlow'; g.letterSpacing = '5px'; g.fillStyle = WARM; g.textAlign = 'center'; g.fillText('STOREGGA SLIDE', x, y - 64);
     g.font = '500 26px Barlow'; g.letterSpacing = '2px'; g.fillStyle = AMBERC; g.fillText('≈ 8,200 YEARS AGO', x, y - 30);
     TX.push({ id: 'storegga', text: 'STOREGGA SLIDE ≈ 8,200 YEARS AGO', x0: x - 160, y0: y - 100, x1: x + 160, y1: y - 20 });
