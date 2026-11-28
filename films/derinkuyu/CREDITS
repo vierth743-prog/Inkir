@@ -1,0 +1,17 @@
+Derinkuyu — credits for third-party material
+
+Style and engine: Lemo-Opuscar "Line-Art Cutaway" style (github.com/lemomo-ai/lemo-opuscar, styles/hardcore-info); the edge-tracing
+and accumulation shaders, paper, label and dimension-line drawing in main.js are adapted from the style's demo. three.js r170 (MIT).
+
+Voice-over: ElevenLabs text-to-speech, model eleven_multilingual_v2, voice ID CwhRBWXzGAHq8TQ4Fs17 (the user's chosen voice;
+use is subject to the user's ElevenLabs plan and terms).
+
+Script: written for the channel to vidIQ's script guidance; topic from vidIQ outlier research; length checked with vidIQ.
+
+Music: original score (music/score.py), performed with samples from
+  - VCSL: harp, glockenspiel, vibraphone — CC0 1.0
+  - VSCO 2 Community Edition: violins, violas, cellos — CC0 1.0
+  - Karoryfer (Sneakybass): jazz bass — CC0 1.0
+
+Fonts: IBM Plex Sans and IBM Plex Mono (IBM), SIL Open Font License 1.1 (fonts/OFL-*.txt).
+Facts: see FACTS.md. The model is schematic.
