@@ -325,7 +325,7 @@ function overlay(t, c) {
     wipeText(c, 'STILL A REFUGE', 78, 360, seg(t, K.dates[0] + 2.8, K.dates[0] + 3.3), `400 24px ${MONO}`, GRAPH, 2, dout);
     wipeText(c, 'INTO THE EARLY 1900s', 72, 426, seg(t, K.dates[0] + 3.0, K.dates[0] + 3.7), `600 52px ${SANS}`, INK, 1, dout);
   }
-  if (t >= K.title) { c.save(); c.globalAlpha = .92 * seg(t, K.title, K.title + .4); c.fillStyle = PAPER; c.fillRect(70, 1280, 940, 336); c.restore(); titleBlock(c, seg(t, K.title, K.title + 2.4), 90, 1300); }
+  if (t >= K.title) { c.save(); c.globalAlpha = .92 * seg(t, K.title, K.title + .4); c.fillStyle = PAPER; c.fillRect(70, 1280, 940, 336); c.restore(); titleBlock(c, 1.5 * seg(t, K.title, K.title + 1.7), 90, 1300); }
   // footnote
   const fa = seg(t, 15, 15.6) * (1 - seg(t, 51.4, 51.8));
   if (fa > 0) { c.save(); c.globalAlpha = fa; c.font = `400 18px ${MONO}`; c.letterSpacing = '2px'; c.fillStyle = FAINT; c.fillText('SCHEMATIC SECTION · NOT A SURVEY · ROOM LAYOUT ILLUSTRATIVE', 60, 1660); c.restore(); }
@@ -351,8 +351,9 @@ function buildEV() {
   for (let i = 0; i < 5; i++) ev.push({ t: K.title + .4 + i * .35, type: 'tick', v: .6 });
   return ev.sort((a, b) => a.t - b.t);
 }
-window.DUR = FILM; window.SUBS = SUBS;
-window.TEXTS = t => { CAPTURE = []; setScene(t); camAt(t); ov.clearRect(0, 0, PX, PY); overlay(t, ov); const r = CAPTURE; CAPTURE = null; return r; };
-window.render = t => frameAt(t);
+const FROM = +(Q.get('from') || 0);
+window.DUR = FILM - FROM; window.SUBS = SUBS;
+window.TEXTS = t => { t += FROM; CAPTURE = []; setScene(t); camAt(t); ov.clearRect(0, 0, PX, PY); overlay(t, ov); const r = CAPTURE; CAPTURE = null; return r; };
+window.render = t => frameAt(t + FROM);
 await Promise.all([`600 20px "Plex Sans"`, `400 20px "Plex Sans"`, `400 20px "Plex Mono"`, `500 20px "Plex Mono"`].map(f => document.fonts.load(f)));
 window.EV = buildEV(); window.render(0); window.READY = true;
