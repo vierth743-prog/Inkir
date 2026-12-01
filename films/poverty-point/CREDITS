@@ -1,0 +1,18 @@
+Poverty Point — credits for third-party material
+
+Style: Lemo-Opuscar "LiDAR Survey" (github.com/lemomo-ai/lemo-opuscar); tools/fetch_ept.py and tools/load.py copied from the
+style's demo; post.js from the 3D Map Explainer demo. three.js r170 (MIT).
+
+Lidar: U.S. Geological Survey, 3D Elevation Program, project LA_NortheastDOTD_2_2017, via the USGS public Entwine Point Tiles
+(s3-us-west-2.amazonaws.com/usgs-lidar-public). Public domain (USGS).
+
+Voice-over: ElevenLabs text-to-speech, model eleven_multilingual_v2, voice ID CwhRBWXzGAHq8TQ4Fs17 (the user's chosen voice;
+use is subject to the user's ElevenLabs plan and terms).
+
+Script, title and tags: vidIQ (outlier research, script guidance, length check, title generation and scoring, keyword research).
+
+Music: original score (music/score.py): synthesis in numpy plus samples from VCSL (marimba, vibraphone) and
+VSCO 2 Community Edition (violins, violas, cellos), all CC0 1.0.
+
+Fonts: Barlow Condensed (Jeremy Tribby) and IBM Plex Mono (IBM), SIL Open Font License 1.1 (fonts/OFL-*.txt).
+Facts: see FACTS.md.

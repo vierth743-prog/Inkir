@@ -1,0 +1,214 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Poverty Point</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<style>
+@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-Light.ttf);font-weight:300}
+@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-Regular.ttf);font-weight:400}
+@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-Medium.ttf);font-weight:500}
+@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Plex;src:url(fonts/IBMPlexMono-Regular.ttf);font-weight:400}
+html,body{margin:0;background:#05080A;overflow:hidden}
+canvas{position:absolute;left:0;top:0;width:1080px;height:1920px}
+</style></head>
+<body>
+<script type="module">
+// "Poverty Point" — LiDAR Survey style, vertical 1080×1920, 24 fps (TREATMENT.md).
+// Real USGS 3DEP returns (public domain); the surface is the bare-earth model from class-2 returns, micro relief ×4 for display.
+import * as THREE from 'three';
+import { makePost } from './post.js';
+import { clamp, lerp, seg, ss, eio, eo, track, env } from '/core/lib.js';
+const Wd = 1080, Ht = 1920, Q = new URLSearchParams(location.search), FROM = +(Q.get('from') || 0);
+const DUR = 55.5, ZREF = 29.5;
+const J = u => fetch(u).then(r => r.json()), B = u => fetch(u).then(r => r.arrayBuffer());
+const [F, pbuf, gbuf, LINES, DURS] = await Promise.all([J('assets/facts.json'), B('assets/points.bin'), B('assets/ground.bin'), J('lines.json'), J('voice/dur.json')]);
+const VO = { L01: .8, L02: 9.0, L03: 15.0, L04: 21.7, L05: 25.6, L06: 32.9, L07: 38.0, L08: 45.9, L09: 49.3 };
+const SUBS = Object.keys(VO).map((id, i, ids) => { const t0 = VO[id]; let t1 = Math.max(t0 + DURS[id] + .6, t0 + 1.8); if (ids[i + 1]) t1 = Math.min(t1, VO[ids[i + 1]] - .08); return { t0, t1, text: LINES.find(l => l.id === id).sub }; });
+const { SXY, OZ, SZ, X0, Y0 } = F.quant, MA = F.moundA, C0 = F.centre;
+const w3 = (x, y, z) => new THREE.Vector3(x, (z - ZREF), -y);    // local metres → three (x east, y up, z south)
+
+// ---------- renderer ----------
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(Wd, Ht); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = .82;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x05080a);
+const camera = new THREE.PerspectiveCamera(48, Wd / Ht, 2, 20000);
+const U = { uFront: { value: 9999 }, uCut: { value: 999 }, uCond: { value: -9999 }, uRidge: { value: 0 }, uSec: { value: 0 }, uSecX: { value: MA.y }, uGhost: { value: 0 }, uPix: { value: 1000 }, uCam: { value: new THREE.Vector3() }, uSurf: { value: 0 } };
+
+// ---------- points ----------
+const N = new Uint32Array(pbuf, 0, 1)[0];
+const q = new Uint16Array(pbuf, 4, N * 3), o1 = 4 + N * 6;
+const hagB = new Uint8Array(pbuf, o1, N), clsB = new Uint8Array(pbuf, o1 + N, N), itB = new Uint8Array(pbuf, o1 + 2 * N, N), sdB = new Uint8Array(pbuf, o1 + 3 * N, N);
+const pos = new Float32Array(N * 3), at4 = new Float32Array(N * 4);
+for (let i = 0; i < N; i++) {
+  const x = X0 + q[i * 3] * SXY, y = Y0 + q[i * 3 + 1] * SXY, z = OZ + q[i * 3 + 2] * SZ;
+  pos[i * 3] = x; pos[i * 3 + 1] = z - ZREF; pos[i * 3 + 2] = -y;
+  at4[i * 4] = hagB[i] / 6; at4[i * 4 + 1] = clsB[i]; at4[i * 4 + 2] = itB[i] / 255; at4[i * 4 + 3] = sdB[i] / 255;
+}
+const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(pos, 3)); pg.setAttribute('a', new THREE.BufferAttribute(at4, 4));
+const pmat = new THREE.ShaderMaterial({ uniforms: U, transparent: false, depthTest: true, depthWrite: true,
+  vertexShader: `uniform float uFront, uCut, uCond, uPix, uGhost; attribute vec4 a; varying vec3 vC; varying float vA;
+  void main(){
+    float hag = a.x, cls = a.y, it = a.z, sd = a.w;
+    vec3 p = position; float north = -p.z;
+    float shown = step(uFront, north);                                   // scan front paints from the north down
+    float lift = cls > .5 && cls < 1.5 ? smoothstep(uCut, uCut + 1.5, hag) : 0.;   // canopy peel: returns above the plane lift and fade
+    float cond = cls < .5 ? 1. - smoothstep(uCond - 30., uCond, p.x) : 0.;    // ground returns give way to the surface behind the front
+    vA = shown * (1. - lift) * (1. - cond);
+    if (uGhost > 0. && cls > .5 && cls < 1.5 && hag > 1.5) vA = max(vA, uGhost * .9);
+    p.y += lift * (8. + 30. * sd);
+    vec3 g = vec3(.784,.702,.549);
+    vec3 v1 = vec3(.122,.247,.208), v2 = vec3(.361,.604,.478), v3 = vec3(.886,.953,.863);
+    vec3 cv = hag < 12. ? mix(v1, v2, hag / 12.) : mix(v2, v3, clamp((hag - 12.) / 18., 0., 1.));
+    vC = (cls < .5 ? g : (cls > 1.5 ? vec3(.25,.33,.38) : cv)) * (.55 + .6 * it);
+    float fr = exp(-abs(north - uFront) / 14.) * step(uFront, north);
+    vC += vec3(.83,1.,.94) * fr * 1.2;
+    vec4 mv = modelViewMatrix * vec4(p, 1.);
+    gl_PointSize = vA < .02 ? 0. : max(1., .9 * uPix / -mv.z);
+    gl_Position = projectionMatrix * mv;
+  }`,
+  fragmentShader: `varying vec3 vC; varying float vA; void main(){ vec2 d = gl_PointCoord - .5; if (dot(d, d) > .25 || vA < .02) discard; gl_FragColor = vec4(vC * vA, 1.); }` });
+scene.add(new THREE.Points(pg, pmat));
+
+// ---------- surface ----------
+const [GW, GH] = new Uint32Array(gbuf, 0, 2), [GX0, GY0, GR, GOZ, GSZ] = new Float32Array(gbuf, 8, 5);
+let off = 28; const gz = new Uint16Array(gbuf, off, GW * GH); off += GW * GH * 2;
+const gn = new Int8Array(gbuf, off, GW * GH * 3); off += GW * GH * 3; const gl4 = new Uint8Array(gbuf, off, GW * GH * 4);
+const sp = new Float32Array(GW * GH * 3), sn = new Float32Array(GW * GH * 3), sl = new Float32Array(GW * GH * 4);
+for (let j = 0; j < GH; j++) for (let i = 0; i < GW; i++) { const k = j * GW + i; sp[k * 3] = GX0 + i * GR; sp[k * 3 + 1] = GOZ + gz[k] * GSZ - ZREF; sp[k * 3 + 2] = -(GY0 + j * GR);
+  sn[k * 3] = gn[k * 3] / 127; sn[k * 3 + 1] = gn[k * 3 + 1] / 127; sn[k * 3 + 2] = gn[k * 3 + 2] / 127; for (let c = 0; c < 4; c++) sl[k * 4 + c] = gl4[k * 4 + c] / 255; }
+const idx = new Uint32Array((GW - 1) * (GH - 1) * 6); let n = 0;
+for (let j = 0; j < GH - 1; j++) for (let i = 0; i < GW - 1; i++) { const a = j * GW + i, b = a + 1, c = a + GW, d = c + 1; idx[n++] = a; idx[n++] = c; idx[n++] = b; idx[n++] = b; idx[n++] = c; idx[n++] = d; }
+const sg = new THREE.BufferGeometry(); sg.setAttribute('position', new THREE.BufferAttribute(sp, 3)); sg.setAttribute('normal', new THREE.BufferAttribute(sn, 3)); sg.setAttribute('l', new THREE.BufferAttribute(sl, 4)); sg.setIndex(new THREE.BufferAttribute(idx, 1));
+const smat = new THREE.ShaderMaterial({ uniforms: U, side: THREE.DoubleSide,
+  vertexShader: `attribute vec4 l; varying vec4 vL; varying vec3 vN; varying vec3 vW; void main(){ vL = l; vN = normal; vW = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`,
+  fragmentShader: `uniform float uCond, uRidge, uSec, uSecX, uSurf; uniform vec3 uCam; varying vec4 vL; varying vec3 vN; varying vec3 vW;
+  void main(){
+    float vis = smoothstep(uCond, uCond - 30., vW.x) * uSurf; if (vis < .01) discard;
+    vec3 n = normalize(vN), L = normalize(vec3(-.62,.42,-.66));
+    float lam = max(dot(n, L), 0.), ao = vL.x;
+    vec3 col = vec3(.60,.56,.50) * (.14 + .9 * lam) * (.5 + .5 * ao);
+    float cr = vL.w - .5; col += vec3(.06) * clamp(cr * 3., 0., 1.);                 // crests lightened
+    float h = vW.y + 29.5; float ct = abs(fract(h / 1.0) - .5) / fwidth(h / 1.0); col *= 1. - .10 * (1. - clamp(ct, 0., 1.));   // 1 m contours
+    float rv = smoothstep(uRidge - .04, uRidge, vL.z) ; float rid = vL.y * (1. - rv);
+    col = mix(col, vec3(1.,.62,.18) * (.75 + .5 * lam), rid * .92);
+    float seam = exp(-abs(vW.x - uCond) / 6.) * uSurf; col += vec3(.83,1.,.94) * seam * .9;
+    float sd = abs(-vW.z - uSecX); float sl = 1. - smoothstep(fwidth(vW.z) * 1.2, fwidth(vW.z) * 2.6, sd); col = mix(col, vec3(1.,.70,.28) * 1.6, sl * uSec);
+    float dist = length(vW - uCam); col = mix(col, vec3(.02,.03,.04), clamp((dist - 1800.) / 3000., 0., .7));
+    gl_FragColor = vec4(col * vis + vec3(.02,.03,.035) * (1. - vis), 1.);
+  }` });
+smat.extensions = { derivatives: true };
+const surf = new THREE.Mesh(sg, smat); scene.add(surf);
+
+const post = makePost(renderer, scene, camera, Wd, Ht, { ssaa: 1, ao: false });
+post.dof.maxCoc = 0; post.bloom.strength = .5; post.bloom.radius = .4; post.bloom.threshold = .92;
+const VU = post.vig.uniforms; VU.amt.value = .45; VU.warm.value = 0; VU.sat.value = 1; VU.contrast.value = .05;
+
+// ---------- camera: [t, [target x, target y (local m), ln dist, heading° (0 = looking north), pitch°]] ----------
+const L_ = Math.log;
+const CAM = track([
+  [0, [170, -30, L_(2250), 0, 88]], [8.8, [170, -30, L_(2000), 0, 88]], [14.8, [190, -20, L_(1850), 4, 84]],
+  [21.5, [230, -40, L_(1350), 62, 38]], [25.4, [230, -40, L_(1300), 74, 36]], [32.2, [180, -40, L_(1280), 86, 36]],
+  [34.2, [-159, -75, L_(640), 8, 30]], [38.0, [-159, -78, L_(580), 4, 28]], [44.7, [-159, -80, L_(550), 0, 27]],
+  [46.0, [-60, -60, L_(900), 100, 40]], [51.5, [120, -40, L_(2300), 86, 72]], [DUR, [140, -40, L_(2450), 84, 80]],
+]);
+function camAt(t) {
+  const [tx, ty, ld, hd, pt] = CAM(t), d = Math.exp(ld), h = hd * Math.PI / 180, p = pt * Math.PI / 180;
+  const tgt = w3(tx, ty, ZREF + 2), fx = Math.sin(h), fz = -Math.cos(h);
+  camera.position.set(tgt.x - fx * d * Math.cos(p), tgt.y + d * Math.sin(p), tgt.z - fz * d * Math.cos(p));
+  camera.up.set(fx, 0, fz).multiplyScalar(Math.max(0, Math.cos(p) < .05 ? 1 : 0)).add(new THREE.Vector3(0, 1, 0)).normalize();
+  if (pt > 85) camera.up.set(fx, 0, fz); camera.lookAt(tgt);
+  camera.near = Math.max(2, d * .02); camera.far = d * 8 + 3000; camera.updateProjectionMatrix();
+  U.uPix.value = Ht / (2 * Math.tan(camera.fov * Math.PI / 360)); U.uCam.value.copy(camera.position);
+}
+
+// ---------- overlay ----------
+const oc = document.createElement('canvas'); oc.width = Wd; oc.height = Ht; document.body.appendChild(oc); const g = oc.getContext('2d');
+await Promise.all(['300 40px Barlow', '400 40px Barlow', '500 40px Barlow', '600 40px Barlow', '400 20px Plex'].map(s => document.fonts.load(s)));
+const AMB = '#FFB347', FRONT = '#D4FFF0', TXT = '#E8EDEA', DIM = 'rgba(200,215,210,.7)';
+const v = new THREE.Vector3(); function scr(x, y, z) { v.copy(w3(x, y, z)).project(camera); return [(v.x + 1) / 2 * Wd, (1 - v.y) / 2 * Ht, v.z]; }
+const TX = [];
+function txt(s, x, y, font, col, a = 1, align = 'left', ls = 0) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.font = font; g.fillStyle = col; g.textAlign = align; g.letterSpacing = ls + 'px'; g.fillText(s, x, y); g.restore(); TX.push({ id: s, text: s, x0: x - (align === 'center' ? 200 : 0), y0: y - 40, x1: x + 400, y1: y + 8 }); }
+function reading(t, t0, t1, label, num, unit, src, x, y, anchor) {
+  const a = env(t, t0, t1, .35, .4); if (a <= 0) return; const pop = 1 + .06 * Math.exp(-(t - t0) * 9);
+  if (anchor) { const [ax, ay, az] = anchor; if (az < 1) { g.save(); g.globalAlpha = a; g.strokeStyle = AMB; g.lineWidth = 1.6; g.beginPath(); g.moveTo(ax, ay); g.lineTo(x - 16, y - 40); g.stroke(); g.fillStyle = AMB; g.beginPath(); g.arc(ax, ay, 5, 0, 7); g.fill(); g.restore(); } }
+  x = 64; { g.save(); const gr = g.createLinearGradient(0, 0, 900, 0); gr.addColorStop(0, `rgba(5,8,10,${.7 * a})`); gr.addColorStop(1, 'rgba(5,8,10,0)'); g.fillStyle = gr; g.fillRect(0, y - 140, 900, 220); g.restore(); }
+  txt(label, x, y - 96, '500 30px Barlow', TXT, a, 'left', 3);
+  g.save(); g.globalAlpha = a; g.font = `300 ${Math.round(110 * pop)}px Barlow`; g.fillStyle = AMB; g.fillText(num, x - 4, y + 14); const w = g.measureText(num).width; g.font = '400 40px Barlow'; g.fillText(unit, x + w + 8, y + 10); g.restore();
+  if (src) txt(src, x, y + 50, '400 20px Plex', DIM, a, 'left', 1);
+}
+function instruments(t) {
+  const a = env(t, .4, DUR - 3.6, .5, .6); if (a <= 0) return;
+  const L = ['POVERTY POINT · LOUISIANA, USA', '32.636° N  91.410° W', 'USGS 3DEP LIDAR · 2017 · PUBLIC DOMAIN', `${F.points_shown.toLocaleString('en-US')} OF ${F.points_total.toLocaleString('en-US')} RETURNS SHOWN`, t > 11 ? 'SURFACE: BARE EARTH · RELIEF ×4' : (t > 9 ? 'CANOPY REMOVED BY HEIGHT' : 'ALL RETURNS · LEAF-OFF')];
+  g.save(); const gr = g.createLinearGradient(0, 0, 0, 330); gr.addColorStop(0, 'rgba(5,8,10,.75)'); gr.addColorStop(1, 'rgba(5,8,10,0)'); g.globalAlpha = a; g.fillStyle = gr; g.fillRect(0, 0, Wd, 330); g.restore();
+  L.forEach((s, i) => txt(s, 56, 92 + i * 34, i ? '400 21px Plex' : '600 30px Barlow', i ? DIM : TXT, a, 'left', i ? 1 : 4));
+}
+function wrap(s, w) { const ws = s.split(' '), out = []; let cur = ''; for (const x of ws) { const tt = cur ? cur + ' ' + x : x; if (g.measureText(tt).width > w && cur) { out.push(cur); cur = x; } else cur = tt; } if (cur) out.push(cur); return out; }
+function subtitles(t) {
+  if (Q.get('subs') === '0') return; const s = SUBS.find(s => t >= s.t0 && t < s.t1 + .2); if (!s) return;
+  const a = clamp(Math.min((t - s.t0) / .2, (s.t1 + .2 - t) / .2));
+  g.save(); g.font = '500 44px Barlow'; const ls = wrap(s.text, 900), h = ls.length * 54 + 30, y0 = 1560 - h;
+  const gr = g.createLinearGradient(40, 0, 1040, 0); gr.addColorStop(0, `rgba(5,8,10,${.8 * a})`); gr.addColorStop(1, 'rgba(5,8,10,0)'); g.fillStyle = gr; g.fillRect(40, y0, 1000, h);
+  g.globalAlpha = a; g.fillStyle = FRONT; g.fillRect(40, y0, 2, h); g.fillStyle = TXT; ls.forEach((l, i) => g.fillText(l, 64, y0 + 52 + i * 54)); g.restore();
+}
+function arrowWorld(t, t0, t1, ang, label, sub) {
+  const a = env(t, t0, t1, .4, .4); if (a <= 0) return; const k = eo(seg(t, t0, t0 + 1.2));
+  const r0 = 120, r1 = r0 + 1100 * k, c = [C0.x - 160, C0.y + 0];
+  const p0 = scr(c[0] + Math.cos(ang) * r0, c[1] + Math.sin(ang) * r0, ZREF + 4), p1 = scr(c[0] + Math.cos(ang) * r1, c[1] + Math.sin(ang) * r1, ZREF + 4);
+  g.save(); g.globalAlpha = a; g.strokeStyle = AMB; g.lineWidth = 3; g.setLineDash([16, 10]); g.beginPath(); g.moveTo(p0[0], p0[1]); g.lineTo(p1[0], p1[1]); g.stroke(); g.setLineDash([]);
+  const dx = p1[0] - p0[0], dy = p1[1] - p0[1], L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
+  g.fillStyle = AMB; g.beginPath(); g.moveTo(p1[0] + ux * 18, p1[1] + uy * 18); g.lineTo(p1[0] - uy * 10, p1[1] + ux * 10); g.lineTo(p1[0] + uy * 10, p1[1] - ux * 10); g.fill(); g.restore();
+  const lx = clamp(p1[0] + 20, 80, 700), ly = clamp(p1[1] + 10, 460, 1250);
+  txt(label, lx, ly, '600 40px Barlow', AMB, a * seg(t, t0 + .8, t0 + 1.2), 'left', 3); txt(sub, lx, ly + 34, '400 21px Plex', TXT, a * seg(t, t0 + 1, t0 + 1.4), 'left', 1);
+}
+function section(t) {
+  const a = env(t, 34.6, 44.6, .5, .5); if (a <= 0) return;
+  const P = F.profile, x0 = 300, y0 = 760, w = 640, h = 190, k = seg(t, 34.8, 36.4);
+  g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(5,8,10,.55)'; g.fillRect(x0 - 24, y0 - h - 40, w + 90, h + 90);
+  g.strokeStyle = 'rgba(212,255,240,.35)'; g.lineWidth = 1; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x0 + w, y0); g.stroke();
+  g.strokeStyle = AMB; g.lineWidth = 2.2; g.beginPath(); let first = true; const nmax = Math.floor(P.x.length * k);
+  for (let i = 0; i < nmax; i++) { if (P.z[i] == null) continue; const px = x0 + (P.x[i] + 200) / 400 * w, py = y0 - Math.max(0, P.z[i]) / 24 * h; first ? g.moveTo(px, py) : g.lineTo(px, py); first = false; } g.stroke();
+  g.font = '400 19px Plex'; g.fillStyle = DIM; g.fillText('SECTION W–E · LIDAR GROUND RETURNS ±3 m', x0, y0 + 30); g.fillText('0 m', x0 + w + 6, y0 + 6); g.fillText('20 m', x0 + w + 6, y0 - 20 / 24 * h + 6);
+  g.restore(); TX.push({ id: 'sec', text: 'SECTION W–E LIDAR GROUND RETURNS', x0, y0: y0 + 10, x1: x0 + w, y1: y0 + 34 });
+}
+function overlay(t) {
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, Wd, Ht); TX.length = 0;
+  instruments(t);
+  reading(t, 13.2, 14.8, 'CONCENTRIC RIDGES', '6', '', 'OUTERMOST ≈ 1.2 km ACROSS · UNESCO', 560, 520, scr(C0.x - 440, C0.y + 40, ZREF + 1));
+  reading(t, 15.6, 21.4, 'BUILT', '≈ 3,400', 'YEARS AGO', 'c. 1700–1100 BC · UNESCO', 520, 520, null);
+  reading(t, 22.0, 25.4, 'BUILDERS', 'HUNTERS', '& FISHERS', 'GATHERERS · NOT FARMERS', 470, 520, null);
+  arrowWorld(t, 25.9, 32.4, Math.PI / 2, 'COPPER', '← GREAT LAKES · NORTH');
+  arrowWorld(t, 28.2, 32.4, 0, 'SOAPSTONE', '← APPALACHIANS · EAST');
+  reading(t, 33.4, 38.0, 'MOUND A · HEIGHT', String(MA.height), 'm', 'MEASURED: TOP − BASE, LIDAR GROUND', 560, 380, scr(MA.x, MA.y, MA.top));
+  section(t);
+  const cu = seg(t, 38.6, 40.4);
+  if (t > 38.4 && t < 44.8) reading(t, 38.4, 44.6, 'BUILT IN AS LITTLE AS', String(Math.round(90 * eo(cu))), 'DAYS', 'SOIL STUDY ESTIMATE · ORTMANN & KIDDER 2013', 560, 380, null);
+  reading(t, 46.2, 49.2, 'UNESCO', 'WORLD', 'HERITAGE', 'INSCRIBED 2014', 520, 560, null);
+  const at = seg(t, 51.6, 52.4);
+  if (at > 0) { txt('POVERTY POINT', Wd / 2, 1120, '300 132px Barlow', TXT, at, 'center', 10); txt('WHAT WAS IT FOR?', Wd / 2, 1186, '500 40px Barlow', AMB, seg(t, 52.4, 53.0), 'center', 8); }
+  subtitles(t);
+}
+function frame(t) {
+  U.uFront.value = lerp(1100, -1100, eio(seg(t, .4, 8.6)));
+  U.uCut.value = lerp(40, -2, eio(seg(t, 9.2, 11.8)));
+  U.uSurf.value = t > 11.0 ? 1 : 0;
+  U.uCond.value = lerp(-1100, 1100, eio(seg(t, 11.0, 13.8)));
+  U.uRidge.value = seg(t, 12.6, 15.6) * 1.05;
+  U.uSec.value = env(t, 34.6, 44.6, .5, .5);
+  U.uGhost.value = .35 * env(t, 47.0, DUR, 2.0, .1);
+  camAt(t); post.composer.render(); overlay(t);
+}
+window.render = t => frame(t + FROM);
+window.TEXTS = t => { overlay(t + FROM); return TX.map(o => ({ ...o })); };
+window.DUR = DUR - FROM; window.SUBS = SUBS;
+window.EV = (() => {
+  const ev = [{ t: 0, type: 'amb', d: 9 }, { t: 45, type: 'amb', d: 10.5 }];
+  for (const [id, t] of Object.entries(VO)) ev.push({ t, type: 'vo', id });
+  ev.push({ t: .4, type: 'sweep', d: 8.2 }, { t: 9.2, type: 'peel', d: 2.6 }, { t: 11.4, type: 'boom' }, { t: 11.4, type: 'sweep', d: 3 });
+  for (let i = 0; i < 6; i++) ev.push({ t: 12.6 + i * .5, type: 'ping', v: .6 + i * .06 });
+  for (const t of [10.6, 15.6, 22.0, 26.7, 29.0, 33.4, 46.2]) ev.push({ t, type: 'land' });
+  ev.push({ t: 34.6, type: 'boom' }, { t: 38.6, type: 'ratchet', d: 1.8 }, { t: 40.4, type: 'land' });
+  return ev.sort((a, b) => a.t - b.t);
+})();
+window.render(0); window.READY = true;
+</script>
+</body></html>
