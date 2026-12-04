@@ -1,0 +1,5 @@
+5 Facts About Japan That Sound Fake — credits
+Style: Lemo-Opuscar "Ukiyo-e" (github.com/lemomo-ai/lemo-opuscar). print.js and nature.js are copied from the style demo (see the library's LICENSE), adapted to portrait. Prints and animation in main.js are original.
+Voice: ElevenLabs text-to-speech, voice ID CwhRBWXzGAHq8TQ4Fs17, model eleven_multilingual_v2.
+Music: original (music/score.py). Shamisen and koto are physically modelled (Lemo core/audio/pluck.py). The flute is from VSCO 2 CE (CC0). Taiko and hyoshigi are synthesised.
+Fonts (SIL OFL 1.1, fonts/OFL-*.txt): Yuji Syuku, Shippori Mincho B1.
