@@ -1,0 +1,9 @@
+Çatalhöyük — credits for third-party material
+
+Style: Lemo-Opuscar "Low-poly Isometric Island" (github.com/lemomo-ai/lemo-opuscar); post.js copied from the style's demo.
+three.js r170 (MIT). All geometry, animation and timing in index.html are original to this film.
+Voice-over: ElevenLabs text-to-speech, model eleven_multilingual_v2, voice ID CwhRBWXzGAHq8TQ4Fs17 (subject to the user's plan and terms).
+Script: written to vidIQ's script guidance; length checked with vidIQ.
+Music: original event-driven score (music/score.py): VCSL marimba, vibraphone, shaker; FreePats kalimba — all CC0 1.0; synth pad in numpy.
+Fonts: Josefin Sans, Quicksand — SIL Open Font License 1.1 (fonts/OFL-*.txt).
+Facts: see FACTS.md.

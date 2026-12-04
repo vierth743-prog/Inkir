@@ -1,0 +1,237 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Çatalhöyük</title>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<style>
+@font-face{font-family:'Josefin Sans';src:url(fonts/JosefinSans.ttf);font-weight:100 700}
+@font-face{font-family:Quicksand;src:url(fonts/Quicksand.ttf);font-weight:300 700}
+html,body{margin:0;background:#000;overflow:hidden}#stage canvas,#ov{position:absolute;left:0;top:0;width:1080px;height:1920px}
+</style></head><body><div id="stage"></div><canvas id="ov" width="1080" height="1920"></canvas>
+<script type="module">
+// "Çatalhöyük" — Low-poly Isometric Island style, vertical 1080×1920, 24 fps (TREATMENT.md).
+import * as THREE from 'three';
+import { clamp, seg, ss, eio, eo, lerp, monotone, track, mulberry } from '/core/lib.js';
+import { makePost } from './post.js';
+const W = 1080, H = 1920, Q = new URLSearchParams(location.search), FROM = +(Q.get('from') || 0);
+const [LINES, DURS] = await Promise.all([fetch('lines.json').then(r => r.json()), fetch('voice/dur.json').then(r => r.json())]);
+const VO = { L01: .8, L02: 3.8, L03: 9.4, L04: 16.0, L05: 21.2, L06: 27.9, L07: 31.4, L08: 39.0 };
+const DUR = 50.5, END = 46.4, BEAT = 60 / 100, E8 = BEAT / 2;
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H); renderer.toneMapping = THREE.NeutralToneMapping;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.getElementById('stage').appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.OrthographicCamera(-5, 5, 9, -9, 1, 2000);
+const post = makePost(renderer, scene, camera, W, H, { ssaa: +(Q.get('ssaa') ?? 1.5), aoRadius: .5, aoScale: 1.4, aoThickness: .8 });
+post.bloom.strength = .28; post.bloom.threshold = .9; post.bloom.radius = .5;
+const hemi = new THREE.HemisphereLight('#eef6fb', '#c9b48e', 1.15); scene.add(hemi);
+const sun = new THREE.DirectionalLight('#fff3df', 2.6); sun.castShadow = true; sun.shadow.mapSize.set(4096, 4096); sun.shadow.bias = -.0006; sun.shadow.normalBias = .02;
+Object.assign(sun.shadow.camera, { left: -16, right: 16, top: 16, bottom: -16, near: 1, far: 140 }); sun.shadow.camera.updateProjectionMatrix(); scene.add(sun, sun.target);
+
+// ---------- materials & helpers ----------
+const MAT = {}; const M = (hex, o = {}) => MAT[hex + JSON.stringify(o)] ||= new THREE.MeshStandardMaterial({ color: hex, flatShading: true, roughness: .92, ...o });
+const box = (w, h, d, hex, o) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), M(hex, o)); m.castShadow = m.receiveShadow = true; return m; };
+const rng = mulberry(9001);
+const jit = (hex, k = .05) => '#' + new THREE.Color(hex).offsetHSL(0, 0, (rng() - .5) * k).getHexString();
+const pop = s => s <= 0 ? 0 : 1 - Math.exp(-7 * s) * Math.cos(11 * s);                   // ~25 % overshoot
+const drop = s => s <= 0 ? null : s < .32 ? -(1 - Math.pow(s / .32, 2)) : Math.sin((s - .32) * 16) * Math.exp(-(s - .32) * 9) * .14;   // fall then damped bounce
+const EVS = [];   // landing events → notes in the score
+const PENT = [0, 2, 4, 7, 9];
+
+// ---------- terrain: hex plain ----------
+const R = .62, terrain = new THREE.Group(); scene.add(terrain);
+{ const top = new THREE.CylinderGeometry(R * .97, R * .97, .12, 6), side = new THREE.CylinderGeometry(R * .97, R * .97, 1, 6);
+  for (let q = -16; q <= 16; q++) for (let r = -16; r <= 16; r++) { if (Math.abs(q + r) > 16) continue; const x = Math.sqrt(3) * R * (q + r / 2), z = 1.5 * R * r, d = Math.hypot(x, z); if (d > 15.5) continue;
+    const n = Math.sin(x * .7) * Math.cos(z * .6) + Math.sin(x * .23 + z * .31); const h = .3 + (d > 11 ? (d - 11) * .25 : 0) + n * .04;
+    const col = d < 7.5 ? jit('#D9C08E', .06) : n > .6 ? jit('#A9C08A', .08) : n < -.6 ? jit('#C9A77A', .06) : jit('#E5CF95', .07);
+    const s = new THREE.Mesh(side, M(new THREE.Color(col).multiplyScalar(.8).getStyle())); s.position.set(x, h / 2 - .03 - .5 + .5, z); s.scale.y = h; s.position.y = h / 2 - .05; s.receiveShadow = true; terrain.add(s);
+    const t = new THREE.Mesh(top, M(col)); t.position.set(x, h, z); t.receiveShadow = true; terrain.add(t); } }
+// a river curving past (water tiles: flat blue facets)
+const river = new THREE.Group(); scene.add(river);
+{ for (let i = 0; i < 60; i++) { const u = i / 59, x = lerp(-15, 15, u), z = 8.6 + Math.sin(u * 5) * 1.4; const m = box(.7, .1, 1.3, jit('#7FB8C9', .05), { roughness: .4 }); m.position.set(x, .34, z); m.rotation.y = Math.cos(u * 5) * .5; m.castShadow = false; river.add(m); } }
+
+// ---------- the town: a grid of houses packed wall to wall, in layers ----------
+const CELL = 1.62, N = 7, LAYERS = 5, LH = 1.3;
+const PLASTER = ['#EBD3AE', '#E3C49A', '#DDB98C', '#EFDDBE'];
+function makeHouse(i, j, k) {
+  const g = new THREE.Group(); const h = 1.05 + rng() * .4, w = CELL - .04, d = CELL - .04;
+  const wall = box(w, h, d, jit(PLASTER[(i * 3 + j * 5 + k) % 4], .05)); wall.position.y = h / 2; g.add(wall);
+  const cap = box(w + .03, .08, d + .03, jit('#D2AE80', .05)); cap.position.y = h + .02; g.add(cap);
+  const hole = box(.42, .1, .42, '#5A3C28'); hole.position.set(.32, h + .04, -.3); g.add(hole);
+  const lad = new THREE.Group(); for (const s of [-.12, .12]) { const r = box(.04, 1.4, .04, '#8A5A3A'); r.position.set(s, .15, 0); lad.add(r); } for (let y = -.4; y < .8; y += .22) { const rr = box(.26, .03, .04, '#9B6A45'); rr.position.y = y; lad.add(rr); }
+  lad.position.set(.32, h + .1, -.3); lad.rotation.x = -.18; g.add(lad);
+  g.userData = { h, hole, lad }; return g;
+}
+const town = new THREE.Group(); scene.add(town);
+const HOUSES = [];   // { g, i, j, k, t0 }
+const center = (N - 1) / 2;
+for (let k = 0; k < LAYERS; k++) for (let i = 0; i < N; i++) for (let j = 0; j < N; j++) {
+  const di = i - center, dj = j - center, dist = Math.hypot(di, dj);
+  if (dist > 3.6 - k * .55) continue;            // each layer a little smaller: the mound shape
+  if (k === 0 && i === 3 && j === 3) continue;   // the hero house is built separately
+  const g = makeHouse(i, j, k); g.position.set(di * CELL, .42 + k * LH, dj * CELL); town.add(g);
+  HOUSES.push({ g, i, j, k, dist });
+}
+// growth times: layer 0 rings out from the hero house (3.7 → 8.6 s), later layers in the time-lapse (31.6 → 38.4 s)
+const L0 = HOUSES.filter(h => h.k === 0).sort((a, b) => a.dist - b.dist || a.i - b.i);
+L0.forEach((h, n) => { h.t0 = 3.7 + Math.floor(n * 4.8 / L0.length / E8 * 2) * E8 / 2; });
+for (let k = 1; k < LAYERS; k++) { const ls = HOUSES.filter(h => h.k === k).sort((a, b) => a.dist - b.dist); ls.forEach((h, n) => { h.t0 = 31.8 + (k - 1) * 1.6 + n * (1.2 / ls.length); }); }
+{ const slot = new Set(); HOUSES.forEach((h, n) => { const s = Math.round(h.t0 / (E8 / 2)); if (!slot.has(s)) { slot.add(s); EVS.push({ t: h.t0 + .3, type: 'land', note: PENT[(n * 3) % 5] + 12 * ((h.k + n) % 2), k: h.k }); } }); }
+// the hero house: open walls so the inside can be seen when its roof lifts off
+const hero = new THREE.Group(); hero.position.set(0, .42, 0); scene.add(hero);
+const HH = 1.25, HW = CELL - .04;
+{ const wc = '#E9CFA6', t = .1;
+  [[0, -HW / 2 + t / 2, HW, t], [0, HW / 2 - t / 2, HW, t], [-HW / 2 + t / 2, 0, t, HW], [HW / 2 - t / 2, 0, t, HW]].forEach(([x, z, w, d]) => { const m = box(w, HH, d, wc); m.position.set(x, HH / 2, z); hero.add(m); });
+  const floor = box(HW - .2, .05, HW - .2, '#CDA97C'); floor.position.y = .03; hero.add(floor);
+  // hearth (emissive), oven (dome), platforms, paintings
+  const hearth = new THREE.Mesh(new THREE.CylinderGeometry(.16, .18, .07, 8), new THREE.MeshStandardMaterial({ color: '#ff8a3c', emissive: '#ff6a1c', emissiveIntensity: 2.2, flatShading: true })); hearth.position.set(-.28, .08, -.02); hero.add(hearth);
+  const oven = new THREE.Mesh(new THREE.SphereGeometry(.24, 7, 4, 0, Math.PI * 2, 0, Math.PI / 2), M('#B9895C')); oven.position.set(-.45, .05, -.45); oven.castShadow = true; hero.add(oven);
+  const plat = box(.6, .16, .55, '#E3C49A'); plat.position.set(.36, .1, -.22); hero.add(plat); hero.userData.plat = plat;
+  const plat2 = box(.55, .14, .5, '#DDB98C'); plat2.position.set(.4, .09, .4); hero.add(plat2);
+  // paintings on the inner walls: red-ochre bands, a bull's head with horns, vulture shapes, little hunters
+  const P = new THREE.Group(); hero.add(P); P.userData.k = 1;
+  const red = '#B5452F', blk = '#3A2A22';
+  const band = box(.02, .14, HW - .3, red); band.position.set(-HW / 2 + .11, .9, 0); P.add(band); const band3 = box(.02, .05, HW - .3, blk); band3.position.set(-HW / 2 + .11, .76, 0); P.add(band3);
+  const band2 = box(HW - .3, .1, .02, red); band2.position.set(0, .7, -HW / 2 + .11); P.add(band2);
+  const bull = new THREE.Group(); const head = box(.2, .16, .1, '#F2E6CF'); bull.add(head); for (const s of [-1, 1]) { const horn = new THREE.Mesh(new THREE.ConeGeometry(.035, .22, 5), M('#F2E6CF')); horn.position.set(s * .15, .12, 0); horn.rotation.z = -s * .9; bull.add(horn); }
+  bull.scale.setScalar(1.9); bull.position.set(0, .88, -HW / 2 + .17); P.add(bull);
+  for (let n = 0; n < 3; n++) { const v = new THREE.Group(); const b = box(.03, .05, .09, blk); v.add(b); for (const s of [-1, 1]) { const wg = box(.02, .03, .14, blk); wg.position.set(0, .02, s * .1); wg.rotation.x = s * .4; v.add(wg); } v.scale.setScalar(1.7); v.position.set(-HW / 2 + .13, 1.06, -.42 + n * .42); P.add(v); }
+  for (let n = 0; n < 4; n++) { const hu = box(.02, .12, .03, red); hu.position.set(HW / 2 - .12, .55, -.45 + n * .28); P.add(hu); const sp = box(.02, .02, .16, blk); sp.position.set(HW / 2 - .12, .6, -.4 + n * .28); P.add(sp); }
+  // burials under the platform: wrapped bundles in a shallow pit
+  const pit = box(.5, .12, .45, '#8E6A48'); pit.position.set(.36, -.04, -.22); hero.add(pit);
+  for (let n = 0; n < 2; n++) { const bd = new THREE.Mesh(new THREE.CapsuleGeometry(.05, .14, 3, 6), M('#EFE6D3')); bd.rotation.z = Math.PI / 2; bd.position.set(.26 + n * .18, .02, -.22 + (n - .5) * .12); hero.add(bd); }
+}
+const heroRoof = new THREE.Group(); scene.add(heroRoof);
+{ const cap = box(HW + .03, .1, HW + .03, '#D2AE80'); heroRoof.add(cap); const hole = box(.42, .12, .42, '#5A3C28'); hole.position.set(.32, .02, -.3); heroRoof.add(hole);
+  const lad = new THREE.Group(); for (const s of [-.12, .12]) { const r = box(.04, 1.8, .04, '#8A5A3A'); r.position.set(s, .1, 0); lad.add(r); } for (let y = -.7; y < .9; y += .22) { const rr = box(.26, .03, .04, '#9B6A45'); rr.position.y = y; lad.add(rr); }
+  lad.position.set(.32, 0, -.3); lad.rotation.x = -.18; heroRoof.add(lad); }
+// people: simple figures (body + head)
+const COLS = ['#C2553A', '#4E7FA0', '#D9A441', '#7A9A5A', '#9B5E8A'];
+function person(c) { const g = new THREE.Group(); const b = new THREE.Mesh(new THREE.CylinderGeometry(.07, .1, .3, 6), M(c)); b.position.y = .15; b.castShadow = true; g.add(b); const h = new THREE.Mesh(new THREE.IcosahedronGeometry(.075, 0), M('#C99A72')); h.position.y = .37; h.castShadow = true; g.add(h); g.scale.setScalar(1.15); return g; }
+const climber = person('#C2553A'); scene.add(climber);
+const WALK = [];   // rooftop walkers: a path across roofs from ladder to ladder
+for (let n = 0; n < 6; n++) { const p = person(COLS[n % 5]); scene.add(p); const a = (n / 6) * Math.PI * 2; WALK.push({ p, a, r: 1.4 + (n % 3) * 1.4, sp: .22 + .05 * (n % 3), dir: n % 2 ? 1 : -1 }); }
+// the hill that covers it all: hex columns rising over the mound, and a trench cut later
+const hill = new THREE.Group(); scene.add(hill); const HILL = [];
+{ const top = new THREE.CylinderGeometry(R * .97, R * .97, .1, 6), side = new THREE.CylinderGeometry(R * .97, R * .97, 1, 6);
+  for (let q = -10; q <= 10; q++) for (let r = -10; r <= 10; r++) { const x = Math.sqrt(3) * R * (q + r / 2), z = 1.5 * R * r, d = Math.hypot(x, z); if (d > 7.4) continue;
+    const H0 = Math.max(.5, 6.9 * Math.pow(Math.cos(Math.min(1, d / 7.4) * Math.PI / 2), 1.3) + .4);
+    const g = new THREE.Group(); const s = new THREE.Mesh(side, M(jit('#8FAE6A', .06))); s.receiveShadow = s.castShadow = true; s.scale.y = H0; s.position.y = H0 / 2; g.add(s);
+    const tp = new THREE.Mesh(top, M(jit(d > 6 ? '#B9C98A' : '#9FC06F', .07))); tp.position.y = H0; tp.receiveShadow = true; g.add(tp);
+    g.position.set(x, .3, z); hill.add(g); const trench = Math.abs(z - x * .2 + .3) < .7 && x > 0;
+    HILL.push({ g, d, trench, t0: 39.6 + (d / 7.4) * 1.6 + rng() * .25 }); } }
+// ---------- camera ----------
+const DEG = Math.PI / 180;
+const CK = track([
+  [0, [0.3, 2.0, 0.0, 30, 38, 5.2]], [3.4, [0.3, 1.9, 0.0, 44, 38, 5.6]],
+  [3.8, [0.3, 1.6, 0.0, 46, 38, 6.2]], [9.0, [0, 1.2, 0, 70, 36, 17]],
+  [9.4, [0, 1.0, 0, 72, 34, 26]], [15.6, [0, 1.0, 0, 120, 34, 25]],
+  [16.0, [0, 1.8, 0, 130, 30, 10.5]], [20.8, [0, 1.8, 0, 152, 30, 10]],
+  [21.2, [0, 1.2, 0, 300, 50, 5.2]], [23.0, [0, .75, 0, 318, 50, 3.4]], [27.6, [0, .6, 0, 330, 54, 3.1]], [31.0, [.2, .5, .2, 338, 60, 3.0]],
+  [31.4, [0, 2.0, 0, 350, 30, 20]], [38.6, [0, 4.0, 0, 236, 34, 24]],
+  [39.0, [0, 3.6, 0, 240, 32, 24]], [42.2, [0, 3.4, 0, 214, 30, 22]], [43.4, [2.4, 3.0, -.2, 196, 30, 12]], [46.2, [2.4, 3.0, -.2, 204, 30, 11]],
+  [DUR, [0, 3.5, 0, 300, 30, 28]],
+]);
+const CUTS = [3.8, 9.4, 16.0, 21.2, 31.4, 39.0];
+function cam(t) {
+  const [tx, ty, tz, az, el, fh] = CK(t);
+  const D = Math.max(300, fh * 3), ce = Math.cos(el * DEG);
+  camera.position.set(tx + D * ce * Math.sin(az * DEG), ty + D * Math.sin(el * DEG), tz + D * ce * Math.cos(az * DEG)); camera.up.set(0, 1, 0); camera.lookAt(tx, ty, tz);
+  const fw = fh * W / H; camera.left = -fw / 2; camera.right = fw / 2; camera.top = fh / 2; camera.bottom = -fh / 2; camera.near = 1; camera.far = D + fh * 6 + 800; camera.updateProjectionMatrix();
+  const cot = 1 / Math.tan(el * DEG); post.comp.camDist.value = D; post.comp.hz0.value = .25 * fh * cot; post.comp.hz1.value = 1.1 * fh * cot; post.tilt.fy.value = .5; post.tilt.band.value = .3;
+  return { tx, ty, tz, az, el, fh };
+}
+// ---------- sky: day → dusk ----------
+const C = h => new THREE.Color(h);
+const SKY = [[0, '#8EC1E6', '#F3E2C2', '#fff3df', 2.6, 40, 210], [30, '#9CC6E2', '#F6E3C0', '#fff1d8', 2.5, 34, 230], [44, '#7B8FC8', '#F7B98A', '#ffc48a', 1.9, 14, 270], [DUR, '#5E6FB0', '#F2A276', '#ffb070', 1.6, 10, 280]];
+function skyAt(t) { let i = 0; while (i < SKY.length - 2 && t > SKY[i + 1][0]) i++; const a = SKY[i], b = SKY[i + 1], u = ss(seg(t, a[0], b[0]));
+  return { zen: C(a[1]).lerp(C(b[1]), u), hor: C(a[2]).lerp(C(b[2]), u), sun: C(a[3]).lerp(C(b[3]), u), I: lerp(a[4], b[4], u), el: lerp(a[5], b[5], u), az: lerp(a[6], b[6], u) }; }
+// ---------- world state at t ----------
+function update(t) {
+  // layer-0 houses rise around the hero (from below, with overshoot); later layers drop and bounce
+  for (const h of HOUSES) { const s = t - h.t0, g = h.g;
+    if (h.k === 0) { const v = s <= 0 ? 0 : pop(s * 1.4); g.visible = s > 0; g.scale.set(1, Math.max(.001, v), 1); }
+    else { const dy = drop(s * 1.2); g.visible = dy !== null; if (dy !== null) { g.position.y = .42 + h.k * LH + dy * 6; const sq = s * 1.2 > .32 && s * 1.2 < .6 ? 1 - .12 * Math.sin((s * 1.2 - .32) / .28 * Math.PI) : 1; g.scale.set(1 + (1 - sq) * .5, sq, 1 + (1 - sq) * .5); } }
+    // ladders vanish when a layer above is built (houses filled in)
+    const filled = t > 31.8 + h.k * 1.6 - .2 && h.k < LAYERS - 1; g.userData.lad.visible = !filled; g.userData.hole.visible = !filled;
+    if (t > 39.6 && !HILL_SHOW_LAYERS(t, h)) g.visible = g.visible && false || g.visible;
+  }
+  // hero roof: present, lifts off for the cutaway, returns for the time-lapse
+  const lift = seg(t, 21.4, 22.6), back = seg(t, 30.4, 31.2), on = lift * (1 - back);
+  heroRoof.position.set(lerp(0, 2.6, eio(on)), .42 + HH + .05 + 2.4 * Math.sin(Math.PI * Math.min(1, on)) * .5 + 1.2 * eio(on), lerp(0, -1.4, eio(on))); heroRoof.rotation.z = -.4 * eio(on);
+  heroRoof.visible = !(t > 31.4); hero.visible = t < 31.4 || true;
+  // the platform slides aside to show the burials (27.9 → 31)
+  const pl = hero.userData.plat, sl = seg(t, 28.2, 28.9) * (1 - seg(t, 30.4, 31.0)); pl.position.x = .36 - .6 * eio(sl); pl.position.y = .1 + .25 * Math.sin(Math.PI * sl);
+  // the climber comes up the ladder and out of the hole (0.8 → 3.4), then walks
+  const cu = seg(t, .9, 2.8); climber.visible = t < 21.0;
+  const hp = new THREE.Vector3(.32, .42 + HH - .5 + cu * .62, -.3).add(hero.position.clone().setY(0));
+  climber.position.copy(hp); if (t > 2.8) { const w = seg(t, 2.8, 20); climber.position.x = .32 + w * -3.5; climber.position.y = .42 + HH + .08; }
+  climber.rotation.y = t > 2.8 ? -Math.PI / 2 : .6;
+  // walkers on the roofs (visible after the town is up)
+  for (const wk of WALK) { const a = wk.a + wk.dir * (t - 9) * wk.sp; const x = Math.cos(a) * wk.r, z = Math.sin(a) * wk.r;
+    const i = Math.round(x / CELL + center), j = Math.round(z / CELL + center), h = HOUSES.find(hh => hh.k === 0 && hh.i === i && hh.j === j);
+    wk.p.visible = t > 8.6 && t < 31.4; wk.p.position.set(x, .42 + (h ? h.g.userData.h : HH) + .08 + Math.abs(Math.sin(t * 9 + wk.a)) * .03, z); wk.p.rotation.y = -a + (wk.dir > 0 ? 0 : Math.PI); }
+  // the hill: columns rise over the stacked town (39.6 → 41.6); a trench strip sinks (42.6 → 43.6) to show the layers
+  for (const c of HILL) { const s = t - c.t0; const v = s <= 0 ? 0 : pop(s * 1.3); c.g.visible = s > 0; c.g.scale.set(1, Math.max(.001, v), 1);
+    if (c.trench) { const k = seg(t, 42.6 + c.d * .05, 43.4 + c.d * .05); if (k > 0) c.g.scale.y = Math.max(.001, v * (1 - .97 * eio(k))); } }
+  hero.visible = t < 39.8 || true;
+}
+function HILL_SHOW_LAYERS() { return true; }
+// ---------- overlay ----------
+const ov = document.getElementById('ov'), g = ov.getContext('2d');
+await Promise.all(['600 80px "Josefin Sans"', '300 40px "Josefin Sans"', '600 44px Quicksand', '700 44px Quicksand'].map(f => document.fonts.load(f)));
+const SUBS = Object.keys(VO).map((id, i, ids) => { const t0 = VO[id]; let t1 = Math.max(t0 + DURS[id] + .6, t0 + 1.8); if (ids[i + 1]) t1 = Math.min(t1, VO[ids[i + 1]] - .06); return { t0, t1, text: LINES.find(l => l.id === id).sub }; });
+const TX = [];
+function spaced(text, x, y, track) { const ws = [...text].map(ch => g.measureText(ch).width), tot = ws.reduce((a, b) => a + b, 0) + track * (text.length - 1); let cx = x - tot / 2; return [...text].map((ch, i) => { const p = cx; cx += ws[i] + track; return p; }); }
+function riseTitle(t, t0, text, y, size, a = 1, sub = null) {
+  if (t < t0 || a <= 0) return; g.save(); g.globalAlpha = a; g.font = `600 ${size}px "Josefin Sans"`; g.textBaseline = 'alphabetic'; g.textAlign = 'left';
+  const pos = spaced(text, W / 2, y, size * .14); g.save(); g.beginPath(); g.rect(0, 0, W, y + 14); g.clip();
+  [...text].forEach((ch, i) => { const s = t - (t0 + i * .06); if (s < 0) return; const off = s < .28 ? size * 1.3 * Math.pow(1 - s / .28, 2) : -Math.sin((s - .28) * 14) * Math.exp(-(s - .28) * 8) * size * .12;
+    g.shadowColor = 'rgba(20,40,70,.4)'; g.shadowBlur = 18; g.shadowOffsetY = 4; g.fillStyle = '#ffffff'; g.fillText(ch, pos[i], y + off); });
+  g.restore(); const wl = ss(seg(t, t0, t0 + .8)); g.strokeStyle = 'rgba(255,255,255,.75)'; g.lineWidth = 3; g.beginPath(); g.moveTo(W / 2 - 420 * wl, y + 26); g.lineTo(W / 2 + 420 * wl, y + 26); g.stroke();
+  if (sub) { g.font = '400 38px "Josefin Sans"'; g.fillStyle = '#fff6e6'; g.shadowColor = 'rgba(20,40,70,.4)'; g.shadowBlur = 10; g.globalAlpha = a * ss(seg(t, t0 + 1.0, t0 + 1.6)); const p2 = spaced(sub, W / 2, y + 86, 5); [...sub].forEach((ch, i) => g.fillText(ch, p2[i], y + 86)); }
+  g.restore(); TX.push({ id: text, text: text + (sub ? ' ' + sub : ''), x0: 60, y0: y - size, x1: W - 60, y1: y + 100 });
+}
+function label(t, t0, t1, text, x, y, size = 34) { const a = Math.min(ss(seg(t, t0, t0 + .3)), 1 - ss(seg(t, t1 - .3, t1))); if (a <= 0) return; const s = 1 + .2 * Math.exp(-(t - t0) * 8) * Math.cos((t - t0) * 20);
+  g.save(); g.globalAlpha = a; g.translate(x, y); g.scale(s, s); g.font = `700 ${size}px Quicksand`; g.textAlign = 'center'; g.textBaseline = 'middle'; const w = g.measureText(text).width + 40;
+  g.fillStyle = 'rgba(255,250,240,.92)'; g.beginPath(); g.roundRect(-w / 2, -size * .9, w, size * 1.8, size * .9); g.fill(); g.fillStyle = '#5A3C28'; g.fillText(text, 0, 2); g.restore(); TX.push({ id: text, text, x0: x - w / 2, y0: y - size, x1: x + w / 2, y1: y + size }); }
+function proj(x, y, z) { const v = new THREE.Vector3(x, y, z).project(camera); return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H]; }
+function subtitles(t) {
+  const s = SUBS.find(s => t >= s.t0 && t < s.t1); if (!s) return; const a = Math.min(ss(seg(t, s.t0, s.t0 + .18)), 1 - ss(seg(t, s.t1 - .2, s.t1)));
+  g.save(); g.globalAlpha = a; g.font = '700 50px Quicksand'; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+  const ws = s.text.split(' '), ls = []; let cur = ''; for (const w of ws) { const tt = cur ? cur + ' ' + w : w; if (g.measureText(tt).width > 900 && cur) { ls.push(cur); cur = w; } else cur = tt; } ls.push(cur);
+  g.shadowColor = 'rgba(15,25,45,.7)'; g.shadowBlur = 16; g.shadowOffsetY = 3; g.fillStyle = '#fffdf8'; ls.forEach((l, i) => g.fillText(l, W / 2, 1530 - (ls.length - 1) * 62 + i * 62)); g.restore();
+}
+function hud(t) {
+  g.clearRect(0, 0, W, H); TX.length = 0;
+  if (t < 3.6) riseTitle(t, .7, 'NO FRONT DOOR?', 330, 96, 1 - ss(seg(t, 3.2, 3.6)));
+  if (t >= 9.6 && t < 15.8) riseTitle(t, 9.7, 'ÇATALHÖYÜK', 330, 110, 1 - ss(seg(t, 15.3, 15.8)), '≈ 9,000 YEARS AGO · TURKEY');
+  if (t >= 16 && t < 21) { label(t, 16.6, 20.9, 'ROOFTOPS = STREETS', W / 2, 420, 40); }
+  if (t >= 21.4 && t < 31.2) { const hp = proj(-.2, .5, .25), op = proj(-.45, .4, -.45), wp = proj(0, 1.1, -HW / 2 + .2), bp = proj(.4, .2, .4);
+    label(t, 23.0, 28.0, 'HEARTH', 260, 560, 38); label(t, 23.6, 28.0, 'OVEN', 820, 560, 38); label(t, 24.6, 28.0, 'BULLS · VULTURES · HUNTERS', W / 2, 440, 36); label(t, 28.6, 31.0, 'BURIALS UNDER THE FLOOR', W / 2, 440, 36); }
+  if (t >= 31.6 && t < 38.9) { const u = seg(t, 31.8, 38.4); const y = Math.round(lerp(7100, 6000, u) / 50) * 50; riseTitle(t, 31.8, `c. ${y.toLocaleString('en-US')} BC`, 330, 96, 1 - ss(seg(t, 38.5, 38.9)), 'BUILT · FILLED IN · REBUILT'); }
+  if (t >= 40.8 && t < 46.2) { const top = proj(0, 7.4, 0), base = proj(0, .5, 0); const a = Math.min(ss(seg(t, 40.8, 41.3)), 1 - ss(seg(t, 45.8, 46.2)));
+    g.save(); g.globalAlpha = a; g.strokeStyle = '#fff'; g.lineWidth = 4; const x = top[0] + 330; g.beginPath(); g.moveTo(x, top[1]); g.lineTo(x, base[1]); g.moveTo(x - 20, top[1]); g.lineTo(x + 20, top[1]); g.moveTo(x - 20, base[1]); g.lineTo(x + 20, base[1]); g.stroke(); g.restore();
+    label(t, 41.0, 46.2, '≈ 20 m', x, (top[1] + base[1]) / 2, 40); label(t, 43.6, 46.2, 'EXCAVATIONS · 1950s', W / 2, 420, 38); }
+  if (t >= END) { const a = ss(seg(t, END, END + .6)); g.save(); const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, `rgba(30,24,60,${.2 * a})`); gr.addColorStop(1, `rgba(30,24,60,${.6 * a})`); g.fillStyle = gr; g.fillRect(0, 0, W, H); g.restore();
+    riseTitle(t, END + .2, 'ÇATALHÖYÜK', 760, 120, a, 'A TOWN WITH NO STREETS'); label(t, END + 1.6, DUR + 1, 'UNESCO WORLD HERITAGE SITE', W / 2, 980, 34); label(t, END + 2.2, DUR + 1, 'VANISHED ERAS', W / 2, 1080, 40); }
+  if (t < END) subtitles(t);
+}
+// ---------- render ----------
+function render(t) {
+  const sk = skyAt(t), c = cam(t); update(t);
+  hemi.intensity = 1.1; const se = sk.el * DEG, sa = sk.az * DEG; sun.color.copy(sk.sun); sun.intensity = sk.I; sun.position.set(Math.cos(se) * Math.sin(sa) * 70, Math.sin(se) * 70, Math.cos(se) * Math.cos(sa) * 70);
+  post.comp.zen.value.copy(sk.zen); post.comp.hor.value.copy(sk.hor); post.comp.stars.value = 0; post.comp.time.value = t;
+  const gd = post.grade; gd.sat.value = 1.12; gd.contrast.value = .06; gd.vig.value = .2; gd.lift.value.setRGB(.015, .014, .02);
+  post.composer.render(); hud(t);
+}
+window.render = t => render(t + FROM);
+window.TEXTS = t => { render(t + FROM); return TX.map(o => ({ ...o })); };
+window.DUR = DUR - FROM; window.SUBS = SUBS;
+window.EV = (() => { const ev = EVS.slice(); for (const [id, t] of Object.entries(VO)) ev.push({ t, type: 'vo', id });
+  ev.push({ t: 0, type: 'amb', d: DUR }, { t: 21.6, type: 'lift' }, { t: 22.8, type: 'fire', d: 8.4 }, { t: 28.3, type: 'slide' }, { t: 30.6, type: 'lift' });
+  HILL.forEach((c, n) => { if (n % 9 === 0) ev.push({ t: c.t0 + .2, type: 'tile', note: PENT[n % 5] + 7 }); });
+  ev.push({ t: 42.7, type: 'dig', d: 1.0 }, { t: END + .2, type: 'end' });
+  for (const t of CUTS) ev.push({ t, type: 'cut' });
+  return ev.sort((a, b) => a.t - b.t); })();
+render(+(Q.get('t') ?? 0)); window.READY = true;
+</script></body></html>
