@@ -1,0 +1,18 @@
+Learn Korean From Zero — Lesson 1 — credits for third-party material
+
+Style: Lemo-Opuscar "Silkscreen Travel Poster" (github.com/lemomo-ai/lemo-opuscar); engine/silk.js copied from the style's demo
+(see the library's LICENSE). All prints, layouts and animation in engine/prints.js and film.js are original to this film.
+
+Voices (ElevenLabs text-to-speech, model eleven_multilingual_v2; use is subject to the user's ElevenLabs plan and terms):
+  - Teacher: "Katie – E-Learning & Podcast Host", voice ID YyRJWuwyhKdMZRRnm464 (ElevenLabs voice library)
+  - Korean model pronunciations: "Hessi – Warm, Clear, Friendly, Soft", voice ID fO7cRyAPqxprQ3ZaVbnt (ElevenLabs voice library)
+
+Music: original score (music/score.py), performed with samples from
+  - VCSL: harp, hand chimes, shaker, dan tranh — CC0 1.0
+  - FreePats: nylon-string guitar — CC0 1.0
+  - VSCO 2 Community Edition: violas, cellos, flute — CC0 1.0
+
+Map: Natural Earth 1:10m land (public domain), simplified, no borders.
+
+Fonts (SIL Open Font License 1.1, fonts/OFL-*.txt): Big Shoulders Display, Outfit, Noto Sans KR, Noto Serif KR.
+Facts: see FACTS.md.

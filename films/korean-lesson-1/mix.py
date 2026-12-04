@@ -1,0 +1,33 @@
+"""Mix: ElevenLabs teacher + Korean model voice, gentle score ducked under speech, squeegee foley on poster sweeps -> out/mix.wav."""
+import sys, os, json, numpy as np, soundfile as sf
+HERE = os.path.dirname(os.path.abspath(__file__)); LIB = os.environ.get('LIB', '/home/user/lemo-opuscar')
+sys.path.insert(0, os.path.join(LIB, 'core/audio'))
+from sfx import SR, bp, lp, hp, norm, add, compress, limit
+from scipy.ndimage import uniform_filter1d
+rng = np.random.default_rng(3)
+ev = json.load(open(os.path.join(HERE, 'events.json'))); DUR = ev['dur'] + 1.0; N = int(DUR * SR)
+FX = np.zeros((N, 2)); VO = np.zeros((N, 2))
+def tt(d): return np.arange(int(d * SR)) / SR
+def squeegee(d=.6):
+    q = tt(d); x = bp(rng.standard_normal(len(q)), 600, 4000) * (1 + .5 * np.sin(2 * np.pi * 250 * q)) * np.sin(np.pi * q / d) ** .8
+    return norm(x) * .22
+for e in ev['ev']:
+    if e['type'] == 'sweep': add(FX, squeegee(), e['t'], .6, .2)
+spans = []
+for e in ev['ev']:
+    if e['type'] != 'vo': continue
+    y, sr = sf.read(os.path.join(HERE, 'voice', e['id'] + '.wav')); assert sr == SR
+    y = hp(y, 75); y = compress(norm(y, .9), thr=.3, ratio=3)
+    g = 1.0 if e['id'].startswith('en') else 1.08
+    add(VO, y, e['t'], g); spans.append((e['t'], e['t'] + len(y) / SR))
+mus, msr = sf.read(os.path.join(HERE, 'music', 'score.wav')); assert msr == SR
+M = np.zeros((N, 2)); M[:min(N, len(mus))] = mus[:N]
+duck = np.ones(N)
+for a, b in spans: duck[max(0, int((a - .2) * SR)):int((b + .3) * SR)] = .28
+duck = uniform_filter1d(duck, int(.35 * SR)); M *= duck[:, None] * .75
+mix = M + FX * .5 + VO * .9
+for c in range(2): mix[:, c] = limit(mix[:, c], .95)
+mix = mix / max(1e-9, np.abs(mix).max()) * .89
+os.makedirs(os.path.join(HERE, 'out'), exist_ok=True); sf.write(os.path.join(HERE, 'out', 'mix.wav'), mix.astype(np.float32), SR)
+def rms(x): return round(20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9), 1)
+print('mix', round(len(mix) / SR, 1), 's  music', rms(M), 'vo', rms(VO * .9))

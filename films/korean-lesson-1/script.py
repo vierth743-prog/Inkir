@@ -1,0 +1,65 @@
+# The lesson script: (scene, voice, id, text, subtitle, gap after in s). "en" = teacher (Katie), "ko" = native model (Hessi).
+S = []
+def en(sc, t, gap=.55, sub=None): S.append(dict(scene=sc, voice='en', text=t, sub=sub or t, gap=gap))
+def ko(sc, t, sub, gap=.6): S.append(dict(scene=sc, voice='ko', text=t, sub=sub, gap=gap))
+en(1, "Hello, everyone! Welcome to our Korean language course.")
+en(1, "Are you interested in Korean culture, Korean music, Korean dramas, or traveling to South Korea? Then this course is perfect for you!")
+en(1, "Today, we are starting our Korean learning journey from zero.", .8)
+en(1, "You don't need to know anything about Korean yet. No letters, no words, no grammar. Just bring your curiosity.")
+en(1, "In this first lesson, we'll talk about what the Korean language is, where it comes from, and how its amazing alphabet works.")
+en(1, "We'll look at everything you'll learn in this course, and at the end, you'll say your very first Korean words. So grab a notebook, get comfortable, and let's begin!", 1.6)
+en(2, "Korean is the language spoken in South Korea and North Korea.")
+en(2, "It has a unique writing system and fascinating grammar. Millions of people around the world are learning Korean.", .8)
+en(2, "About eighty million people speak Korean as their first language. You'll also hear it in Korean communities all over the world, from China and Japan to the United States, Canada and Central Asia.", .8, "About 80 million people speak Korean as their first language. You'll also hear it in Korean communities all over the world, from China and Japan to the United States, Canada and Central Asia.")
+en(2, "Linguists often describe Korean as a language isolate. That means it has no clearly proven relatives, which makes it quite special.", .8)
+en(2, "Korean grammar has a few surprises for English speakers. In English, we say: I eat rice. In Korean, the verb comes at the end, so it's more like: I rice eat.", .8)
+en(2, "Korean also changes the way you speak depending on who you're talking to. You'll use polite forms with strangers and elders, and casual forms with close friends.")
+en(2, "Don't worry if that sounds like a lot. We'll take it one small step at a time.", 1.6)
+en(3, "The Korean alphabet is called Hangul.")
+en(3, "It was created during the Joseon Dynasty under King Sejong.")
+en(3, "King Sejong and his scholars completed it in fourteen forty-three, and it was officially introduced in fourteen forty-six, in a document called Hunminjeongeum: the correct sounds for the instruction of the people.", .8, "King Sejong and his scholars completed it in 1443, and it was officially introduced in 1446, in a document called Hunminjeongeum: \"the correct sounds for the instruction of the people.\"")
+en(3, "Before Hangul, Koreans wrote with Chinese characters, which took years to learn. Hangul gave ordinary people a way to read and write.", .8)
+en(3, "Hangul is designed to represent the sounds of the Korean language.")
+en(3, "Some consonants are drawn from the shape of the mouth and tongue as you make each sound. The basic vowels come from three ideas: a dot for the sky, a flat line for the earth, and a standing line for a person.", .8)
+en(3, "Modern Hangul uses twenty-four basic letters: fourteen consonants and ten vowels. And the letters are grouped together into syllable blocks.", .8, "Modern Hangul uses 24 basic letters: 14 consonants and 10 vowels. And the letters are grouped together into syllable blocks.")
+en(3, "For example, three letters, h, a, and n, join together to make one block that sounds like han. Three more letters make the block geul. Put them side by side, and you have the word: Hangul.", .5, "For example, three letters, h, a, and n, join together to make one block that sounds like \"han.\" Three more letters make the block \"geul.\" Put them side by side, and you have the word: Hangul.")
+ko(3, "한글", "한글 (Hangul)", .9)
+en(3, "In South Korea, people even celebrate Hangul Day every year, on October ninth.", .6, "In South Korea, people even celebrate Hangul Day every year, on October 9th.")
+en(3, "In our next lessons, we will learn every letter step by step.", 1.6)
+en(4, "Throughout this course, you will learn how to read Korean letters, understand basic grammar, build vocabulary, pronounce words correctly, and communicate in everyday situations.", 1.0)
+en(4, "First, the Korean alphabet. Hangul is a wonderful place to start, because it's logical, and many learners can read it after a short time of practice.", .8)
+en(4, "Second, vocabulary. We'll learn useful words for food, family, numbers, places and everyday life.", .8)
+en(4, "Third, grammar. You'll see how Korean sentences are built, and how small endings change their meaning and their politeness.", .8)
+en(4, "Fourth, pronunciation. We'll practice the sounds of Korean slowly and carefully, so people can understand you.", .8)
+en(4, "And fifth, daily conversations. You'll learn how to greet people, order food, ask for directions, and introduce yourself.", .8)
+en(4, "Each lesson builds on the one before it, so try to follow them in order.", 1.6)
+en(5, "Learning Korean can open many exciting opportunities.")
+en(5, "You can understand Korean movies and music, travel around Korea, communicate with local people, and even study or work in South Korea.", .9)
+en(5, "Imagine watching your favorite Korean drama and catching the jokes before you read the subtitles. Or singing along to a song and really knowing what the words mean.", .8)
+en(5, "Imagine ordering bibimbap in a small restaurant in Seoul, chatting with a shopkeeper at a traditional market, or asking for directions on a busy street.", .8)
+en(5, "South Korea is also home to many universities and companies that welcome international students and workers. Korean can be a real advantage for your future.", .8)
+en(5, "And most of all, learning a language is a way to connect with people, and to understand a whole new culture.", 1.6)
+en(6, "Now it's time for the fun part! Let's learn your first five Korean expressions. Listen carefully and repeat after me.", 1.0)
+W = [("안녕하세요", "Annyeonghaseyo", "Hello", "Annyeonghaseyo. Hello!", "You can use it any time of day, with almost anyone. It's polite and friendly."),
+     ("감사합니다", "Gamsahamnida", "Thank you", "Gamsahamnida. Thank you!", "This is a polite way to say thank you. It's perfect for shops, restaurants, and people you've just met."),
+     ("네", "Ne", "Yes", "Ne. Yes!", "Ne is short and simple. You'll hear it all the time in Korean conversations."),
+     ("아니요", "Aniyo", "No", "Aniyo. No!", "Aniyo is the polite way to say no."),
+     ("안녕히 가세요", "Annyeonghi gaseyo", "Goodbye", "Annyeonghi gaseyo. Goodbye!", "Say this to someone who is leaving. It literally means: go in peace.")]
+for k, rom, eng, say, tip in W:
+    ko(6, k, f"{k} ({rom})", .7)
+    en(6, say, 3.2)          # pause to repeat
+    ko(6, k, f"{k} ({rom})", 2.6)   # pause to repeat again
+    en(6, tip, 1.2)
+en(6, "Let's review them one more time. Repeat after me.", 1.0)
+for k, rom, eng, say, tip in W: ko(6, k, f"{k} ({rom}) – {eng}", 3.0)
+en(6, "Wonderful! You just spoke Korean.", 1.6)
+en(7, "Congratulations! You have completed your first Korean lesson.")
+en(7, "Today, you learned that Korean is spoken by about eighty million people, that its alphabet, Hangul, was created under King Sejong, and you said your first five Korean words.", .8, "Today, you learned that Korean is spoken by about 80 million people, that its alphabet, Hangul, was created under King Sejong, and you said your first five Korean words.")
+en(7, "Here's a small task for you. Today, say annyeonghaseyo to yourself in the mirror, and practice gamsahamnida every time you say thank you.", .8)
+en(7, "Remember, learning a new language takes time and practice. Study a little every day, and you will improve.", .8)
+en(7, "In our next lesson, we will start learning the Korean alphabet, Hangul.")
+en(7, "Don't forget to subscribe, like this video, and turn on notifications. See you in Lesson Two!", 1.0)
+for i, s in enumerate(S): s['id'] = f"{s['voice']}{i:02d}"
+if __name__ == '__main__':
+    import json; json.dump(S, open('lines.json', 'w'), indent=1, ensure_ascii=False)
+    print(len(S), 'lines', sum(len(s['text'].split()) for s in S if s['voice'] == 'en'), 'English words')

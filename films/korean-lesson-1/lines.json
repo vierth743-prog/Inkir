@@ -1,0 +1,570 @@
+[
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Hello, everyone! Welcome to our Korean language course.",
+  "sub": "Hello, everyone! Welcome to our Korean language course.",
+  "gap": 0.55,
+  "id": "en00"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Are you interested in Korean culture, Korean music, Korean dramas, or traveling to South Korea? Then this course is perfect for you!",
+  "sub": "Are you interested in Korean culture, Korean music, Korean dramas, or traveling to South Korea? Then this course is perfect for you!",
+  "gap": 0.55,
+  "id": "en01"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Today, we are starting our Korean learning journey from zero.",
+  "sub": "Today, we are starting our Korean learning journey from zero.",
+  "gap": 0.8,
+  "id": "en02"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "You don't need to know anything about Korean yet. No letters, no words, no grammar. Just bring your curiosity.",
+  "sub": "You don't need to know anything about Korean yet. No letters, no words, no grammar. Just bring your curiosity.",
+  "gap": 0.55,
+  "id": "en03"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "In this first lesson, we'll talk about what the Korean language is, where it comes from, and how its amazing alphabet works.",
+  "sub": "In this first lesson, we'll talk about what the Korean language is, where it comes from, and how its amazing alphabet works.",
+  "gap": 0.55,
+  "id": "en04"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "We'll look at everything you'll learn in this course, and at the end, you'll say your very first Korean words. So grab a notebook, get comfortable, and let's begin!",
+  "sub": "We'll look at everything you'll learn in this course, and at the end, you'll say your very first Korean words. So grab a notebook, get comfortable, and let's begin!",
+  "gap": 1.6,
+  "id": "en05"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Korean is the language spoken in South Korea and North Korea.",
+  "sub": "Korean is the language spoken in South Korea and North Korea.",
+  "gap": 0.55,
+  "id": "en06"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "It has a unique writing system and fascinating grammar. Millions of people around the world are learning Korean.",
+  "sub": "It has a unique writing system and fascinating grammar. Millions of people around the world are learning Korean.",
+  "gap": 0.8,
+  "id": "en07"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "About eighty million people speak Korean as their first language. You'll also hear it in Korean communities all over the world, from China and Japan to the United States, Canada and Central Asia.",
+  "sub": "About 80 million people speak Korean as their first language. You'll also hear it in Korean communities all over the world, from China and Japan to the United States, Canada and Central Asia.",
+  "gap": 0.8,
+  "id": "en08"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Linguists often describe Korean as a language isolate. That means it has no clearly proven relatives, which makes it quite special.",
+  "sub": "Linguists often describe Korean as a language isolate. That means it has no clearly proven relatives, which makes it quite special.",
+  "gap": 0.8,
+  "id": "en09"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Korean grammar has a few surprises for English speakers. In English, we say: I eat rice. In Korean, the verb comes at the end, so it's more like: I rice eat.",
+  "sub": "Korean grammar has a few surprises for English speakers. In English, we say: I eat rice. In Korean, the verb comes at the end, so it's more like: I rice eat.",
+  "gap": 0.8,
+  "id": "en10"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Korean also changes the way you speak depending on who you're talking to. You'll use polite forms with strangers and elders, and casual forms with close friends.",
+  "sub": "Korean also changes the way you speak depending on who you're talking to. You'll use polite forms with strangers and elders, and casual forms with close friends.",
+  "gap": 0.55,
+  "id": "en11"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Don't worry if that sounds like a lot. We'll take it one small step at a time.",
+  "sub": "Don't worry if that sounds like a lot. We'll take it one small step at a time.",
+  "gap": 1.6,
+  "id": "en12"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "The Korean alphabet is called Hangul.",
+  "sub": "The Korean alphabet is called Hangul.",
+  "gap": 0.55,
+  "id": "en13"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "It was created during the Joseon Dynasty under King Sejong.",
+  "sub": "It was created during the Joseon Dynasty under King Sejong.",
+  "gap": 0.55,
+  "id": "en14"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "King Sejong and his scholars completed it in fourteen forty-three, and it was officially introduced in fourteen forty-six, in a document called Hunminjeongeum: the correct sounds for the instruction of the people.",
+  "sub": "King Sejong and his scholars completed it in 1443, and it was officially introduced in 1446, in a document called Hunminjeongeum: \"the correct sounds for the instruction of the people.\"",
+  "gap": 0.8,
+  "id": "en15"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Before Hangul, Koreans wrote with Chinese characters, which took years to learn. Hangul gave ordinary people a way to read and write.",
+  "sub": "Before Hangul, Koreans wrote with Chinese characters, which took years to learn. Hangul gave ordinary people a way to read and write.",
+  "gap": 0.8,
+  "id": "en16"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Hangul is designed to represent the sounds of the Korean language.",
+  "sub": "Hangul is designed to represent the sounds of the Korean language.",
+  "gap": 0.55,
+  "id": "en17"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Some consonants are drawn from the shape of the mouth and tongue as you make each sound. The basic vowels come from three ideas: a dot for the sky, a flat line for the earth, and a standing line for a person.",
+  "sub": "Some consonants are drawn from the shape of the mouth and tongue as you make each sound. The basic vowels come from three ideas: a dot for the sky, a flat line for the earth, and a standing line for a person.",
+  "gap": 0.8,
+  "id": "en18"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Modern Hangul uses twenty-four basic letters: fourteen consonants and ten vowels. And the letters are grouped together into syllable blocks.",
+  "sub": "Modern Hangul uses 24 basic letters: 14 consonants and 10 vowels. And the letters are grouped together into syllable blocks.",
+  "gap": 0.8,
+  "id": "en19"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "For example, three letters, h, a, and n, join together to make one block that sounds like han. Three more letters make the block geul. Put them side by side, and you have the word: Hangul.",
+  "sub": "For example, three letters, h, a, and n, join together to make one block that sounds like \"han.\" Three more letters make the block \"geul.\" Put them side by side, and you have the word: Hangul.",
+  "gap": 0.5,
+  "id": "en20"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "한글",
+  "sub": "한글 (Hangul)",
+  "gap": 0.9,
+  "id": "ko21"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "In South Korea, people even celebrate Hangul Day every year, on October ninth.",
+  "sub": "In South Korea, people even celebrate Hangul Day every year, on October 9th.",
+  "gap": 0.6,
+  "id": "en22"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "In our next lessons, we will learn every letter step by step.",
+  "sub": "In our next lessons, we will learn every letter step by step.",
+  "gap": 1.6,
+  "id": "en23"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Throughout this course, you will learn how to read Korean letters, understand basic grammar, build vocabulary, pronounce words correctly, and communicate in everyday situations.",
+  "sub": "Throughout this course, you will learn how to read Korean letters, understand basic grammar, build vocabulary, pronounce words correctly, and communicate in everyday situations.",
+  "gap": 1.0,
+  "id": "en24"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "First, the Korean alphabet. Hangul is a wonderful place to start, because it's logical, and many learners can read it after a short time of practice.",
+  "sub": "First, the Korean alphabet. Hangul is a wonderful place to start, because it's logical, and many learners can read it after a short time of practice.",
+  "gap": 0.8,
+  "id": "en25"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Second, vocabulary. We'll learn useful words for food, family, numbers, places and everyday life.",
+  "sub": "Second, vocabulary. We'll learn useful words for food, family, numbers, places and everyday life.",
+  "gap": 0.8,
+  "id": "en26"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Third, grammar. You'll see how Korean sentences are built, and how small endings change their meaning and their politeness.",
+  "sub": "Third, grammar. You'll see how Korean sentences are built, and how small endings change their meaning and their politeness.",
+  "gap": 0.8,
+  "id": "en27"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Fourth, pronunciation. We'll practice the sounds of Korean slowly and carefully, so people can understand you.",
+  "sub": "Fourth, pronunciation. We'll practice the sounds of Korean slowly and carefully, so people can understand you.",
+  "gap": 0.8,
+  "id": "en28"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "And fifth, daily conversations. You'll learn how to greet people, order food, ask for directions, and introduce yourself.",
+  "sub": "And fifth, daily conversations. You'll learn how to greet people, order food, ask for directions, and introduce yourself.",
+  "gap": 0.8,
+  "id": "en29"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Each lesson builds on the one before it, so try to follow them in order.",
+  "sub": "Each lesson builds on the one before it, so try to follow them in order.",
+  "gap": 1.6,
+  "id": "en30"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Learning Korean can open many exciting opportunities.",
+  "sub": "Learning Korean can open many exciting opportunities.",
+  "gap": 0.55,
+  "id": "en31"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "You can understand Korean movies and music, travel around Korea, communicate with local people, and even study or work in South Korea.",
+  "sub": "You can understand Korean movies and music, travel around Korea, communicate with local people, and even study or work in South Korea.",
+  "gap": 0.9,
+  "id": "en32"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Imagine watching your favorite Korean drama and catching the jokes before you read the subtitles. Or singing along to a song and really knowing what the words mean.",
+  "sub": "Imagine watching your favorite Korean drama and catching the jokes before you read the subtitles. Or singing along to a song and really knowing what the words mean.",
+  "gap": 0.8,
+  "id": "en33"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Imagine ordering bibimbap in a small restaurant in Seoul, chatting with a shopkeeper at a traditional market, or asking for directions on a busy street.",
+  "sub": "Imagine ordering bibimbap in a small restaurant in Seoul, chatting with a shopkeeper at a traditional market, or asking for directions on a busy street.",
+  "gap": 0.8,
+  "id": "en34"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "South Korea is also home to many universities and companies that welcome international students and workers. Korean can be a real advantage for your future.",
+  "sub": "South Korea is also home to many universities and companies that welcome international students and workers. Korean can be a real advantage for your future.",
+  "gap": 0.8,
+  "id": "en35"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "And most of all, learning a language is a way to connect with people, and to understand a whole new culture.",
+  "sub": "And most of all, learning a language is a way to connect with people, and to understand a whole new culture.",
+  "gap": 1.6,
+  "id": "en36"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Now it's time for the fun part! Let's learn your first five Korean expressions. Listen carefully and repeat after me.",
+  "sub": "Now it's time for the fun part! Let's learn your first five Korean expressions. Listen carefully and repeat after me.",
+  "gap": 1.0,
+  "id": "en37"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕하세요",
+  "sub": "안녕하세요 (Annyeonghaseyo)",
+  "gap": 0.7,
+  "id": "ko38"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Annyeonghaseyo. Hello!",
+  "sub": "Annyeonghaseyo. Hello!",
+  "gap": 3.2,
+  "id": "en39"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕하세요",
+  "sub": "안녕하세요 (Annyeonghaseyo)",
+  "gap": 2.6,
+  "id": "ko40"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "You can use it any time of day, with almost anyone. It's polite and friendly.",
+  "sub": "You can use it any time of day, with almost anyone. It's polite and friendly.",
+  "gap": 1.2,
+  "id": "en41"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "감사합니다",
+  "sub": "감사합니다 (Gamsahamnida)",
+  "gap": 0.7,
+  "id": "ko42"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Gamsahamnida. Thank you!",
+  "sub": "Gamsahamnida. Thank you!",
+  "gap": 3.2,
+  "id": "en43"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "감사합니다",
+  "sub": "감사합니다 (Gamsahamnida)",
+  "gap": 2.6,
+  "id": "ko44"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "This is a polite way to say thank you. It's perfect for shops, restaurants, and people you've just met.",
+  "sub": "This is a polite way to say thank you. It's perfect for shops, restaurants, and people you've just met.",
+  "gap": 1.2,
+  "id": "en45"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "네",
+  "sub": "네 (Ne)",
+  "gap": 0.7,
+  "id": "ko46"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Ne. Yes!",
+  "sub": "Ne. Yes!",
+  "gap": 3.2,
+  "id": "en47"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "네",
+  "sub": "네 (Ne)",
+  "gap": 2.6,
+  "id": "ko48"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Ne is short and simple. You'll hear it all the time in Korean conversations.",
+  "sub": "Ne is short and simple. You'll hear it all the time in Korean conversations.",
+  "gap": 1.2,
+  "id": "en49"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "아니요",
+  "sub": "아니요 (Aniyo)",
+  "gap": 0.7,
+  "id": "ko50"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Aniyo. No!",
+  "sub": "Aniyo. No!",
+  "gap": 3.2,
+  "id": "en51"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "아니요",
+  "sub": "아니요 (Aniyo)",
+  "gap": 2.6,
+  "id": "ko52"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Aniyo is the polite way to say no.",
+  "sub": "Aniyo is the polite way to say no.",
+  "gap": 1.2,
+  "id": "en53"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕히 가세요",
+  "sub": "안녕히 가세요 (Annyeonghi gaseyo)",
+  "gap": 0.7,
+  "id": "ko54"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Annyeonghi gaseyo. Goodbye!",
+  "sub": "Annyeonghi gaseyo. Goodbye!",
+  "gap": 3.2,
+  "id": "en55"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕히 가세요",
+  "sub": "안녕히 가세요 (Annyeonghi gaseyo)",
+  "gap": 2.6,
+  "id": "ko56"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Say this to someone who is leaving. It literally means: go in peace.",
+  "sub": "Say this to someone who is leaving. It literally means: go in peace.",
+  "gap": 1.2,
+  "id": "en57"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Let's review them one more time. Repeat after me.",
+  "sub": "Let's review them one more time. Repeat after me.",
+  "gap": 1.0,
+  "id": "en58"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕하세요",
+  "sub": "안녕하세요 (Annyeonghaseyo) – Hello",
+  "gap": 3.0,
+  "id": "ko59"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "감사합니다",
+  "sub": "감사합니다 (Gamsahamnida) – Thank you",
+  "gap": 3.0,
+  "id": "ko60"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "네",
+  "sub": "네 (Ne) – Yes",
+  "gap": 3.0,
+  "id": "ko61"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "아니요",
+  "sub": "아니요 (Aniyo) – No",
+  "gap": 3.0,
+  "id": "ko62"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕히 가세요",
+  "sub": "안녕히 가세요 (Annyeonghi gaseyo) – Goodbye",
+  "gap": 3.0,
+  "id": "ko63"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Wonderful! You just spoke Korean.",
+  "sub": "Wonderful! You just spoke Korean.",
+  "gap": 1.6,
+  "id": "en64"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Congratulations! You have completed your first Korean lesson.",
+  "sub": "Congratulations! You have completed your first Korean lesson.",
+  "gap": 0.55,
+  "id": "en65"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Today, you learned that Korean is spoken by about eighty million people, that its alphabet, Hangul, was created under King Sejong, and you said your first five Korean words.",
+  "sub": "Today, you learned that Korean is spoken by about 80 million people, that its alphabet, Hangul, was created under King Sejong, and you said your first five Korean words.",
+  "gap": 0.8,
+  "id": "en66"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Here's a small task for you. Today, say annyeonghaseyo to yourself in the mirror, and practice gamsahamnida every time you say thank you.",
+  "sub": "Here's a small task for you. Today, say annyeonghaseyo to yourself in the mirror, and practice gamsahamnida every time you say thank you.",
+  "gap": 0.8,
+  "id": "en67"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Remember, learning a new language takes time and practice. Study a little every day, and you will improve.",
+  "sub": "Remember, learning a new language takes time and practice. Study a little every day, and you will improve.",
+  "gap": 0.8,
+  "id": "en68"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "In our next lesson, we will start learning the Korean alphabet, Hangul.",
+  "sub": "In our next lesson, we will start learning the Korean alphabet, Hangul.",
+  "gap": 0.55,
+  "id": "en69"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Don't forget to subscribe, like this video, and turn on notifications. See you in Lesson Two!",
+  "sub": "Don't forget to subscribe, like this video, and turn on notifications. See you in Lesson Two!",
+  "gap": 1.0,
+  "id": "en70"
+ }
+]

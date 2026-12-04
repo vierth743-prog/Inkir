@@ -1,0 +1,283 @@
+1
+00:00:07,000 --> 00:00:10,529
+Hello, everyone! Welcome to our Korean language course.
+
+2
+00:00:10,579 --> 00:00:19,218
+Are you interested in Korean culture, Korean music, Korean dramas, or traveling to South Korea? Then this course is perfect for you!
+
+3
+00:00:19,268 --> 00:00:23,661
+Today, we are starting our Korean learning journey from zero.
+
+4
+00:00:23,961 --> 00:00:31,458
+You don't need to know anything about Korean yet. No letters, no words, no grammar. Just bring your curiosity.
+
+5
+00:00:31,508 --> 00:00:38,863
+In this first lesson, we'll talk about what the Korean language is, where it comes from, and how its amazing alphabet works.
+
+6
+00:00:38,913 --> 00:00:49,020
+We'll look at everything you'll learn in this course, and at the end, you'll say your very first Korean words. So grab a notebook, get comfortable, and let's begin!
+
+7
+00:00:55,620 --> 00:01:00,026
+Korean is the language spoken in South Korea and North Korea.
+
+8
+00:01:00,076 --> 00:01:07,620
+It has a unique writing system and fascinating grammar. Millions of people around the world are learning Korean.
+
+9
+00:01:07,920 --> 00:01:19,355
+About 80 million people speak Korean as their first language. You'll also hear it in Korean communities all over the world, from China and Japan to the United States, Canada and Central Asia.
+
+10
+00:01:19,655 --> 00:01:29,014
+Linguists often describe Korean as a language isolate. That means it has no clearly proven relatives, which makes it quite special.
+
+11
+00:01:29,314 --> 00:01:40,958
+Korean grammar has a few surprises for English speakers. In English, we say: I eat rice. In Korean, the verb comes at the end, so it's more like: I rice eat.
+
+12
+00:01:41,258 --> 00:01:51,029
+Korean also changes the way you speak depending on who you're talking to. You'll use polite forms with strangers and elders, and casual forms with close friends.
+
+13
+00:01:51,079 --> 00:01:56,089
+Don't worry if that sounds like a lot. We'll take it one small step at a time.
+
+14
+00:02:02,689 --> 00:02:05,683
+The Korean alphabet is called Hangul.
+
+15
+00:02:05,733 --> 00:02:09,914
+It was created during the Joseon Dynasty under King Sejong.
+
+16
+00:02:09,964 --> 00:02:22,332
+King Sejong and his scholars completed it in 1443, and it was officially introduced in 1446, in a document called Hunminjeongeum: "the correct sounds for the instruction of the people."
+
+17
+00:02:22,632 --> 00:02:31,578
+Before Hangul, Koreans wrote with Chinese characters, which took years to learn. Hangul gave ordinary people a way to read and write.
+
+18
+00:02:31,878 --> 00:02:36,491
+Hangul is designed to represent the sounds of the Korean language.
+
+19
+00:02:36,541 --> 00:02:49,812
+Some consonants are drawn from the shape of the mouth and tongue as you make each sound. The basic vowels come from three ideas: a dot for the sky, a flat line for the earth, and a standing line for a person.
+
+20
+00:02:50,112 --> 00:02:59,348
+Modern Hangul uses 24 basic letters: 14 consonants and 10 vowels. And the letters are grouped together into syllable blocks.
+
+21
+00:02:59,648 --> 00:03:12,672
+For example, three letters, h, a, and n, join together to make one block that sounds like "han." Three more letters make the block "geul." Put them side by side, and you have the word: Hangul.
+
+22
+00:03:12,722 --> 00:03:14,173
+한글 (Hangul)
+
+23
+00:03:14,223 --> 00:03:19,414
+In South Korea, people even celebrate Hangul Day every year, on October 9th.
+
+24
+00:03:19,514 --> 00:03:24,077
+In our next lessons, we will learn every letter step by step.
+
+25
+00:03:30,677 --> 00:03:41,579
+Throughout this course, you will learn how to read Korean letters, understand basic grammar, build vocabulary, pronounce words correctly, and communicate in everyday situations.
+
+26
+00:03:42,079 --> 00:03:52,099
+First, the Korean alphabet. Hangul is a wonderful place to start, because it's logical, and many learners can read it after a short time of practice.
+
+27
+00:03:52,399 --> 00:04:00,654
+Second, vocabulary. We'll learn useful words for food, family, numbers, places and everyday life.
+
+28
+00:04:00,954 --> 00:04:09,072
+Third, grammar. You'll see how Korean sentences are built, and how small endings change their meaning and their politeness.
+
+29
+00:04:09,372 --> 00:04:16,530
+Fourth, pronunciation. We'll practice the sounds of Korean slowly and carefully, so people can understand you.
+
+30
+00:04:16,830 --> 00:04:24,480
+And fifth, daily conversations. You'll learn how to greet people, order food, ask for directions, and introduce yourself.
+
+31
+00:04:24,780 --> 00:04:29,181
+Each lesson builds on the one before it, so try to follow them in order.
+
+32
+00:04:35,781 --> 00:04:40,008
+Learning Korean can open many exciting opportunities.
+
+33
+00:04:40,058 --> 00:04:49,305
+You can understand Korean movies and music, travel around Korea, communicate with local people, and even study or work in South Korea.
+
+34
+00:04:49,705 --> 00:04:59,844
+Imagine watching your favorite Korean drama and catching the jokes before you read the subtitles. Or singing along to a song and really knowing what the words mean.
+
+35
+00:05:00,144 --> 00:05:10,287
+Imagine ordering bibimbap in a small restaurant in Seoul, chatting with a shopkeeper at a traditional market, or asking for directions on a busy street.
+
+36
+00:05:10,587 --> 00:05:20,503
+South Korea is also home to many universities and companies that welcome international students and workers. Korean can be a real advantage for your future.
+
+37
+00:05:20,803 --> 00:05:27,276
+And most of all, learning a language is a way to connect with people, and to understand a whole new culture.
+
+38
+00:05:33,876 --> 00:05:41,106
+Now it's time for the fun part! Let's learn your first five Korean expressions. Listen carefully and repeat after me.
+
+39
+00:05:41,606 --> 00:05:42,927
+안녕하세요 (Annyeonghaseyo)
+
+40
+00:05:42,977 --> 00:05:44,880
+Annyeonghaseyo. Hello!
+
+41
+00:05:47,580 --> 00:05:49,380
+안녕하세요 (Annyeonghaseyo)
+
+42
+00:05:50,972 --> 00:05:55,699
+You can use it any time of day, with almost anyone. It's polite and friendly.
+
+43
+00:05:56,399 --> 00:05:57,729
+감사합니다 (Gamsahamnida)
+
+44
+00:05:57,779 --> 00:06:00,223
+Gamsahamnida. Thank you!
+
+45
+00:06:02,923 --> 00:06:04,723
+감사합니다 (Gamsahamnida)
+
+46
+00:06:06,168 --> 00:06:12,819
+This is a polite way to say thank you. It's perfect for shops, restaurants, and people you've just met.
+
+47
+00:06:13,519 --> 00:06:14,479
+네 (Ne)
+
+48
+00:06:14,529 --> 00:06:16,376
+Ne. Yes!
+
+49
+00:06:19,076 --> 00:06:20,876
+네 (Ne)
+
+50
+00:06:21,854 --> 00:06:26,433
+Ne is short and simple. You'll hear it all the time in Korean conversations.
+
+51
+00:06:27,133 --> 00:06:28,268
+아니요 (Aniyo)
+
+52
+00:06:28,318 --> 00:06:30,118
+Aniyo. No!
+
+53
+00:06:32,746 --> 00:06:34,546
+아니요 (Aniyo)
+
+54
+00:06:35,672 --> 00:06:38,179
+Aniyo is the polite way to say no.
+
+55
+00:06:38,879 --> 00:06:40,447
+안녕히 가세요 (Annyeonghi gaseyo)
+
+56
+00:06:40,497 --> 00:06:42,556
+Annyeonghi gaseyo. Goodbye!
+
+57
+00:06:45,256 --> 00:06:47,056
+안녕히 가세요 (Annyeonghi gaseyo)
+
+58
+00:06:48,595 --> 00:06:53,832
+Say this to someone who is leaving. It literally means: go in peace.
+
+59
+00:06:54,532 --> 00:06:58,376
+Let's review them one more time. Repeat after me.
+
+60
+00:06:58,876 --> 00:07:00,676
+안녕하세요 (Annyeonghaseyo) – Hello
+
+61
+00:07:02,546 --> 00:07:04,346
+감사합니다 (Gamsahamnida) – Thank you
+
+62
+00:07:06,236 --> 00:07:08,036
+네 (Ne) – Yes
+
+63
+00:07:09,467 --> 00:07:11,267
+아니요 (Aniyo) – No
+
+64
+00:07:12,907 --> 00:07:14,707
+안녕히 가세요 (Annyeonghi gaseyo) – Goodbye
+
+65
+00:07:16,786 --> 00:07:19,653
+Wonderful! You just spoke Korean.
+
+66
+00:07:26,253 --> 00:07:30,369
+Congratulations! You have completed your first Korean lesson.
+
+67
+00:07:30,419 --> 00:07:42,015
+Today, you learned that Korean is spoken by about 80 million people, that its alphabet, Hangul, was created under King Sejong, and you said your first five Korean words.
+
+68
+00:07:42,315 --> 00:07:51,054
+Here's a small task for you. Today, say annyeonghaseyo to yourself in the mirror, and practice gamsahamnida every time you say thank you.
+
+69
+00:07:51,354 --> 00:07:58,279
+Remember, learning a new language takes time and practice. Study a little every day, and you will improve.
+
+70
+00:07:58,579 --> 00:08:03,335
+In our next lesson, we will start learning the Korean alphabet, Hangul.
+
+71
+00:08:03,385 --> 00:08:09,852
+Don't forget to subscribe, like this video, and turn on notifications. See you in Lesson Two!
