@@ -1,0 +1,1619 @@
+[
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Hello, everyone! Welcome back to our Korean language course.",
+  "sub": "Hello, everyone! Welcome back to our Korean language course.",
+  "gap": 0.55,
+  "k": null,
+  "id": "en000"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "In our first lesson, we introduced the Korean language.",
+  "sub": "In our first lesson, we introduced the Korean language.",
+  "gap": 0.55,
+  "k": null,
+  "id": "en001"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Today, we are going to learn something very important: the Korean alphabet, called Hangul.",
+  "sub": "Today, we are going to learn something very important: the Korean alphabet, called Hangul.",
+  "gap": 0.8,
+  "k": "hangul",
+  "id": "en002"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "By the end of this video, you'll read and pronounce ten basic Korean vowels, and you'll even read your first Korean words.",
+  "sub": "By the end of this video, you'll read and pronounce ten basic Korean vowels, and you'll even read your first Korean words.",
+  "gap": 0.7,
+  "k": null,
+  "id": "en003"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Grab a pen and some paper. Writing each letter as you learn it helps you remember it much faster.",
+  "sub": "Grab a pen and some paper. Writing each letter as you learn it helps you remember it much faster.",
+  "gap": 0.7,
+  "k": null,
+  "id": "en004"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "This lesson is for complete beginners, so we'll go slowly, one vowel at a time.",
+  "sub": "This lesson is for complete beginners, so we'll go slowly, one vowel at a time.",
+  "gap": 0.7,
+  "k": null,
+  "id": "en005"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Let's get started!",
+  "sub": "Let's get started!",
+  "gap": 1.4,
+  "k": null,
+  "id": "en006"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Hangul is the Korean writing system.",
+  "sub": "Hangul is the Korean writing system.",
+  "gap": 0.4,
+  "k": null,
+  "id": "en007"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "한글",
+  "sub": "한글 = Hangul",
+  "gap": 0.9,
+  "k": "model",
+  "lead": 0,
+  "id": "ko008"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "It has fourteen basic consonants and ten basic vowels.",
+  "sub": "It has 14 basic consonants and 10 basic vowels.",
+  "gap": 0.9,
+  "k": "counts",
+  "id": "en009"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Here's something beautiful about Hangul: the basic vowels are built from just three simple shapes.",
+  "sub": "Here's something beautiful about Hangul: the basic vowels are built from just three simple shapes.",
+  "gap": 0.6,
+  "k": "three",
+  "id": "en010"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "A dot, for the sky.",
+  "sub": "A dot, for the sky.",
+  "gap": 0.5,
+  "k": "sky",
+  "id": "en011"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "A flat line, for the earth.",
+  "sub": "A flat line, for the earth.",
+  "gap": 0.5,
+  "k": "earth",
+  "id": "en012"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "And a standing line, for a person.",
+  "sub": "And a standing line, for a person.",
+  "gap": 0.8,
+  "k": "person",
+  "id": "en013"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Today, the dot is written as a short stroke. Watch how these three shapes build every vowel in this lesson.",
+  "sub": "Today, the dot is written as a short stroke. Watch how these three shapes build every vowel in this lesson.",
+  "gap": 0.9,
+  "k": "stroke",
+  "id": "en014"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "When you write Hangul, draw the strokes from top to bottom, and from left to right.",
+  "sub": "When you write Hangul, draw the strokes from top to bottom, and from left to right.",
+  "gap": 0.9,
+  "k": "order",
+  "id": "en015"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Today, we will focus on the basic vowels.",
+  "sub": "Today, we will focus on the basic vowels.",
+  "gap": 0.5,
+  "k": null,
+  "id": "en016"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Listen carefully and repeat after me.",
+  "sub": "Listen carefully and repeat after me.",
+  "gap": 1.4,
+  "k": null,
+  "id": "en017"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Let's learn five basic Korean vowels.",
+  "sub": "Let's learn five basic Korean vowels.",
+  "gap": 0.9,
+  "k": null,
+  "id": "en018"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "First: ah.",
+  "sub": "First, ㅏ, A.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   0
+  ],
+  "id": "en019"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "A standing line with a short stroke on the right. It sounds similar to 'ah'. Open your mouth wide and relaxed.",
+  "sub": "A standing line with a short stroke on the right. It sounds similar to 'ah'. Open your mouth wide and relaxed.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   0
+  ],
+  "id": "en020"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "아",
+  "sub": "ㅏ – A",
+  "gap": 0.9,
+  "k": [
+   "model",
+   0
+  ],
+  "lead": 0,
+  "id": "ko021"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Repeat after me: ah.",
+  "sub": "Repeat after me: A.",
+  "gap": 3.4,
+  "k": [
+   "repeat",
+   0
+  ],
+  "id": "en022"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "아",
+  "sub": "ㅏ – A",
+  "gap": 3.2,
+  "k": [
+   "again",
+   0
+  ],
+  "lead": 0,
+  "id": "ko023"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Next: uh.",
+  "sub": "Next, ㅓ, EO.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   1
+  ],
+  "id": "en024"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Now the short stroke moves to the left. It sounds similar to 'uh', with an open mouth, a bit like the 'o' in 'son'.",
+  "sub": "Now the short stroke moves to the left. It sounds similar to 'uh', with an open mouth, a bit like the 'o' in 'son'.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   1
+  ],
+  "id": "en025"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "어",
+  "sub": "ㅓ – EO",
+  "gap": 0.9,
+  "k": [
+   "model",
+   1
+  ],
+  "lead": 0,
+  "id": "ko026"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Repeat: uh.",
+  "sub": "Repeat: EO.",
+  "gap": 3.4,
+  "k": [
+   "repeat",
+   1
+  ],
+  "id": "en027"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "어",
+  "sub": "ㅓ – EO",
+  "gap": 3.2,
+  "k": [
+   "again",
+   1
+  ],
+  "lead": 0,
+  "id": "ko028"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Now: oh.",
+  "sub": "Now, ㅗ, O.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   2
+  ],
+  "id": "en029"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "A flat line with a short stroke pointing up. Say 'oh', with your lips rounded into a small circle.",
+  "sub": "A flat line with a short stroke pointing up. Say 'oh', with your lips rounded into a small circle.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   2
+  ],
+  "id": "en030"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "오",
+  "sub": "ㅗ – O",
+  "gap": 0.9,
+  "k": [
+   "model",
+   2
+  ],
+  "lead": 0,
+  "id": "ko031"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Repeat: oh.",
+  "sub": "Repeat: O.",
+  "gap": 3.4,
+  "k": [
+   "repeat",
+   2
+  ],
+  "id": "en032"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "오",
+  "sub": "ㅗ – O",
+  "gap": 3.2,
+  "k": [
+   "again",
+   2
+  ],
+  "lead": 0,
+  "id": "ko033"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Next: oo.",
+  "sub": "Next, ㅜ, U.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   3
+  ],
+  "id": "en034"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Flip it over: the short stroke points down. Say 'oo', with your lips rounded and pushed forward, like in 'moon'.",
+  "sub": "Flip it over: the short stroke points down. Say 'oo', with your lips rounded and pushed forward, like in 'moon'.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   3
+  ],
+  "id": "en035"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "우",
+  "sub": "ㅜ – U",
+  "gap": 0.9,
+  "k": [
+   "model",
+   3
+  ],
+  "lead": 0,
+  "id": "ko036"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Repeat: oo.",
+  "sub": "Repeat: U.",
+  "gap": 3.4,
+  "k": [
+   "repeat",
+   3
+  ],
+  "id": "en037"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "우",
+  "sub": "ㅜ – U",
+  "gap": 3.2,
+  "k": [
+   "again",
+   3
+  ],
+  "lead": 0,
+  "id": "ko038"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Finally, the vowel we write E, U.",
+  "sub": "Finally, ㅡ, EU.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   4
+  ],
+  "id": "en039"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Just one flat line. This is a Korean vowel without a perfect English equivalent. Keep your lips relaxed and spread, like a small smile, and make the sound at the back of your mouth.",
+  "sub": "Just one flat line. This is a Korean vowel without a perfect English equivalent. Keep your lips relaxed and spread, like a small smile, and make the sound at the back of your mouth.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   4
+  ],
+  "id": "en040"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "으",
+  "sub": "ㅡ – EU",
+  "gap": 0.9,
+  "k": [
+   "model",
+   4
+  ],
+  "lead": 0,
+  "id": "ko041"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Repeat after her.",
+  "sub": "Repeat: EU.",
+  "gap": 3.4,
+  "k": [
+   "repeat",
+   4
+  ],
+  "id": "en042"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "으",
+  "sub": "ㅡ – EU",
+  "gap": 3.2,
+  "k": [
+   "again",
+   4
+  ],
+  "lead": 0,
+  "id": "ko043"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Excellent!",
+  "sub": "Excellent!",
+  "gap": 0.6,
+  "k": null,
+  "id": "en044"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Let's hear all five together.",
+  "sub": "Let's hear all five together.",
+  "gap": 0.5,
+  "k": "all5",
+  "id": "en045"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "아",
+  "sub": "ㅏ – A",
+  "gap": 0.45,
+  "k": [
+   "all5",
+   0
+  ],
+  "lead": 0,
+  "id": "ko046"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "어",
+  "sub": "ㅓ – EO",
+  "gap": 0.45,
+  "k": [
+   "all5",
+   1
+  ],
+  "lead": 0,
+  "id": "ko047"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "오",
+  "sub": "ㅗ – O",
+  "gap": 0.45,
+  "k": [
+   "all5",
+   2
+  ],
+  "lead": 0,
+  "id": "ko048"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "우",
+  "sub": "ㅜ – U",
+  "gap": 0.45,
+  "k": [
+   "all5",
+   3
+  ],
+  "lead": 0,
+  "id": "ko049"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "으",
+  "sub": "ㅡ – EU",
+  "gap": 0.9,
+  "k": [
+   "all5",
+   4
+  ],
+  "lead": 0,
+  "id": "ko050"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Notice the pattern: in the first two, the short stroke sits beside the standing line. In the next two, it sits on the flat line.",
+  "sub": "Notice the pattern: in ㅏ and ㅓ, the short stroke sits beside the standing line. In ㅗ and ㅜ, it sits on the flat line.",
+  "gap": 1.4,
+  "k": "pattern",
+  "id": "en051"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Great job! Now let's learn five more vowels.",
+  "sub": "Great job! Now let's learn five more vowels.",
+  "gap": 0.4,
+  "k": null,
+  "id": "en052"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Listen and repeat each sound carefully.",
+  "sub": "Listen and repeat each sound carefully.",
+  "gap": 0.9,
+  "k": null,
+  "id": "en053"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Ee.",
+  "sub": "ㅣ, I.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   5
+  ],
+  "id": "en054"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "The standing line by itself. It sounds similar to 'ee', like in 'see'. Spread your lips a little.",
+  "sub": "The standing line by itself. It sounds similar to 'ee', like in 'see'. Spread your lips a little.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   5
+  ],
+  "id": "en055"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "이",
+  "sub": "ㅣ – I",
+  "gap": 3.4,
+  "k": [
+   "model",
+   5
+  ],
+  "lead": 0,
+  "id": "ko056"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "이",
+  "sub": "ㅣ – I",
+  "gap": 3.0,
+  "k": [
+   "again",
+   5
+  ],
+  "lead": 0,
+  "id": "ko057"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Now watch what happens when we add a second short stroke. The vowel gets a 'y' sound in front.",
+  "sub": "Now watch what happens when we add a second short stroke. The vowel gets a 'y' sound in front.",
+  "gap": 0.8,
+  "k": "ystroke",
+  "id": "en058"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Yah.",
+  "sub": "ㅑ, YA.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   6
+  ],
+  "id": "en059"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Ah had one short stroke. With two short strokes, it becomes yah.",
+  "sub": "ㅏ was 'ah'. With two short strokes, it becomes 'ya'.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   6
+  ],
+  "id": "en060"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "야",
+  "sub": "ㅑ – YA",
+  "gap": 3.4,
+  "k": [
+   "model",
+   6
+  ],
+  "lead": 0,
+  "id": "ko061"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "야",
+  "sub": "ㅑ – YA",
+  "gap": 3.0,
+  "k": [
+   "again",
+   6
+  ],
+  "lead": 0,
+  "id": "ko062"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Yuh.",
+  "sub": "ㅕ, YEO.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   7
+  ],
+  "id": "en063"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Uh becomes yuh. Keep your mouth open.",
+  "sub": "ㅓ, 'uh', becomes 'yeo'. Keep your mouth open.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   7
+  ],
+  "id": "en064"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "여",
+  "sub": "ㅕ – YEO",
+  "gap": 3.4,
+  "k": [
+   "model",
+   7
+  ],
+  "lead": 0,
+  "id": "ko065"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "여",
+  "sub": "ㅕ – YEO",
+  "gap": 3.0,
+  "k": [
+   "again",
+   7
+  ],
+  "lead": 0,
+  "id": "ko066"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Yoh.",
+  "sub": "ㅛ, YO.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   8
+  ],
+  "id": "en067"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Oh becomes yoh. Keep your lips rounded.",
+  "sub": "ㅗ, 'oh', becomes 'yo'. Keep your lips rounded.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   8
+  ],
+  "id": "en068"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "요",
+  "sub": "ㅛ – YO",
+  "gap": 3.4,
+  "k": [
+   "model",
+   8
+  ],
+  "lead": 0,
+  "id": "ko069"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "요",
+  "sub": "ㅛ – YO",
+  "gap": 3.0,
+  "k": [
+   "again",
+   8
+  ],
+  "lead": 0,
+  "id": "ko070"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "And yoo.",
+  "sub": "And ㅠ, YU.",
+  "gap": 0.5,
+  "k": [
+   "name",
+   9
+  ],
+  "id": "en071"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Oo becomes yoo, just like the English word, you.",
+  "sub": "ㅜ, 'oo', becomes 'yu', just like the English word 'you'.",
+  "gap": 0.6,
+  "k": [
+   "tip",
+   9
+  ],
+  "id": "en072"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "유",
+  "sub": "ㅠ – YU",
+  "gap": 3.4,
+  "k": [
+   "model",
+   9
+  ],
+  "lead": 0,
+  "id": "ko073"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "유",
+  "sub": "ㅠ – YU",
+  "gap": 3.0,
+  "k": [
+   "again",
+   9
+  ],
+  "lead": 0,
+  "id": "ko074"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Let's hear these five together.",
+  "sub": "Let's hear these five together.",
+  "gap": 0.5,
+  "k": "all5b",
+  "id": "en075"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "이",
+  "sub": "ㅣ – I",
+  "gap": 0.45,
+  "k": [
+   "all5b",
+   5
+  ],
+  "lead": 0,
+  "id": "ko076"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "야",
+  "sub": "ㅑ – YA",
+  "gap": 0.45,
+  "k": [
+   "all5b",
+   6
+  ],
+  "lead": 0,
+  "id": "ko077"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "여",
+  "sub": "ㅕ – YEO",
+  "gap": 0.45,
+  "k": [
+   "all5b",
+   7
+  ],
+  "lead": 0,
+  "id": "ko078"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "요",
+  "sub": "ㅛ – YO",
+  "gap": 0.45,
+  "k": [
+   "all5b",
+   8
+  ],
+  "lead": 0,
+  "id": "ko079"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "유",
+  "sub": "ㅠ – YU",
+  "gap": 0.9,
+  "k": [
+   "all5b",
+   9
+  ],
+  "lead": 0,
+  "id": "ko080"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Wonderful! One extra stroke, one extra 'y' sound. That's how logical Hangul is.",
+  "sub": "Wonderful! One extra stroke, one extra 'y' sound. That's how logical Hangul is.",
+  "gap": 1.4,
+  "k": "pairs",
+  "id": "en081"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "In Korean, vowels are often combined with consonants to form syllable blocks.",
+  "sub": "In Korean, vowels are often combined with consonants to form syllable blocks.",
+  "gap": 0.6,
+  "k": "blocks",
+  "id": "en082"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "The letter ieung, at the beginning of a syllable, is silent.",
+  "sub": "The letter ㅇ at the beginning of a syllable is silent.",
+  "gap": 0.6,
+  "k": "ieung",
+  "id": "en083"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "A written syllable always starts with a consonant letter, so when it begins with a vowel sound, we write this silent circle first.",
+  "sub": "A written syllable always starts with a consonant letter, so when it begins with a vowel sound, we write this silent circle first.",
+  "gap": 0.7,
+  "k": null,
+  "id": "en084"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "For example, the circle plus ah becomes one block, pronounced: ah.",
+  "sub": "For example, ㅇ plus ㅏ becomes 아, pronounced A.",
+  "gap": 0.3,
+  "k": "eg",
+  "id": "en085"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "아",
+  "sub": "아 – A",
+  "gap": 0.9,
+  "k": "eg",
+  "lead": 0,
+  "id": "ko086"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "With standing vowels, the circle goes on the left. With flat vowels, it goes on top.",
+  "sub": "With standing vowels, the circle goes on the left. With flat vowels, it goes on top.",
+  "gap": 0.8,
+  "k": "place",
+  "id": "en087"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Let's practice!",
+  "sub": "Let's practice!",
+  "gap": 0.9,
+  "k": null,
+  "id": "en088"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "아",
+  "sub": "아 – A",
+  "gap": 3.0,
+  "k": [
+   "syl",
+   0
+  ],
+  "lead": 0,
+  "id": "ko089"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "어",
+  "sub": "어 – EO",
+  "gap": 3.0,
+  "k": [
+   "syl",
+   1
+  ],
+  "lead": 0,
+  "id": "ko090"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "오",
+  "sub": "오 – O",
+  "gap": 3.0,
+  "k": [
+   "syl",
+   2
+  ],
+  "lead": 0,
+  "id": "ko091"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "우",
+  "sub": "우 – U",
+  "gap": 3.0,
+  "k": [
+   "syl",
+   3
+  ],
+  "lead": 0,
+  "id": "ko092"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "이",
+  "sub": "이 – I",
+  "gap": 3.0,
+  "k": [
+   "syl",
+   5
+  ],
+  "lead": 0,
+  "id": "ko093"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "You can already read real Korean words!",
+  "sub": "You can already read real Korean words!",
+  "gap": 0.6,
+  "k": "words",
+  "id": "en094"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "아이",
+  "sub": "아이 (ai) – child",
+  "gap": 0.5,
+  "k": [
+   "word",
+   "아이"
+  ],
+  "lead": 0,
+  "id": "ko095"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Child.",
+  "sub": "Child.",
+  "gap": 1.4,
+  "k": [
+   "word",
+   "아이"
+  ],
+  "id": "en096"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "오이",
+  "sub": "오이 (oi) – cucumber",
+  "gap": 0.5,
+  "k": [
+   "word",
+   "오이"
+  ],
+  "lead": 0,
+  "id": "ko097"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Cucumber.",
+  "sub": "Cucumber.",
+  "gap": 1.4,
+  "k": [
+   "word",
+   "오이"
+  ],
+  "id": "en098"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "우유",
+  "sub": "우유 (uyu) – milk",
+  "gap": 0.5,
+  "k": [
+   "word",
+   "우유"
+  ],
+  "lead": 0,
+  "id": "ko099"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Milk.",
+  "sub": "Milk.",
+  "gap": 1.4,
+  "k": [
+   "word",
+   "우유"
+  ],
+  "id": "en100"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Now it's your turn! Look at the screen and pronounce each vowel.",
+  "sub": "Now it's your turn! Look at the screen and pronounce each vowel.",
+  "gap": 0.6,
+  "k": null,
+  "id": "en101"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "When a vowel lights up, say it out loud first. Then listen and check.",
+  "sub": "When a vowel lights up, say it out loud first. Then listen and check.",
+  "gap": 3.4,
+  "k": "rules",
+  "id": "en102"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "아",
+  "sub": "ㅏ – A",
+  "gap": 3.4,
+  "k": [
+   "quiz",
+   0
+  ],
+  "lead": 3.0,
+  "id": "ko103"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "어",
+  "sub": "ㅓ – EO",
+  "gap": 3.4,
+  "k": [
+   "quiz",
+   1
+  ],
+  "lead": 3.0,
+  "id": "ko104"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "오",
+  "sub": "ㅗ – O",
+  "gap": 3.4,
+  "k": [
+   "quiz",
+   2
+  ],
+  "lead": 3.0,
+  "id": "ko105"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "우",
+  "sub": "ㅜ – U",
+  "gap": 3.4,
+  "k": [
+   "quiz",
+   3
+  ],
+  "lead": 3.0,
+  "id": "ko106"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "으",
+  "sub": "ㅡ – EU",
+  "gap": 3.4,
+  "k": [
+   "quiz",
+   4
+  ],
+  "lead": 3.0,
+  "id": "ko107"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "이",
+  "sub": "ㅣ – I",
+  "gap": 3.4,
+  "k": [
+   "quiz",
+   5
+  ],
+  "lead": 3.0,
+  "id": "ko108"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "야",
+  "sub": "ㅑ – YA",
+  "gap": 3.4,
+  "k": [
+   "quiz",
+   6
+  ],
+  "lead": 3.0,
+  "id": "ko109"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "여",
+  "sub": "ㅕ – YEO",
+  "gap": 3.4,
+  "k": [
+   "quiz",
+   7
+  ],
+  "lead": 3.0,
+  "id": "ko110"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "요",
+  "sub": "ㅛ – YO",
+  "gap": 3.4,
+  "k": [
+   "quiz",
+   8
+  ],
+  "lead": 3.0,
+  "id": "ko111"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "유",
+  "sub": "ㅠ – YU",
+  "gap": 1.2,
+  "k": [
+   "quiz",
+   9
+  ],
+  "lead": 3.0,
+  "id": "ko112"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Try to remember all ten vowels.",
+  "sub": "Try to remember all ten vowels.",
+  "gap": 0.4,
+  "k": null,
+  "id": "en113"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Pause the video if you need more time.",
+  "sub": "Pause the video if you need more time.",
+  "gap": 0.5,
+  "k": null,
+  "id": "en114"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "One more time, all ten, together.",
+  "sub": "One more time, all ten, together.",
+  "gap": 0.5,
+  "k": "all10",
+  "id": "en115"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "아",
+  "sub": "ㅏ – A",
+  "gap": 0.4,
+  "k": [
+   "all10",
+   0
+  ],
+  "lead": 0,
+  "id": "ko116"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "어",
+  "sub": "ㅓ – EO",
+  "gap": 0.4,
+  "k": [
+   "all10",
+   1
+  ],
+  "lead": 0,
+  "id": "ko117"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "오",
+  "sub": "ㅗ – O",
+  "gap": 0.4,
+  "k": [
+   "all10",
+   2
+  ],
+  "lead": 0,
+  "id": "ko118"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "우",
+  "sub": "ㅜ – U",
+  "gap": 0.4,
+  "k": [
+   "all10",
+   3
+  ],
+  "lead": 0,
+  "id": "ko119"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "으",
+  "sub": "ㅡ – EU",
+  "gap": 0.4,
+  "k": [
+   "all10",
+   4
+  ],
+  "lead": 0,
+  "id": "ko120"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "이",
+  "sub": "ㅣ – I",
+  "gap": 0.4,
+  "k": [
+   "all10",
+   5
+  ],
+  "lead": 0,
+  "id": "ko121"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "야",
+  "sub": "ㅑ – YA",
+  "gap": 0.4,
+  "k": [
+   "all10",
+   6
+  ],
+  "lead": 0,
+  "id": "ko122"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "여",
+  "sub": "ㅕ – YEO",
+  "gap": 0.4,
+  "k": [
+   "all10",
+   7
+  ],
+  "lead": 0,
+  "id": "ko123"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "요",
+  "sub": "ㅛ – YO",
+  "gap": 0.4,
+  "k": [
+   "all10",
+   8
+  ],
+  "lead": 0,
+  "id": "ko124"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "유",
+  "sub": "ㅠ – YU",
+  "gap": 0.9,
+  "k": [
+   "all10",
+   9
+  ],
+  "lead": 0,
+  "id": "ko125"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Practice makes progress!",
+  "sub": "Practice makes progress!",
+  "gap": 1.4,
+  "k": null,
+  "id": "en126"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Let's test what you have learned!",
+  "sub": "Let's test what you have learned!",
+  "gap": 0.8,
+  "k": null,
+  "id": "en127"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Question one: Which vowel sounds like ee?",
+  "sub": "Question one: Which vowel sounds like ee?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   0
+  ],
+  "id": "en128"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "That's right!",
+  "sub": "That's right, ㅣ!",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   0
+  ],
+  "id": "en129"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "이",
+  "sub": "ㅣ – I",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   0
+  ],
+  "lead": 0,
+  "id": "ko130"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Question two: Which vowel sounds like yo?",
+  "sub": "Question two: Which vowel sounds like yo?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   1
+  ],
+  "id": "en131"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Correct!",
+  "sub": "Correct, ㅛ!",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   1
+  ],
+  "id": "en132"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "요",
+  "sub": "ㅛ – YO",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   1
+  ],
+  "lead": 0,
+  "id": "ko133"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Question three: Which vowel sounds like ah?",
+  "sub": "Question three: Which vowel sounds like ah?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   2
+  ],
+  "id": "en134"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Excellent!",
+  "sub": "Excellent, ㅏ!",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   2
+  ],
+  "id": "en135"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "아",
+  "sub": "ㅏ – A",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   2
+  ],
+  "lead": 0,
+  "id": "ko136"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Congratulations! Today, you learned ten basic Korean vowels.",
+  "sub": "Congratulations! Today, you learned ten basic Korean vowels.",
+  "gap": 0.6,
+  "k": null,
+  "id": "en137"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Practice them every day. Write each one five times, and say it out loud as you write.",
+  "sub": "Practice them every day. Write each one five times, and say it out loud as you write.",
+  "gap": 0.7,
+  "k": null,
+  "id": "en138"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "In our next lesson, we will learn the basic Korean consonants.",
+  "sub": "In our next lesson, we will learn the basic Korean consonants.",
+  "gap": 0.6,
+  "k": "next",
+  "id": "en139"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Three. See you next time!",
+  "sub": "Don't forget to subscribe, like this video, and join us for Lesson Three. See you next time!",
+  "gap": 1.0,
+  "k": "bye",
+  "id": "en140"
+ }
+]
