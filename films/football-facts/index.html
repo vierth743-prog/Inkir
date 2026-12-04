@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Football Facts</title>
+<style>
+@font-face{font-family:'Inter Tight';src:url(fonts/InterTight.ttf);font-weight:100 900;font-display:block}
+@font-face{font-family:'JetBrains Mono';src:url(fonts/JetBrainsMono.ttf);font-weight:100 800;font-display:block}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+await Promise.all(['900 40px "Inter Tight"','800 40px "Inter Tight"','500 20px "JetBrains Mono"','700 20px "JetBrains Mono"'].map(f=>document.fonts.load(f,'АБВ149:0ЁЮ')));
+await import('./main.js');
+</script></body></html>
