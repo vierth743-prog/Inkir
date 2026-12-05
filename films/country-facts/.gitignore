@@ -1,0 +1,5 @@
+out/
+raw/
+voice/*.wav
+music/score.wav
+fonts/*.ttf
