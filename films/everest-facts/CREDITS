@@ -1,0 +1,6 @@
+Эверест: факты — credits for third-party material
+Style: Lemo-Opuscar "Risograph Print" (github.com/lemomo-ai/lemo-opuscar); print shader engine/riso.js and engine/draw.js copied from the style demo (see the library's LICENSE).
+All drawings, layouts and animation in main.js are original to this film.
+Voice: ElevenLabs text-to-speech, model eleven_multilingual_v2, voice ID CwhRBWXzGAHq8TQ4Fs17 (use subject to the user's ElevenLabs plan and terms).
+Music: original score (music/score.py) performed with Lemo-Opuscar sampler instruments (VCSL / VSCO 2 CE samples, CC0 1.0).
+Fonts (SIL Open Font License 1.1): Inter Tight, Jost.
