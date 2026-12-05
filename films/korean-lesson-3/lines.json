@@ -1,0 +1,1619 @@
+[
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Hello, everyone! Welcome back to our Korean course.",
+  "sub": "Hello, everyone! Welcome back to our Korean course.",
+  "gap": 0.55,
+  "k": null,
+  "id": "en000"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Last time, you learned the ten basic Korean vowels.",
+  "sub": "Last time, you learned the ten basic Korean vowels.",
+  "gap": 0.6,
+  "k": "vowels",
+  "id": "en001"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Today, we'll learn the other half of Hangul: the fourteen basic consonants.",
+  "sub": "Today, we'll learn the other half of Hangul: the fourteen basic consonants.",
+  "gap": 0.8,
+  "k": "hangul",
+  "id": "en002"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "By the end of this lesson, you'll read syllables like ga, na and da, and your first real words with consonants.",
+  "sub": "By the end of this lesson, you'll read syllables like ga, na and da, and your first real words with consonants.",
+  "gap": 0.7,
+  "k": "goal",
+  "id": "en003"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Keep your pen and paper ready, and write each letter as you hear it.",
+  "sub": "Keep your pen and paper ready, and write each letter as you hear it.",
+  "gap": 0.7,
+  "k": "pen",
+  "id": "en004"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Let's get started!",
+  "sub": "Let's get started!",
+  "gap": 1.4,
+  "k": null,
+  "id": "en005"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Here's the clever part: the basic consonants are pictures of your mouth.",
+  "sub": "Here's the clever part: the basic consonants are pictures of your mouth.",
+  "gap": 0.7,
+  "k": "pictures",
+  "id": "en006"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Gee-yuk is the back of your tongue, lifted toward the roof of your mouth.",
+  "sub": "Giyeok is the back of your tongue, lifted toward the roof of your mouth.",
+  "gap": 0.5,
+  "k": [
+   "base",
+   0
+  ],
+  "id": "en007"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Nee-un is the tip of your tongue, touching behind your top teeth.",
+  "sub": "Nieun is the tip of your tongue, touching behind your top teeth.",
+  "gap": 0.5,
+  "k": [
+   "base",
+   1
+  ],
+  "id": "en008"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Mee-um is the shape of your mouth.",
+  "sub": "Mieum is the shape of your mouth.",
+  "gap": 0.5,
+  "k": [
+   "base",
+   2
+  ],
+  "id": "en009"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Shee-ot is a tooth.",
+  "sub": "Siot is a tooth.",
+  "gap": 0.5,
+  "k": [
+   "base",
+   3
+  ],
+  "id": "en010"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "And ee-ung is the round opening of your throat.",
+  "sub": "And ieung is the round opening of your throat.",
+  "gap": 0.8,
+  "k": [
+   "base",
+   4
+  ],
+  "id": "en011"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Add a stroke, and the sound gets stronger.",
+  "sub": "Add a stroke, and the sound gets stronger.",
+  "gap": 0.6,
+  "k": "add",
+  "id": "en012"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "So once you know these five shapes, the other nine are easy to remember.",
+  "sub": "So once you know these five shapes, the other nine are easy to remember.",
+  "gap": 0.8,
+  "k": "families",
+  "id": "en013"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Draw the strokes from top to bottom, and from left to right, just like the vowels.",
+  "sub": "Draw the strokes from top to bottom, and from left to right, just like the vowels.",
+  "gap": 0.8,
+  "k": "order",
+  "id": "en014"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "A consonant needs a vowel to be heard, so we'll say each one with ah. Listen, then repeat.",
+  "sub": "A consonant needs a vowel to be heard, so we'll say each one with ah. Listen, then repeat.",
+  "gap": 1.4,
+  "k": "withA",
+  "id": "en015"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Let's learn the first seven consonants. After each sound, say it out loud.",
+  "sub": "Let's learn the first seven consonants. After each sound, say it out loud.",
+  "gap": 0.9,
+  "k": null,
+  "id": "en016"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "First: gee-yuk.",
+  "sub": "First, ㄱ, giyeok.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   0
+  ],
+  "id": "en017"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Its shape is the back of your tongue, lifted to the roof of your mouth. A soft sound, between 'g' and 'k'.",
+  "sub": "Its shape is the back of your tongue, lifted to the roof of your mouth. A soft sound, between 'g' and 'k'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   0
+  ],
+  "id": "en018"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "기역. 가.",
+  "sub": "ㄱ giyeok – 가 ga",
+  "gap": 2.8,
+  "k": [
+   "model",
+   0
+  ],
+  "lead": 0,
+  "id": "ko019"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "가",
+  "sub": "가 – ga",
+  "gap": 2.3,
+  "k": [
+   "again",
+   0
+  ],
+  "lead": 0,
+  "id": "ko020"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Next: nee-un.",
+  "sub": "Next, ㄴ, nieun.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   1
+  ],
+  "id": "en021"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "The tip of your tongue, touching behind your top teeth. It sounds like the 'n' in 'no'.",
+  "sub": "The tip of your tongue, touching behind your top teeth. It sounds like the 'n' in 'no'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   1
+  ],
+  "id": "en022"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "니은. 나.",
+  "sub": "ㄴ nieun – 나 na",
+  "gap": 2.8,
+  "k": [
+   "model",
+   1
+  ],
+  "lead": 0,
+  "id": "ko023"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "나",
+  "sub": "나 – na",
+  "gap": 2.3,
+  "k": [
+   "again",
+   1
+  ],
+  "lead": 0,
+  "id": "ko024"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Now: dee-gut.",
+  "sub": "Now, ㄷ, digeut.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   2
+  ],
+  "id": "en025"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Nee-un with a line on top. A soft sound, between 'd' and 't'.",
+  "sub": "Nieun with a line on top. A soft sound, between 'd' and 't'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   2
+  ],
+  "id": "en026"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "디귿. 다.",
+  "sub": "ㄷ digeut – 다 da",
+  "gap": 2.8,
+  "k": [
+   "model",
+   2
+  ],
+  "lead": 0,
+  "id": "ko027"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "다",
+  "sub": "다 – da",
+  "gap": 2.3,
+  "k": [
+   "again",
+   2
+  ],
+  "lead": 0,
+  "id": "ko028"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Next: ree-ul.",
+  "sub": "Next, ㄹ, rieul.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   3
+  ],
+  "id": "en029"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Three strokes, like a little zigzag. A light flick of the tongue, between 'r' and 'l'.",
+  "sub": "Three strokes, like a little zigzag. A light flick of the tongue, between 'r' and 'l'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   3
+  ],
+  "id": "en030"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "리을. 라.",
+  "sub": "ㄹ rieul – 라 ra",
+  "gap": 2.8,
+  "k": [
+   "model",
+   3
+  ],
+  "lead": 0,
+  "id": "ko031"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "라",
+  "sub": "라 – ra",
+  "gap": 2.3,
+  "k": [
+   "again",
+   3
+  ],
+  "lead": 0,
+  "id": "ko032"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Now: mee-um.",
+  "sub": "Now, ㅁ, mieum.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   4
+  ],
+  "id": "en033"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "A square: the shape of your mouth. It sounds like the 'm' in 'mom'.",
+  "sub": "A square: the shape of your mouth. It sounds like the 'm' in 'mom'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   4
+  ],
+  "id": "en034"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "미음. 마.",
+  "sub": "ㅁ mieum – 마 ma",
+  "gap": 2.8,
+  "k": [
+   "model",
+   4
+  ],
+  "lead": 0,
+  "id": "ko035"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "마",
+  "sub": "마 – ma",
+  "gap": 2.3,
+  "k": [
+   "again",
+   4
+  ],
+  "lead": 0,
+  "id": "ko036"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Next: bee-up.",
+  "sub": "Next, ㅂ, bieup.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   5
+  ],
+  "id": "en037"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "A square with two little ears. A soft sound, between 'b' and 'p'.",
+  "sub": "A square with two little ears. A soft sound, between 'b' and 'p'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   5
+  ],
+  "id": "en038"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "비읍. 바.",
+  "sub": "ㅂ bieup – 바 ba",
+  "gap": 2.8,
+  "k": [
+   "model",
+   5
+  ],
+  "lead": 0,
+  "id": "ko039"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "바",
+  "sub": "바 – ba",
+  "gap": 2.3,
+  "k": [
+   "again",
+   5
+  ],
+  "lead": 0,
+  "id": "ko040"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "And: shee-ot.",
+  "sub": "And, ㅅ, siot.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   6
+  ],
+  "id": "en041"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "The shape of a tooth. It sounds like the 's' in 'sun'.",
+  "sub": "The shape of a tooth. It sounds like the 's' in 'sun'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   6
+  ],
+  "id": "en042"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "시옷. 사.",
+  "sub": "ㅅ siot – 사 sa",
+  "gap": 2.8,
+  "k": [
+   "model",
+   6
+  ],
+  "lead": 0,
+  "id": "ko043"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "사",
+  "sub": "사 – sa",
+  "gap": 2.3,
+  "k": [
+   "again",
+   6
+  ],
+  "lead": 0,
+  "id": "ko044"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Great! All seven together.",
+  "sub": "Great! All seven together.",
+  "gap": 0.5,
+  "k": "all7",
+  "id": "en045"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "가",
+  "sub": "가 – ga",
+  "gap": 0.4,
+  "k": [
+   "all7",
+   0
+  ],
+  "lead": 0,
+  "id": "ko046"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "나",
+  "sub": "나 – na",
+  "gap": 0.4,
+  "k": [
+   "all7",
+   1
+  ],
+  "lead": 0,
+  "id": "ko047"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "다",
+  "sub": "다 – da",
+  "gap": 0.4,
+  "k": [
+   "all7",
+   2
+  ],
+  "lead": 0,
+  "id": "ko048"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "라",
+  "sub": "라 – ra",
+  "gap": 0.4,
+  "k": [
+   "all7",
+   3
+  ],
+  "lead": 0,
+  "id": "ko049"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "마",
+  "sub": "마 – ma",
+  "gap": 0.4,
+  "k": [
+   "all7",
+   4
+  ],
+  "lead": 0,
+  "id": "ko050"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "바",
+  "sub": "바 – ba",
+  "gap": 0.4,
+  "k": [
+   "all7",
+   5
+  ],
+  "lead": 0,
+  "id": "ko051"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "사",
+  "sub": "사 – sa",
+  "gap": 1.4,
+  "k": [
+   "all7",
+   6
+  ],
+  "lead": 0,
+  "id": "ko052"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Now the last seven. Listen for the puff of air in some of them.",
+  "sub": "Now the last seven. Listen for the puff of air in some of them.",
+  "gap": 0.9,
+  "k": null,
+  "id": "en053"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "First: ee-ung.",
+  "sub": "First, ㅇ, ieung.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   7
+  ],
+  "id": "en054"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "The round opening of your throat. You know it: silent at the start of a syllable. At the end, it sounds like the 'ng' in 'sing'.",
+  "sub": "The round opening of your throat. You know it: silent at the start of a syllable. At the end, it sounds like the 'ng' in 'sing'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   7
+  ],
+  "id": "en055"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "이응. 아.",
+  "sub": "ㅇ ieung – 아 a",
+  "gap": 2.8,
+  "k": [
+   "model",
+   7
+  ],
+  "lead": 0,
+  "id": "ko056"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "아",
+  "sub": "아 – a",
+  "gap": 2.3,
+  "k": [
+   "again",
+   7
+  ],
+  "lead": 0,
+  "id": "ko057"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Next: jee-ut.",
+  "sub": "Next, ㅈ, jieut.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   8
+  ],
+  "id": "en058"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Shee-ot with a line on top. Like the 'j' in 'jam', but softer.",
+  "sub": "Siot with a line on top. Like the 'j' in 'jam', but softer.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   8
+  ],
+  "id": "en059"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "지읒. 자.",
+  "sub": "ㅈ jieut – 자 ja",
+  "gap": 2.8,
+  "k": [
+   "model",
+   8
+  ],
+  "lead": 0,
+  "id": "ko060"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "자",
+  "sub": "자 – ja",
+  "gap": 2.3,
+  "k": [
+   "again",
+   8
+  ],
+  "lead": 0,
+  "id": "ko061"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Now watch: add a stroke, add a puff of air.",
+  "sub": "Now watch: add a stroke, add a puff of air.",
+  "gap": 0.7,
+  "k": "puff",
+  "id": "en062"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Now: chee-ut.",
+  "sub": "Now, ㅊ, chieut.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   9
+  ],
+  "id": "en063"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "One more short stroke on top, and a puff of air: 'ch', like in 'church'.",
+  "sub": "One more short stroke on top, and a puff of air: 'ch', like in 'church'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   9
+  ],
+  "id": "en064"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "치읓. 차.",
+  "sub": "ㅊ chieut – 차 cha",
+  "gap": 2.8,
+  "k": [
+   "model",
+   9
+  ],
+  "lead": 0,
+  "id": "ko065"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "차",
+  "sub": "차 – cha",
+  "gap": 2.3,
+  "k": [
+   "again",
+   9
+  ],
+  "lead": 0,
+  "id": "ko066"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Next: kee-uk.",
+  "sub": "Next, ㅋ, kieuk.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   10
+  ],
+  "id": "en067"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Gee-yuk with one extra stroke. The same place in your mouth, with a strong puff of air: 'k'.",
+  "sub": "Giyeok with one extra stroke. The same place in your mouth, with a strong puff of air: 'k'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   10
+  ],
+  "id": "en068"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "키읔. 카.",
+  "sub": "ㅋ kieuk – 카 ka",
+  "gap": 2.8,
+  "k": [
+   "model",
+   10
+  ],
+  "lead": 0,
+  "id": "ko069"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "카",
+  "sub": "카 – ka",
+  "gap": 2.3,
+  "k": [
+   "again",
+   10
+  ],
+  "lead": 0,
+  "id": "ko070"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Now: tee-ut.",
+  "sub": "Now, ㅌ, tieut.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   11
+  ],
+  "id": "en071"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Dee-gut with one extra stroke, and a puff of air: a strong 't'.",
+  "sub": "Digeut with one extra stroke, and a puff of air: a strong 't'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   11
+  ],
+  "id": "en072"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "티읕. 타.",
+  "sub": "ㅌ tieut – 타 ta",
+  "gap": 2.8,
+  "k": [
+   "model",
+   11
+  ],
+  "lead": 0,
+  "id": "ko073"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "타",
+  "sub": "타 – ta",
+  "gap": 2.3,
+  "k": [
+   "again",
+   11
+  ],
+  "lead": 0,
+  "id": "ko074"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Next: pee-up.",
+  "sub": "Next, ㅍ, pieup.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   12
+  ],
+  "id": "en075"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "A stronger cousin of bee-up, with a puff of air: 'p', like in 'pop'.",
+  "sub": "A stronger cousin of bieup, with a puff of air: 'p', like in 'pop'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   12
+  ],
+  "id": "en076"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "피읖. 파.",
+  "sub": "ㅍ pieup – 파 pa",
+  "gap": 2.8,
+  "k": [
+   "model",
+   12
+  ],
+  "lead": 0,
+  "id": "ko077"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "파",
+  "sub": "파 – pa",
+  "gap": 2.3,
+  "k": [
+   "again",
+   12
+  ],
+  "lead": 0,
+  "id": "ko078"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "And finally: hee-ut.",
+  "sub": "And finally, ㅎ, hieut.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   13
+  ],
+  "id": "en079"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "A circle wearing a little hat. It sounds like the 'h' in 'hello'.",
+  "sub": "A circle wearing a little hat. It sounds like the 'h' in 'hello'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   13
+  ],
+  "id": "en080"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "히읗. 하.",
+  "sub": "ㅎ hieut – 하 ha",
+  "gap": 2.8,
+  "k": [
+   "model",
+   13
+  ],
+  "lead": 0,
+  "id": "ko081"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "하",
+  "sub": "하 – ha",
+  "gap": 2.3,
+  "k": [
+   "again",
+   13
+  ],
+  "lead": 0,
+  "id": "ko082"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Now the pairs: soft, then strong with air.",
+  "sub": "Now the pairs: soft, then strong with air.",
+  "gap": 0.6,
+  "k": "pairs",
+  "id": "en083"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "가, 카",
+  "sub": "가 ga – 카 ka",
+  "gap": 1.2,
+  "k": [
+   "pair",
+   0
+  ],
+  "lead": 0,
+  "id": "ko084"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "다, 타",
+  "sub": "다 da – 타 ta",
+  "gap": 1.2,
+  "k": [
+   "pair",
+   2
+  ],
+  "lead": 0,
+  "id": "ko085"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "바, 파",
+  "sub": "바 ba – 파 pa",
+  "gap": 1.2,
+  "k": [
+   "pair",
+   5
+  ],
+  "lead": 0,
+  "id": "ko086"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "자, 차",
+  "sub": "자 ja – 차 cha",
+  "gap": 1.2,
+  "k": [
+   "pair",
+   8
+  ],
+  "lead": 0,
+  "id": "ko087"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Hold your hand in front of your mouth. On the strong ones, you'll feel the air.",
+  "sub": "Hold your hand in front of your mouth. On the strong ones, you'll feel the air.",
+  "gap": 1.4,
+  "k": "hand",
+  "id": "en088"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Now let's build syllables. The consonant comes first, then the vowel.",
+  "sub": "Now let's build syllables. The consonant comes first, then the vowel.",
+  "gap": 0.6,
+  "k": "build",
+  "id": "en089"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Gee-yuk plus ah makes ga.",
+  "sub": "ㄱ + ㅏ = 가: giyeok plus ah makes ga.",
+  "gap": 0.3,
+  "k": "eg",
+  "id": "en090"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "가",
+  "sub": "가 – ga",
+  "gap": 0.9,
+  "k": "eg",
+  "lead": 0,
+  "id": "ko091"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "With a flat vowel, the consonant sits on top. nee-un plus oo makes nu.",
+  "sub": "With a flat vowel, the consonant sits on top. ㄴ + ㅜ = 누: nu.",
+  "gap": 0.3,
+  "k": "flat",
+  "id": "en092"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "누",
+  "sub": "누 – nu",
+  "gap": 0.9,
+  "k": "flat",
+  "lead": 0,
+  "id": "ko093"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Read these first, then listen.",
+  "sub": "Read these first, then listen.",
+  "gap": 0.9,
+  "k": "read",
+  "id": "en094"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "도",
+  "sub": "도 – do",
+  "gap": 2.8,
+  "k": [
+   "syl",
+   "도"
+  ],
+  "lead": 0,
+  "id": "ko095"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "머",
+  "sub": "머 – meo",
+  "gap": 2.8,
+  "k": [
+   "syl",
+   "머"
+  ],
+  "lead": 0,
+  "id": "ko096"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "수",
+  "sub": "수 – su",
+  "gap": 2.8,
+  "k": [
+   "syl",
+   "수"
+  ],
+  "lead": 0,
+  "id": "ko097"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "히",
+  "sub": "히 – hi",
+  "gap": 2.8,
+  "k": [
+   "syl",
+   "히"
+  ],
+  "lead": 0,
+  "id": "ko098"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "코",
+  "sub": "코 – ko",
+  "gap": 2.8,
+  "k": [
+   "syl",
+   "코"
+  ],
+  "lead": 0,
+  "id": "ko099"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "And now, real Korean words!",
+  "sub": "And now, real Korean words!",
+  "gap": 0.6,
+  "k": "words",
+  "id": "en100"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "나무",
+  "sub": "나무 (namu) – tree",
+  "gap": 0.5,
+  "k": [
+   "word",
+   "나무"
+  ],
+  "lead": 0,
+  "id": "ko101"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Tree.",
+  "sub": "Tree.",
+  "gap": 1.3,
+  "k": [
+   "word",
+   "나무"
+  ],
+  "id": "en102"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "바다",
+  "sub": "바다 (bada) – sea",
+  "gap": 0.5,
+  "k": [
+   "word",
+   "바다"
+  ],
+  "lead": 0,
+  "id": "ko103"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Sea.",
+  "sub": "Sea.",
+  "gap": 1.3,
+  "k": [
+   "word",
+   "바다"
+  ],
+  "id": "en104"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "모자",
+  "sub": "모자 (moja) – hat",
+  "gap": 0.5,
+  "k": [
+   "word",
+   "모자"
+  ],
+  "lead": 0,
+  "id": "ko105"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Hat.",
+  "sub": "Hat.",
+  "gap": 1.3,
+  "k": [
+   "word",
+   "모자"
+  ],
+  "id": "en106"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Now it's your turn. When a syllable lights up, say it first. Then listen and check.",
+  "sub": "Now it's your turn. When a syllable lights up, say it first. Then listen and check.",
+  "gap": 3.0,
+  "k": "rules",
+  "id": "en107"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "가",
+  "sub": "가 – ga",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   0
+  ],
+  "lead": 2.4,
+  "id": "ko108"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "나",
+  "sub": "나 – na",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   1
+  ],
+  "lead": 2.4,
+  "id": "ko109"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "다",
+  "sub": "다 – da",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   2
+  ],
+  "lead": 2.4,
+  "id": "ko110"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "라",
+  "sub": "라 – ra",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   3
+  ],
+  "lead": 2.4,
+  "id": "ko111"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "마",
+  "sub": "마 – ma",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   4
+  ],
+  "lead": 2.4,
+  "id": "ko112"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "바",
+  "sub": "바 – ba",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   5
+  ],
+  "lead": 2.4,
+  "id": "ko113"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "사",
+  "sub": "사 – sa",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   6
+  ],
+  "lead": 2.4,
+  "id": "ko114"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "아",
+  "sub": "아 – a",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   7
+  ],
+  "lead": 2.4,
+  "id": "ko115"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "자",
+  "sub": "자 – ja",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   8
+  ],
+  "lead": 2.4,
+  "id": "ko116"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "차",
+  "sub": "차 – cha",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   9
+  ],
+  "lead": 2.4,
+  "id": "ko117"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "카",
+  "sub": "카 – ka",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   10
+  ],
+  "lead": 2.4,
+  "id": "ko118"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "타",
+  "sub": "타 – ta",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   11
+  ],
+  "lead": 2.4,
+  "id": "ko119"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "파",
+  "sub": "파 – pa",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   12
+  ],
+  "lead": 2.4,
+  "id": "ko120"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "하",
+  "sub": "하 – ha",
+  "gap": 1.2,
+  "k": [
+   "quiz",
+   13
+  ],
+  "lead": 2.4,
+  "id": "ko121"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Well done! Pause the video and go through them again if you need more time.",
+  "sub": "Well done! Pause the video and go through them again if you need more time.",
+  "gap": 1.4,
+  "k": null,
+  "id": "en122"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Let's test what you have learned!",
+  "sub": "Let's test what you have learned!",
+  "gap": 0.8,
+  "k": null,
+  "id": "en123"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Question one: Which consonant sounds like m?",
+  "sub": "Question one: Which consonant sounds like m?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   0
+  ],
+  "id": "en124"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "That's right, mee-um!",
+  "sub": "That's right, ㅁ mieum!",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   0
+  ],
+  "id": "en125"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "마",
+  "sub": "마 – ma",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   0
+  ],
+  "lead": 0,
+  "id": "ko126"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Question two: Which one is a strong k, with a puff of air?",
+  "sub": "Question two: Which one is a strong k, with a puff of air?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   1
+  ],
+  "id": "en127"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Correct, kee-uk!",
+  "sub": "Correct, ㅋ kieuk!",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   1
+  ],
+  "id": "en128"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "카",
+  "sub": "카 – ka",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   1
+  ],
+  "lead": 0,
+  "id": "ko129"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Question three: Which consonant is silent at the start of a syllable?",
+  "sub": "Question three: Which consonant is silent at the start of a syllable?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   2
+  ],
+  "id": "en130"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Excellent, ee-ung!",
+  "sub": "Excellent, ㅇ ieung!",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   2
+  ],
+  "id": "en131"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "아",
+  "sub": "아 – a",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   2
+  ],
+  "lead": 0,
+  "id": "ko132"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Congratulations! You now know all fourteen basic consonants and all ten basic vowels.",
+  "sub": "Congratulations! You now know all fourteen basic consonants and all ten basic vowels.",
+  "gap": 0.6,
+  "k": null,
+  "id": "en133"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Practice every day: write each consonant five times, and say it out loud with ah.",
+  "sub": "Practice every day: write each consonant five times, and say it out loud with ah.",
+  "gap": 0.7,
+  "k": null,
+  "id": "en134"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "In our next lesson, we'll learn the five tense consonants: double letters with a tight, sharp sound.",
+  "sub": "In our next lesson, we'll learn the five tense consonants: double letters with a tight, sharp sound.",
+  "gap": 0.6,
+  "k": "next",
+  "id": "en135"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Four. See you next time!",
+  "sub": "Don't forget to subscribe, like this video, and join us for Lesson Four. See you next time!",
+  "gap": 1.0,
+  "k": "bye",
+  "id": "en136"
+ }
+]
