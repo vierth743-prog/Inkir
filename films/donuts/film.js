@@ -474,17 +474,18 @@ const SCENES = {
     // clip-on thermometer
     thermo(ctx, px + 230, py - ph - 80, deg, 1, 230, 86);
     callout(ctx, t, th + .6, 1520, 380, 190, c => { thermo(c, 0, 150, deg, .9, 30, 87); bigNum(c, `${Math.round(deg)}°F`, '175 °C', -70); }, PAL.white, [px + 230, py - ph - 140]);
-    if (t > tth) { const k = pop(t, wt('s7', 'therm', 'secret') - .2, .3); if (k > 0) { ctx.save(); ctx.translate(1520, 640); ctx.scale(k, k); star(ctx, 0, 0, 70, { n: 14, inner: .72, fill: PAL.mustard, line: 4, seed: 830 }); text(ctx, 'KEY', 0, 12, { font: '34px Slab', fill: PAL.ink, align: 'center' }); ctx.restore(); } }
+    if (t > tth && t < tr) { const k = pop(t, wt('s7', 'therm', 'secret') - .2, .3); if (k > 0) { ctx.save(); ctx.translate(1520, 640); ctx.scale(k, k); star(ctx, 0, 0, 70, { n: 14, inner: .72, fill: PAL.mustard, line: 4, seed: 830 }); text(ctx, 'KEY', 0, 12, { font: '34px Slab', fill: PAL.ink, align: 'center' }); ctx.restore(); } }
     // hand with a spider lowers / flips / lifts
     let hand = null;
     if (t > tl && t < tl + 2.2) { const i = clamp(Math.floor((t - tl - .3) / .45), 0, 2), u = ((t - tl - .3) / .45) % 1; hand = [ds[i] + 40, oilY - 220 + Math.sin(u * Math.PI) * 60]; }
     if (t > tf + .3 && t < tf + 1.9) { const i = clamp(Math.floor((t - tf - .5) / .35), 0, 2); hand = [ds[i] + 40, oilY - 150]; }
     if (t > tr && t < tr + 1.6) { const i = clamp(Math.floor((t - tr - .2) / .3), 0, 2), u = seg(t, tr + .2 + i * .3, tr + .9 + i * .3); hand = [ds[i] + 40 + u * 120, oilY - 160 - u * 200]; }
     if (hand) { ink(ctx, [[hand[0] - 40, hand[1] + 120], [hand[0] + 50, hand[1] - 40]], 9, { seed: 840, taper: false, color: PAL.chromeD }); ink(ctx, ellipse(hand[0] - 50, hand[1] + 136, 60, 16, 24), 4, { closed: true, seed: 841, color: PAL.chromeD }); arm(ctx, [hand[0] + 50, hand[1] - 40], -1.0, 'grip', 1, 2.3, [hand[0] + 600, -40]); }
-    tag(ctx, t, wt('s7', 'lower', 'crowd') - .1, "2–3 at a time — don't crowd", 1180, 720, { px: 30 });
+    if (t < tr) tag(ctx, t, wt('s7', 'lower', 'crowd') - .1, "2–3 at a time — don't crowd", 1180, 720, { px: 30 });
     // rack with drained donuts
     if (t > tr) { rack(ctx, 1240, 1760, TY - 60); for (let i = 0; i < 3; i++) { const k = seg(t, tr + .9 + i * .3, tr + 1.1 + i * .3); if (k > 0) donutSide(ctx, 1340 + i * 160, TY - 90, 70, 1, 0, 850 + i); } }
-    if (t > tf) tag(ctx, t, tf + .2, '~1 minute per side, golden', 1180, 820, { px: 30, star: PAL.mustard });
+    if (t > tf && t < tr) tag(ctx, t, tf + .2, '~1 minute per side, golden', 1180, 820, { px: 30, star: PAL.mustard });
+    if (t >= tr) tag(ctx, t, tr + .2, 'Drain on a wire rack', 1300, 820, { px: 30 });
     return { focus: [px, oilY] };
   },
 
