@@ -46,3 +46,4 @@ After 30: continue with a new block (honorifics, -아서/어서, -(으)면, hobb
 ## Log
 | Lesson | Date made | Title | Uploaded (scheduled for) | Link |
 |---|---|---|---|---|
+| 3 | 2026-12-05 | Learn Korean Alphabet \| Hangul Part 2 – 14 Korean Consonants for Beginners (ㄱ ㄴ ㄷ ㄹ…) | BACKLOG — Korean channel not connected in vidIQ (target was 2026-12-05 10:00 ET); upload oldest first once connected | films/korean-lesson-3/korean-lesson-3.mp4 |
