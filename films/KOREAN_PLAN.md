@@ -8,6 +8,13 @@ Format (same as Lesson 2): long-form 16:9, ~8–9 min, teacher Katie (ElevenLabs
 native model Hessi (`fO7cRyAPqxprQ3ZaVbnt`, Korean), English subtitles (.srt uploaded with the video), animation only via
 Lemo-Opuscar, −14 LUFS, mp4 < 100 MB, repetition pauses, mini quiz, "next lesson" teaser. Each lesson in films/korean-lesson-N/.
 
+## Quality bar (owner: "хорошенько, чётко, ясно и интересно")
+Lessons 1 and 2 are done and uploaded by the owner — never redo them. From Lesson 3 on, each lesson is built on films/korean-lesson-3/parts/.
+- Clear: one idea per screen; the letter or word large; romanisation and meaning always on screen; nothing overlapping or clipped (check frames).
+- Slow enough for beginners: Hessi at speed 0.8, a "your turn" countdown after every model, trimmed with tools/trim.py (not ffmpeg silenceremove).
+- Interesting: a concrete visual idea for each point (pictures of the mouth, families, equations, real words), a hook in the first 30 s, a quiz, a teaser.
+- Accurate: names, romanisation (Revised Romanization) and examples checked; facts listed in FACTS.md.
+
 ## Curriculum
 | # | Topic |
 |---|-------|
