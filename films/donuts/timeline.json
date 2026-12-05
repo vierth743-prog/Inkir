@@ -1,0 +1,1035 @@
+{
+ "lines": [
+  {
+   "id": "l00",
+   "scene": "hook",
+   "k": null,
+   "t0": 0.6,
+   "dur": 4.166,
+   "sub": "Soft, fluffy, golden donuts, with a glaze that cracks when you bite in.",
+   "words": {
+    "soft": 0,
+    "fluffy": 0.511,
+    "golden": 1.01,
+    "donuts": 1.44,
+    "with": 1.95,
+    "a": 2.148,
+    "glaze": 2.287,
+    "that": 2.717,
+    "cracks": 2.914,
+    "when": 3.355,
+    "you": 3.506,
+    "bite": 3.669,
+    "in": 3.959
+   }
+  },
+  {
+   "id": "l01",
+   "scene": "hook",
+   "k": null,
+   "t0": 5.166,
+   "dur": 3.252,
+   "sub": "You can make them at home, with ingredients you probably already have.",
+   "words": {
+    "you": 0,
+    "can": 0.209,
+    "make": 0.36,
+    "them": 0.522,
+    "at": 0.673,
+    "home": 0.801,
+    "with": 1.173,
+    "ingredients": 1.382,
+    "probably": 2.09,
+    "already": 2.577,
+    "have": 2.961
+   }
+  },
+  {
+   "id": "l02",
+   "scene": "hook",
+   "k": "title",
+   "t0": 8.819,
+   "dur": 2.76,
+   "sub": "Here's exactly how, step by step.",
+   "words": {
+    "here's": 0,
+    "exactly": 0.313,
+    "how": 0.813,
+    "step": 1.219,
+    "by": 1.533
+   }
+  },
+  {
+   "id": "l03",
+   "scene": "ingr",
+   "k": "milk",
+   "t0": 15.579,
+   "dur": 3.318,
+   "sub": "For the dough: ¾ cup (180 ml) warm milk,",
+   "words": {
+    "for": 0,
+    "the": 0.244,
+    "dough": 0.36,
+    "you": 0.685,
+    "need": 0.824,
+    "three": 1.231,
+    "quarters": 1.533,
+    "of": 1.927,
+    "a": 2.032,
+    "cup": 2.113,
+    "warm": 2.519,
+    "milk": 2.879
+   }
+  },
+  {
+   "id": "l04",
+   "scene": "ingr",
+   "k": "yeast",
+   "t0": 19.097,
+   "dur": 3.274,
+   "sub": "1 packet of yeast (2¼ tsp / 7 g),",
+   "words": {
+    "one": 0,
+    "packet": 0.279,
+    "of": 0.615,
+    "yeast": 0.743,
+    "that's": 1.602,
+    "two": 1.939,
+    "and": 2.159,
+    "a": 2.252,
+    "quarter": 2.322,
+    "teaspoons": 2.635
+   }
+  },
+  {
+   "id": "l05",
+   "scene": "ingr",
+   "k": "sugar",
+   "t0": 22.57,
+   "dur": 3.634,
+   "sub": "¼ cup (50 g) sugar, 2 eggs, 6 tbsp (85 g) soft butter,",
+   "words": {
+    "a": 0,
+    "quarter": 0.197,
+    "cup": 0.476,
+    "of": 0.662,
+    "sugar": 0.778,
+    "two": 1.335,
+    "eggs": 1.602,
+    "six": 2.078,
+    "tablespoons": 2.38,
+    "soft": 3.088,
+    "butter": 3.367
+   }
+  },
+  {
+   "id": "l06",
+   "scene": "ingr",
+   "k": "flour",
+   "t0": 26.405,
+   "dur": 5.196,
+   "sub": "1 tsp vanilla, ½ tsp salt and about 3 cups (375 g) all-purpose flour.",
+   "words": {
+    "a": 0,
+    "teaspoon": 0.163,
+    "of": 0.58,
+    "vanilla": 0.673,
+    "half": 1.37,
+    "salt": 2.218,
+    "and": 2.937,
+    "about": 3.111,
+    "three": 3.379,
+    "cups": 3.657,
+    "all": 4.133,
+    "purpose": 4.423,
+    "flour": 4.795
+   }
+  },
+  {
+   "id": "l07",
+   "scene": "ingr",
+   "k": "glaze",
+   "t0": 32.201,
+   "dur": 4.242,
+   "sub": "Glaze: 2 cups (240 g) powdered sugar, ¼ cup (60 ml) milk, 1 tsp vanilla.",
+   "words": {
+    "for": 0,
+    "the": 0.221,
+    "glaze": 0.337,
+    "two": 0.871,
+    "cups": 1.103,
+    "of": 1.358,
+    "powdered": 1.486,
+    "sugar": 1.904,
+    "a": 2.45,
+    "quarter": 2.589,
+    "cup": 2.868,
+    "milk": 3.181,
+    "and": 3.495,
+    "little": 3.692,
+    "vanilla": 3.924
+   }
+  },
+  {
+   "id": "l08",
+   "scene": "ingr",
+   "k": "oil",
+   "t0": 37.043,
+   "dur": 5.626,
+   "sub": "And for frying, a neutral oil, like vegetable or canola, and a thermometer.",
+   "words": {
+    "and": 0,
+    "for": 0.232,
+    "frying": 0.418,
+    "a": 0.975,
+    "neutral": 1.115,
+    "oil": 1.509,
+    "like": 2.078,
+    "vegetable": 2.357,
+    "or": 2.856,
+    "canola": 3.019,
+    "thermometer": 3.843
+   }
+  },
+  {
+   "id": "l09",
+   "scene": "s1",
+   "k": "head",
+   "t0": 45.469,
+   "dur": 1.864,
+   "sub": "Step one. Wake up the yeast.",
+   "words": {
+    "step": 0,
+    "one": 0.406,
+    "wake": 0.952,
+    "up": 1.219,
+    "the": 1.358,
+    "yeast": 1.498
+   }
+  },
+  {
+   "id": "l10",
+   "scene": "s1",
+   "k": "temp",
+   "t0": 47.833,
+   "dur": 4.72,
+   "sub": "Warm the milk to about 110 °F (43 °C), like a warm bath.",
+   "words": {
+    "warm": 0,
+    "the": 0.372,
+    "milk": 0.476,
+    "until": 0.708,
+    "it": 0.975,
+    "feels": 1.068,
+    "like": 1.347,
+    "a": 1.544,
+    "bath": 2.02,
+    "about": 2.728,
+    "one": 3.065,
+    "hundred": 3.262,
+    "and": 3.529,
+    "ten": 3.646,
+    "degrees": 3.855,
+    "fahrenheit": 4.238
+   }
+  },
+  {
+   "id": "l11",
+   "scene": "s1",
+   "k": "warn",
+   "t0": 52.853,
+   "dur": 5.034,
+   "sub": "Too hot, and the yeast dies. Too cold, and it sleeps.",
+   "words": {
+    "too": 0,
+    "hot": 0.313,
+    "and": 0.743,
+    "the": 0.964,
+    "yeast": 1.08,
+    "dies": 1.382,
+    "cold": 2.705,
+    "it": 3.611,
+    "sleeps": 3.738
+   }
+  },
+  {
+   "id": "l12",
+   "scene": "s1",
+   "k": "foam",
+   "t0": 58.287,
+   "dur": 4.598,
+   "sub": "Stir in the yeast and a pinch of sugar. Wait 5–10 minutes, until foamy.",
+   "words": {
+    "stir": 0,
+    "in": 0.325,
+    "the": 0.418,
+    "yeast": 0.534,
+    "and": 0.836,
+    "a": 0.952,
+    "pinch": 1.022,
+    "of": 1.3,
+    "sugar": 1.428,
+    "then": 1.834,
+    "wait": 2.055,
+    "five": 2.299,
+    "to": 2.601,
+    "ten": 2.705,
+    "minutes": 2.914,
+    "until": 3.228,
+    "it's": 3.518,
+    "foamy": 3.692
+   }
+  },
+  {
+   "id": "l13",
+   "scene": "s2",
+   "k": "head",
+   "t0": 67.884,
+   "dur": 2.165,
+   "sub": "Step two. Mix the dough.",
+   "words": {
+    "step": 0,
+    "two": 0.372,
+    "mix": 1.393,
+    "the": 1.695,
+    "dough": 1.823
+   }
+  },
+  {
+   "id": "l14",
+   "scene": "s2",
+   "k": "wet",
+   "t0": 70.55,
+   "dur": 4.06,
+   "sub": "Add the sugar, the eggs, the soft butter and the vanilla, and stir them together.",
+   "words": {
+    "add": 0,
+    "the": 0.302,
+    "sugar": 0.406,
+    "eggs": 0.975,
+    "soft": 1.405,
+    "butter": 1.672,
+    "and": 1.927,
+    "vanilla": 2.125,
+    "stir": 2.728,
+    "them": 3.007,
+    "together": 3.17
+   }
+  },
+  {
+   "id": "l15",
+   "scene": "s2",
+   "k": "flour",
+   "t0": 75.009,
+   "dur": 2.977,
+   "sub": "Now add the flour and salt a little at a time.",
+   "words": {
+    "now": 0,
+    "add": 0.267,
+    "the": 0.441,
+    "flour": 0.557,
+    "and": 0.929,
+    "salt": 1.068,
+    "a": 1.358,
+    "little": 1.428,
+    "at": 1.66,
+    "time": 1.869
+   }
+  },
+  {
+   "id": "l16",
+   "scene": "s2",
+   "k": "ball",
+   "t0": 78.286,
+   "dur": 6.488,
+   "sub": "Stop when the dough pulls away from the sides of the bowl. It should feel soft, and a little sticky.",
+   "words": {
+    "stop": 0,
+    "when": 0.372,
+    "the": 0.534,
+    "dough": 0.65,
+    "pulls": 0.917,
+    "away": 1.196,
+    "from": 1.451,
+    "sides": 1.753,
+    "of": 2.09,
+    "bowl": 2.31,
+    "it": 3.053,
+    "should": 3.204,
+    "feel": 3.413,
+    "soft": 3.704,
+    "and": 4.214,
+    "a": 4.354,
+    "little": 4.423,
+    "sticky": 4.702
+   }
+  },
+  {
+   "id": "l17",
+   "scene": "s3",
+   "k": "head",
+   "t0": 89.174,
+   "dur": 1.727,
+   "sub": "Step three. Knead.",
+   "words": {
+    "step": 0,
+    "three": 0.406,
+    "knead": 1.184
+   }
+  },
+  {
+   "id": "l18",
+   "scene": "s3",
+   "k": "knead",
+   "t0": 91.401,
+   "dur": 4.06,
+   "sub": "Push the dough away with the heel of your hand, fold it back, turn it, and repeat.",
+   "words": {
+    "push": 0,
+    "the": 0.337,
+    "dough": 0.453,
+    "away": 0.685,
+    "with": 0.952,
+    "heel": 1.219,
+    "of": 1.486,
+    "your": 1.579,
+    "hand": 1.753,
+    "fold": 2.334,
+    "it": 2.635,
+    "back": 2.752,
+    "turn": 3.111,
+    "and": 3.553,
+    "repeat": 3.727
+   }
+  },
+  {
+   "id": "l19",
+   "scene": "s3",
+   "k": "smooth",
+   "t0": 98.761,
+   "dur": 2.803,
+   "sub": "After 5–8 minutes it turns smooth and springy.",
+   "words": {
+    "after": 0,
+    "five": 0.395,
+    "to": 0.673,
+    "eight": 0.778,
+    "minutes": 0.964,
+    "it": 1.335,
+    "turns": 1.44,
+    "smooth": 1.765,
+    "and": 2.241,
+    "springy": 2.368
+   }
+  },
+  {
+   "id": "l20",
+   "scene": "s3",
+   "k": "poke",
+   "t0": 103.464,
+   "dur": 4.874,
+   "sub": "Press it with a finger. If it slowly bounces back, it's ready.",
+   "words": {
+    "press": 0,
+    "it": 0.36,
+    "with": 0.464,
+    "a": 0.627,
+    "finger": 0.72,
+    "if": 1.567,
+    "slowly": 1.881,
+    "bounces": 2.334,
+    "back": 2.798,
+    "it's": 3.297,
+    "ready": 3.553
+   }
+  },
+  {
+   "id": "l21",
+   "scene": "s4",
+   "k": "head",
+   "t0": 111.139,
+   "dur": 1.894,
+   "sub": "Step four. Let it rise.",
+   "words": {
+    "step": 0,
+    "four": 0.383,
+    "let": 1.219,
+    "it": 1.44,
+    "rise": 1.556
+   }
+  },
+  {
+   "id": "l22",
+   "scene": "s4",
+   "k": "cover",
+   "t0": 113.532,
+   "dur": 3.402,
+   "sub": "Put the dough in a greased bowl, cover it, and leave it somewhere warm.",
+   "words": {
+    "put": 0,
+    "the": 0.255,
+    "dough": 0.36,
+    "in": 0.615,
+    "a": 0.708,
+    "greased": 0.778,
+    "bowl": 1.149,
+    "cover": 1.73,
+    "it": 2.055,
+    "and": 2.183,
+    "leave": 2.334,
+    "somewhere": 2.635,
+    "warm": 3.042
+   }
+  },
+  {
+   "id": "l23",
+   "scene": "s4",
+   "k": "double",
+   "t0": 118.234,
+   "dur": 3.568,
+   "sub": "In 1 to 1½ hours, it doubles in size.",
+   "words": {
+    "in": 0,
+    "one": 0.255,
+    "to": 0.488,
+    "and": 0.836,
+    "a": 0.952,
+    "half": 1.033,
+    "hours": 1.254,
+    "it": 1.695,
+    "doubles": 1.869,
+    "size": 2.426
+   }
+  },
+  {
+   "id": "l24",
+   "scene": "s5",
+   "k": "head",
+   "t0": 127.202,
+   "dur": 1.762,
+   "sub": "Step five. Roll and cut.",
+   "words": {
+    "step": 0,
+    "five": 0.372,
+    "roll": 1.068,
+    "and": 1.347,
+    "cut": 1.486
+   }
+  },
+  {
+   "id": "l25",
+   "scene": "s5",
+   "k": "roll",
+   "t0": 129.465,
+   "dur": 2.953,
+   "sub": "Punch the air out, then roll it to about ½ inch (1.3 cm) thick.",
+   "words": {
+    "punch": 0,
+    "the": 0.348,
+    "air": 0.488,
+    "out": 0.685,
+    "then": 0.917,
+    "roll": 1.138,
+    "dough": 1.463,
+    "to": 1.707,
+    "about": 1.869,
+    "half": 2.159,
+    "an": 2.438,
+    "inch": 2.519,
+    "thick": 2.728
+   }
+  },
+  {
+   "id": "l26",
+   "scene": "s5",
+   "k": "cut",
+   "t0": 134.717,
+   "dur": 3.26,
+   "sub": "Cut 3-inch (7.5 cm) circles, with a 1-inch (2.5 cm) hole in each.",
+   "words": {
+    "cut": 0,
+    "three": 0.279,
+    "inch": 0.546,
+    "circles": 0.743,
+    "then": 1.265,
+    "a": 1.672,
+    "one": 1.788,
+    "hole": 2.194,
+    "in": 2.485,
+    "the": 2.577,
+    "middle": 2.67,
+    "of": 2.961,
+    "each": 3.077
+   }
+  },
+  {
+   "id": "l27",
+   "scene": "s5",
+   "k": "holes",
+   "t0": 140.477,
+   "dur": 3.331,
+   "sub": "Keep the little holes. They fry into donut holes.",
+   "words": {
+    "keep": 0,
+    "the": 0.279,
+    "little": 0.383,
+    "holes": 0.639,
+    "they": 1.486,
+    "fry": 1.73,
+    "into": 2.02,
+    "donut": 2.252
+   }
+  },
+  {
+   "id": "l28",
+   "scene": "s6",
+   "k": "head",
+   "t0": 146.608,
+   "dur": 2.285,
+   "sub": "Step six. The second rise.",
+   "words": {
+    "step": 0,
+    "six": 0.36,
+    "the": 0.975,
+    "second": 1.161,
+    "rise": 1.498
+   }
+  },
+  {
+   "id": "l29",
+   "scene": "s6",
+   "k": "tray",
+   "t0": 149.392,
+   "dur": 4.782,
+   "sub": "Set them on floured parchment, cover loosely, and wait 30–45 minutes.",
+   "words": {
+    "set": 0,
+    "the": 0.255,
+    "donuts": 0.372,
+    "on": 0.789,
+    "floured": 0.975,
+    "parchment": 1.416,
+    "cover": 2.032,
+    "them": 2.334,
+    "loosely": 2.519,
+    "and": 3.019,
+    "wait": 3.181,
+    "thirty": 3.425,
+    "to": 3.762,
+    "forty": 3.866,
+    "five": 4.145,
+    "minutes": 4.4
+   }
+  },
+  {
+   "id": "l30",
+   "scene": "s6",
+   "k": "puffy",
+   "t0": 155.474,
+   "dur": 2.131,
+   "sub": "They're ready when they look puffy and light.",
+   "words": {
+    "they're": 0,
+    "ready": 0.313,
+    "when": 0.534,
+    "they": 0.662,
+    "look": 0.813,
+    "puffy": 1.022,
+    "and": 1.37,
+    "light": 1.498
+   }
+  },
+  {
+   "id": "l31",
+   "scene": "s7",
+   "k": "head",
+   "t0": 161.605,
+   "dur": 1.973,
+   "sub": "Step seven. Fry.",
+   "words": {
+    "step": 0,
+    "seven": 0.372,
+    "fry": 1.463
+   }
+  },
+  {
+   "id": "l32",
+   "scene": "s7",
+   "k": "heat",
+   "t0": 164.078,
+   "dur": 3.895,
+   "sub": "Heat about 2 inches (5 cm) of oil to 350 °F (175 °C).",
+   "words": {
+    "heat": 0,
+    "about": 0.29,
+    "two": 0.546,
+    "inches": 0.778,
+    "of": 1.057,
+    "oil": 1.196,
+    "to": 1.463,
+    "three": 1.625,
+    "hundred": 1.858,
+    "and": 2.101,
+    "fifty": 2.218,
+    "degrees": 2.519,
+    "fahrenheit": 2.902
+   }
+  },
+  {
+   "id": "l33",
+   "scene": "s7",
+   "k": "therm",
+   "t0": 169.273,
+   "dur": 4.644,
+   "sub": "Use the thermometer, and keep checking it. The temperature is the whole secret.",
+   "words": {
+    "use": 0,
+    "the": 0.302,
+    "thermometer": 0.418,
+    "and": 1.01,
+    "keep": 1.149,
+    "checking": 1.428,
+    "it": 1.788,
+    "temperature": 2.577,
+    "is": 3.088,
+    "whole": 3.344,
+    "secret": 3.634
+   }
+  },
+  {
+   "id": "l34",
+   "scene": "s7",
+   "k": "lower",
+   "t0": 174.317,
+   "dur": 3.976,
+   "sub": "Lower in two or three donuts at a time. Don't crowd the pot.",
+   "words": {
+    "lower": 0,
+    "in": 0.348,
+    "two": 0.464,
+    "or": 0.673,
+    "three": 0.789,
+    "donuts": 1.022,
+    "at": 1.405,
+    "a": 1.521,
+    "time": 1.602,
+    "don't": 2.426,
+    "crowd": 2.717,
+    "the": 2.984,
+    "pot": 3.1
+   }
+  },
+  {
+   "id": "l35",
+   "scene": "s7",
+   "k": "flip",
+   "t0": 179.793,
+   "dur": 3.903,
+   "sub": "Fry about 1 minute per side, until golden brown, then flip.",
+   "words": {
+    "fry": 0,
+    "about": 0.36,
+    "one": 0.662,
+    "minute": 0.882,
+    "per": 1.149,
+    "side": 1.335,
+    "until": 1.707,
+    "golden": 2.043,
+    "brown": 2.426,
+    "then": 2.833,
+    "flip": 3.042
+   }
+  },
+  {
+   "id": "l36",
+   "scene": "s7",
+   "k": "rack",
+   "t0": 186.196,
+   "dur": 2.911,
+   "sub": "Lift them out and let them drain on a wire rack.",
+   "words": {
+    "lift": 0,
+    "them": 0.29,
+    "out": 0.464,
+    "and": 0.65,
+    "let": 0.789,
+    "drain": 1.115,
+    "on": 1.463,
+    "a": 1.567,
+    "wire": 1.649,
+    "rack": 1.997
+   }
+  },
+  {
+   "id": "l37",
+   "scene": "s7",
+   "k": "safety",
+   "t0": 190.507,
+   "dur": 7.663,
+   "sub": "Safety first: never leave hot oil alone, and never put water on an oil fire. Cover the pot with a lid instead.",
+   "words": {
+    "safety": 0,
+    "first": 0.453,
+    "never": 1.347,
+    "leave": 1.591,
+    "hot": 1.834,
+    "oil": 2.055,
+    "alone": 2.322,
+    "and": 2.914,
+    "put": 3.32,
+    "water": 3.529,
+    "on": 3.889,
+    "an": 4.017,
+    "fire": 4.389,
+    "cover": 5.317,
+    "the": 5.608,
+    "pot": 5.724,
+    "with": 5.968,
+    "a": 6.142,
+    "lid": 6.235,
+    "instead": 6.49
+   }
+  },
+  {
+   "id": "l38",
+   "scene": "s8",
+   "k": "head",
+   "t0": 201.769,
+   "dur": 1.489,
+   "sub": "Step eight. Glaze.",
+   "words": {
+    "step": 0,
+    "eight": 0.372,
+    "glaze": 0.998
+   }
+  },
+  {
+   "id": "l39",
+   "scene": "s8",
+   "k": "whisk",
+   "t0": 203.758,
+   "dur": 3.873,
+   "sub": "Whisk the powdered sugar, milk and vanilla until smooth and runny.",
+   "words": {
+    "whisk": 0,
+    "the": 0.418,
+    "powdered": 0.522,
+    "sugar": 0.94,
+    "milk": 1.335,
+    "and": 1.625,
+    "vanilla": 1.753,
+    "until": 2.159,
+    "smooth": 2.531,
+    "runny": 3.111
+   }
+  },
+  {
+   "id": "l40",
+   "scene": "s8",
+   "k": "dip",
+   "t0": 209.532,
+   "dur": 3.684,
+   "sub": "Dip each donut while it's still warm, flip it, and set it back on the rack.",
+   "words": {
+    "dip": 0,
+    "each": 0.313,
+    "donut": 0.557,
+    "while": 0.929,
+    "it's": 1.138,
+    "still": 1.277,
+    "warm": 1.544,
+    "flip": 1.974,
+    "it": 2.322,
+    "and": 2.485,
+    "set": 2.659,
+    "back": 2.961,
+    "on": 3.181,
+    "the": 3.274,
+    "rack": 3.413
+   }
+  },
+  {
+   "id": "l41",
+   "scene": "s8",
+   "k": "set",
+   "t0": 215.716,
+   "dur": 3.33,
+   "sub": "In about 10 minutes the glaze sets into a thin, shiny shell.",
+   "words": {
+    "in": 0,
+    "about": 0.197,
+    "ten": 0.441,
+    "minutes": 0.685,
+    "the": 1.022,
+    "glaze": 1.149,
+    "sets": 1.521,
+    "into": 1.776,
+    "a": 2.02,
+    "thin": 2.171,
+    "shiny": 2.543,
+    "shell": 2.961
+   }
+  },
+  {
+   "id": "l42",
+   "scene": "tips",
+   "k": "head",
+   "t0": 223.045,
+   "dur": 1.101,
+   "sub": "A few quick fixes.",
+   "words": {
+    "a": 0,
+    "few": 0.186,
+    "quick": 0.395,
+    "fixes": 0.673
+   }
+  },
+  {
+   "id": "l43",
+   "scene": "tips",
+   "k": "greasy",
+   "t0": 224.546,
+   "dur": 3.113,
+   "sub": "Greasy donuts? The oil was too cool.",
+   "words": {
+    "greasy": 0,
+    "donuts": 0.43,
+    "the": 1.451,
+    "oil": 1.649,
+    "was": 1.916,
+    "too": 2.09,
+    "cool": 2.299
+   }
+  },
+  {
+   "id": "l44",
+   "scene": "tips",
+   "k": "raw",
+   "t0": 228.058,
+   "dur": 3.762,
+   "sub": "Dark outside, raw inside? The oil was too hot.",
+   "words": {
+    "dark": 0,
+    "outside": 0.372,
+    "raw": 0.94,
+    "inside": 1.219,
+    "the": 2.159,
+    "oil": 2.345,
+    "was": 2.589,
+    "too": 2.775,
+    "hot": 3.007
+   }
+  },
+  {
+   "id": "l45",
+   "scene": "tips",
+   "k": "dense",
+   "t0": 232.22,
+   "dur": 2.915,
+   "sub": "Dense and heavy? Give them more time to rise.",
+   "words": {
+    "dense": 0,
+    "and": 0.383,
+    "heavy": 0.522,
+    "give": 1.44,
+    "them": 1.637,
+    "more": 1.776,
+    "time": 1.962,
+    "to": 2.194,
+    "rise": 2.322
+   }
+  },
+  {
+   "id": "l46",
+   "scene": "end",
+   "k": "stack",
+   "t0": 237.935,
+   "dur": 3.738,
+   "sub": "That's it: about 12 donuts, and a kitchen that smells amazing.",
+   "words": {
+    "that's": 0,
+    "it": 0.383,
+    "about": 1.103,
+    "twelve": 1.428,
+    "donuts": 1.765,
+    "and": 2.218,
+    "a": 2.357,
+    "kitchen": 2.438,
+    "that": 2.775,
+    "smells": 2.937,
+    "amazing": 3.309
+   }
+  },
+  {
+   "id": "l47",
+   "scene": "end",
+   "k": "bye",
+   "t0": 245.574,
+   "dur": 2.848,
+   "sub": "They're best on the day you make them. Enjoy them warm!",
+   "words": {
+    "they're": 0,
+    "best": 0.29,
+    "on": 0.534,
+    "the": 0.639,
+    "day": 0.743,
+    "you": 0.882,
+    "make": 1.033,
+    "them": 1.254,
+    "enjoy": 1.939,
+    "warm": 2.496
+   }
+  }
+ ],
+ "scenes": {
+  "hook": [
+   0.0,
+   13.779
+  ],
+  "ingr": [
+   13.779,
+   43.669
+  ],
+  "s1": [
+   43.669,
+   66.084
+  ],
+  "s2": [
+   66.084,
+   87.374
+  ],
+  "s3": [
+   87.374,
+   109.339
+  ],
+  "s4": [
+   109.339,
+   125.402
+  ],
+  "s5": [
+   125.402,
+   144.808
+  ],
+  "s6": [
+   144.808,
+   159.805
+  ],
+  "s7": [
+   159.805,
+   199.969
+  ],
+  "s8": [
+   199.969,
+   221.245
+  ],
+  "tips": [
+   221.245,
+   236.135
+  ],
+  "end": [
+   236.135,
+   251.521
+  ]
+ },
+ "dur": 251.521
+}

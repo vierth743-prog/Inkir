@@ -1,0 +1,386 @@
+[
+ {
+  "scene": "hook",
+  "text": "Soft, fluffy, golden donuts, with a glaze that cracks when you bite in.",
+  "sub": "Soft, fluffy, golden donuts, with a glaze that cracks when you bite in.",
+  "gap": 0.4,
+  "k": null,
+  "id": "l00"
+ },
+ {
+  "scene": "hook",
+  "text": "You can make them at home, with ingredients you probably already have.",
+  "sub": "You can make them at home, with ingredients you probably already have.",
+  "gap": 0.4,
+  "k": null,
+  "id": "l01"
+ },
+ {
+  "scene": "hook",
+  "text": "Here's exactly how, step by step.",
+  "sub": "Here's exactly how, step by step.",
+  "gap": 1.0,
+  "k": "title",
+  "id": "l02"
+ },
+ {
+  "scene": "ingr",
+  "text": "For the dough, you need: three quarters of a cup of warm milk,",
+  "sub": "For the dough: ¾ cup (180 ml) warm milk,",
+  "gap": 0.2,
+  "k": "milk",
+  "id": "l03"
+ },
+ {
+  "scene": "ingr",
+  "text": "one packet of yeast, that's two and a quarter teaspoons,",
+  "sub": "1 packet of yeast (2¼ tsp / 7 g),",
+  "gap": 0.2,
+  "k": "yeast",
+  "id": "l04"
+ },
+ {
+  "scene": "ingr",
+  "text": "a quarter cup of sugar, two eggs, six tablespoons of soft butter,",
+  "sub": "¼ cup (50 g) sugar, 2 eggs, 6 tbsp (85 g) soft butter,",
+  "gap": 0.2,
+  "k": "sugar",
+  "id": "l05"
+ },
+ {
+  "scene": "ingr",
+  "text": "a teaspoon of vanilla, half a teaspoon of salt, and about three cups of all-purpose flour.",
+  "sub": "1 tsp vanilla, ½ tsp salt and about 3 cups (375 g) all-purpose flour.",
+  "gap": 0.6,
+  "k": "flour",
+  "id": "l06"
+ },
+ {
+  "scene": "ingr",
+  "text": "For the glaze: two cups of powdered sugar, a quarter cup of milk, and a little vanilla.",
+  "sub": "Glaze: 2 cups (240 g) powdered sugar, ¼ cup (60 ml) milk, 1 tsp vanilla.",
+  "gap": 0.6,
+  "k": "glaze",
+  "id": "l07"
+ },
+ {
+  "scene": "ingr",
+  "text": "And for frying, a neutral oil, like vegetable or canola, and a thermometer.",
+  "sub": "And for frying, a neutral oil, like vegetable or canola, and a thermometer.",
+  "gap": 1.0,
+  "k": "oil",
+  "id": "l08"
+ },
+ {
+  "scene": "s1",
+  "text": "Step one. Wake up the yeast.",
+  "sub": "Step one. Wake up the yeast.",
+  "gap": 0.5,
+  "k": "head",
+  "id": "l09"
+ },
+ {
+  "scene": "s1",
+  "text": "Warm the milk until it feels like a warm bath, about one hundred and ten degrees Fahrenheit.",
+  "sub": "Warm the milk to about 110 °F (43 °C), like a warm bath.",
+  "gap": 0.3,
+  "k": "temp",
+  "id": "l10"
+ },
+ {
+  "scene": "s1",
+  "text": "Too hot, and the yeast dies. Too cold, and it sleeps.",
+  "sub": "Too hot, and the yeast dies. Too cold, and it sleeps.",
+  "gap": 0.4,
+  "k": "warn",
+  "id": "l11"
+ },
+ {
+  "scene": "s1",
+  "text": "Stir in the yeast and a pinch of sugar, then wait five to ten minutes, until it's foamy.",
+  "sub": "Stir in the yeast and a pinch of sugar. Wait 5–10 minutes, until foamy.",
+  "gap": 1.0,
+  "k": "foam",
+  "id": "l12"
+ },
+ {
+  "scene": "s2",
+  "text": "Step two. Mix the dough.",
+  "sub": "Step two. Mix the dough.",
+  "gap": 0.5,
+  "k": "head",
+  "id": "l13"
+ },
+ {
+  "scene": "s2",
+  "text": "Add the sugar, the eggs, the soft butter and the vanilla, and stir them together.",
+  "sub": "Add the sugar, the eggs, the soft butter and the vanilla, and stir them together.",
+  "gap": 0.4,
+  "k": "wet",
+  "id": "l14"
+ },
+ {
+  "scene": "s2",
+  "text": "Now add the flour and salt a little at a time.",
+  "sub": "Now add the flour and salt a little at a time.",
+  "gap": 0.3,
+  "k": "flour",
+  "id": "l15"
+ },
+ {
+  "scene": "s2",
+  "text": "Stop when the dough pulls away from the sides of the bowl. It should feel soft, and a little sticky.",
+  "sub": "Stop when the dough pulls away from the sides of the bowl. It should feel soft, and a little sticky.",
+  "gap": 1.0,
+  "k": "ball",
+  "id": "l16"
+ },
+ {
+  "scene": "s3",
+  "text": "Step three. Knead.",
+  "sub": "Step three. Knead.",
+  "gap": 0.5,
+  "k": "head",
+  "id": "l17"
+ },
+ {
+  "scene": "s3",
+  "text": "Push the dough away with the heel of your hand, fold it back, turn it, and repeat.",
+  "sub": "Push the dough away with the heel of your hand, fold it back, turn it, and repeat.",
+  "gap": 0.3,
+  "k": "knead",
+  "id": "l18"
+ },
+ {
+  "scene": "s3",
+  "text": "After five to eight minutes, it turns smooth and springy.",
+  "sub": "After 5–8 minutes it turns smooth and springy.",
+  "gap": 0.3,
+  "k": "smooth",
+  "id": "l19"
+ },
+ {
+  "scene": "s3",
+  "text": "Press it with a finger. If it slowly bounces back, it's ready.",
+  "sub": "Press it with a finger. If it slowly bounces back, it's ready.",
+  "gap": 1.0,
+  "k": "poke",
+  "id": "l20"
+ },
+ {
+  "scene": "s4",
+  "text": "Step four. Let it rise.",
+  "sub": "Step four. Let it rise.",
+  "gap": 0.5,
+  "k": "head",
+  "id": "l21"
+ },
+ {
+  "scene": "s4",
+  "text": "Put the dough in a greased bowl, cover it, and leave it somewhere warm.",
+  "sub": "Put the dough in a greased bowl, cover it, and leave it somewhere warm.",
+  "gap": 0.3,
+  "k": "cover",
+  "id": "l22"
+ },
+ {
+  "scene": "s4",
+  "text": "In one to one and a half hours, it doubles in size.",
+  "sub": "In 1 to 1½ hours, it doubles in size.",
+  "gap": 1.0,
+  "k": "double",
+  "id": "l23"
+ },
+ {
+  "scene": "s5",
+  "text": "Step five. Roll and cut.",
+  "sub": "Step five. Roll and cut.",
+  "gap": 0.5,
+  "k": "head",
+  "id": "l24"
+ },
+ {
+  "scene": "s5",
+  "text": "Punch the air out, then roll the dough to about half an inch thick.",
+  "sub": "Punch the air out, then roll it to about ½ inch (1.3 cm) thick.",
+  "gap": 0.3,
+  "k": "roll",
+  "id": "l25"
+ },
+ {
+  "scene": "s5",
+  "text": "Cut three-inch circles, then cut a one-inch hole in the middle of each.",
+  "sub": "Cut 3-inch (7.5 cm) circles, with a 1-inch (2.5 cm) hole in each.",
+  "gap": 0.3,
+  "k": "cut",
+  "id": "l26"
+ },
+ {
+  "scene": "s5",
+  "text": "Keep the little holes. They fry into donut holes.",
+  "sub": "Keep the little holes. They fry into donut holes.",
+  "gap": 1.0,
+  "k": "holes",
+  "id": "l27"
+ },
+ {
+  "scene": "s6",
+  "text": "Step six. The second rise.",
+  "sub": "Step six. The second rise.",
+  "gap": 0.5,
+  "k": "head",
+  "id": "l28"
+ },
+ {
+  "scene": "s6",
+  "text": "Set the donuts on floured parchment, cover them loosely, and wait thirty to forty-five minutes.",
+  "sub": "Set them on floured parchment, cover loosely, and wait 30–45 minutes.",
+  "gap": 0.3,
+  "k": "tray",
+  "id": "l29"
+ },
+ {
+  "scene": "s6",
+  "text": "They're ready when they look puffy and light.",
+  "sub": "They're ready when they look puffy and light.",
+  "gap": 1.0,
+  "k": "puffy",
+  "id": "l30"
+ },
+ {
+  "scene": "s7",
+  "text": "Step seven. Fry.",
+  "sub": "Step seven. Fry.",
+  "gap": 0.5,
+  "k": "head",
+  "id": "l31"
+ },
+ {
+  "scene": "s7",
+  "text": "Heat about two inches of oil to three hundred and fifty degrees Fahrenheit.",
+  "sub": "Heat about 2 inches (5 cm) of oil to 350 °F (175 °C).",
+  "gap": 0.3,
+  "k": "heat",
+  "id": "l32"
+ },
+ {
+  "scene": "s7",
+  "text": "Use the thermometer, and keep checking it. The temperature is the whole secret.",
+  "sub": "Use the thermometer, and keep checking it. The temperature is the whole secret.",
+  "gap": 0.4,
+  "k": "therm",
+  "id": "l33"
+ },
+ {
+  "scene": "s7",
+  "text": "Lower in two or three donuts at a time. Don't crowd the pot.",
+  "sub": "Lower in two or three donuts at a time. Don't crowd the pot.",
+  "gap": 0.3,
+  "k": "lower",
+  "id": "l34"
+ },
+ {
+  "scene": "s7",
+  "text": "Fry about one minute per side, until golden brown, then flip.",
+  "sub": "Fry about 1 minute per side, until golden brown, then flip.",
+  "gap": 0.3,
+  "k": "flip",
+  "id": "l35"
+ },
+ {
+  "scene": "s7",
+  "text": "Lift them out and let them drain on a wire rack.",
+  "sub": "Lift them out and let them drain on a wire rack.",
+  "gap": 0.4,
+  "k": "rack",
+  "id": "l36"
+ },
+ {
+  "scene": "s7",
+  "text": "Safety first: never leave hot oil alone, and never put water on an oil fire. Cover the pot with a lid instead.",
+  "sub": "Safety first: never leave hot oil alone, and never put water on an oil fire. Cover the pot with a lid instead.",
+  "gap": 1.0,
+  "k": "safety",
+  "id": "l37"
+ },
+ {
+  "scene": "s8",
+  "text": "Step eight. Glaze.",
+  "sub": "Step eight. Glaze.",
+  "gap": 0.5,
+  "k": "head",
+  "id": "l38"
+ },
+ {
+  "scene": "s8",
+  "text": "Whisk the powdered sugar, milk and vanilla until smooth and runny.",
+  "sub": "Whisk the powdered sugar, milk and vanilla until smooth and runny.",
+  "gap": 0.3,
+  "k": "whisk",
+  "id": "l39"
+ },
+ {
+  "scene": "s8",
+  "text": "Dip each donut while it's still warm, flip it, and set it back on the rack.",
+  "sub": "Dip each donut while it's still warm, flip it, and set it back on the rack.",
+  "gap": 0.3,
+  "k": "dip",
+  "id": "l40"
+ },
+ {
+  "scene": "s8",
+  "text": "In about ten minutes, the glaze sets into a thin, shiny shell.",
+  "sub": "In about 10 minutes the glaze sets into a thin, shiny shell.",
+  "gap": 1.0,
+  "k": "set",
+  "id": "l41"
+ },
+ {
+  "scene": "tips",
+  "text": "A few quick fixes.",
+  "sub": "A few quick fixes.",
+  "gap": 0.4,
+  "k": "head",
+  "id": "l42"
+ },
+ {
+  "scene": "tips",
+  "text": "Greasy donuts? The oil was too cool.",
+  "sub": "Greasy donuts? The oil was too cool.",
+  "gap": 0.4,
+  "k": "greasy",
+  "id": "l43"
+ },
+ {
+  "scene": "tips",
+  "text": "Dark outside, raw inside? The oil was too hot.",
+  "sub": "Dark outside, raw inside? The oil was too hot.",
+  "gap": 0.4,
+  "k": "raw",
+  "id": "l44"
+ },
+ {
+  "scene": "tips",
+  "text": "Dense and heavy? Give them more time to rise.",
+  "sub": "Dense and heavy? Give them more time to rise.",
+  "gap": 1.0,
+  "k": "dense",
+  "id": "l45"
+ },
+ {
+  "scene": "end",
+  "text": "That's it. About twelve donuts, and a kitchen that smells amazing.",
+  "sub": "That's it: about 12 donuts, and a kitchen that smells amazing.",
+  "gap": 0.4,
+  "k": "stack",
+  "id": "l46"
+ },
+ {
+  "scene": "end",
+  "text": "They're best on the day you make them. Enjoy them warm!",
+  "sub": "They're best on the day you make them. Enjoy them warm!",
+  "gap": 1.6,
+  "k": "bye",
+  "id": "l47"
+ }
+]
