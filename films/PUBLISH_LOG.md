@@ -12,6 +12,7 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 | 2026-12-04 | The City With No Kings: Mohenjo-daro | Blueprint | https://www.youtube.com/watch?v=o7tR3jXgjZI |
 | 2026-12-04 | Çatalhöyük: Why They Built Houses On Top Of Each Other | Low-poly Isometric Island | https://www.youtube.com/watch?v=IIYYRGM1V50 |
 | 2026-12-04 | Poverty Point: Why Did Hunter-Gatherers Build This? (scheduled 18:31 ET) | LiDAR Survey | https://www.youtube.com/watch?v=1noYXjCj3BQ |
+| 2026-12-06 | What Really Happened To Doggerland? (public now) | 3D Map Explainer | https://www.youtube.com/watch?v=llsU0ebVoE4 |
 
 ## Not for YouTube (owner's decision)
 - films/korean-lesson-1/korean-lesson-1.mp4 — Korean Lesson 1: made for the owner only. Never upload it.
