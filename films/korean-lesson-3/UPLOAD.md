@@ -10,13 +10,13 @@ then test yourself with a mini quiz. Perfect for complete beginners — grab a p
 
 Chapters:
 0:00 Welcome
-0:35 Consonants are pictures of your mouth
-1:22 First seven: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ
-3:21 Last seven: ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ + soft vs strong
-5:33 Building syllables & first words
-6:25 Pronunciation practice
-7:27 Mini quiz
-8:10 Next lesson
+0:37 Consonants are pictures of your mouth
+1:31 First seven: ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ
+3:39 Last seven: ㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ + soft vs strong
+5:56 Building syllables & first words
+6:48 Pronunciation practice
+7:47 Mini quiz
+8:31 Next lesson
 
 Last lesson: Hangul Part 1 – the 10 basic vowels. Next lesson: tense consonants ㄲ ㄸ ㅃ ㅆ ㅉ.
 
