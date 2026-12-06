@@ -1,5 +1,5 @@
 """Korean clips for the lesson, voiced by Hessi (native Seoul speaker, ElevenLabs eleven_multilingual_v2, language_code ko).
-Lone syllables and short words are said one after another in a single slow take (speed .7, a long pause between them), so every syllable has the same
+Lone syllables and short words are said one after another in a single take at normal speed, with a long pause between them, so every syllable has the same
 voice, pitch and loudness and is said whole; the take is then cut at its pauses. Letter-name lines ("기역... 가.") and minimal pairs
 ("가... 카.") are voiced one by one. Letter names are spoken from their pronunciation spelling (키읔 → [키윽], 시옷 → [시옫]…).
 Every clip is levelled to the same loudness. Writes voice/koNNN.mp3 (trim.py makes the wavs).
@@ -11,7 +11,7 @@ SR = 44100
 L = json.load(open(sys.argv[1])); out = sys.argv[2]
 K = [l for l in L if l['voice'] == 'ko']
 
-def tts(text, speed=.8):
+def tts(text, speed=1.):
     body = dict(text=text, model_id='eleven_multilingual_v2', language_code='ko',
                 voice_settings=dict(stability=.75, similarity_boost=.85, style=0, use_speaker_boost=True, speed=speed))
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}?output_format=mp3_44100_128",
@@ -54,13 +54,13 @@ def say(t):
 # 1) one take of every lone syllable / word, cut at the pauses
 single = sorted({l['text'] for l in K if '.' not in l['text'] and ',' not in l['text']}, key=lambda t: (len(t), t))
 clip = {}
-for attempt, (sep, sp) in enumerate([('.\n\n\n', .7), ('.\n\n', .75), ('...\n', .8)]):
+for attempt, (sep, sp) in enumerate([('.\n\n\n', 1.), ('.\n\n', 1.), ('...\n', 1.)]):
     y = tts(sep.join(single) + '.', sp); parts = split(y, len(single))
     print('take', attempt, 'pieces', None if parts is None else len(parts), 'expected', len(single), flush=True)
     if parts: clip.update(zip(single, parts)); break
 else: sys.exit('could not cut the syllable take cleanly')
 # 2) letter names and pairs one by one
 for t in sorted({l['text'] for l in K} - set(clip)):
-    clip[t] = tts(say(t), .8); print(t, '→', say(t), round(len(clip[t]) / SR, 2), 's', flush=True)
+    clip[t] = tts(say(t)); print(t, '→', say(t), round(len(clip[t]) / SR, 2), 's', flush=True)
 for l in K: write(l['id'], clip[l['text']])
 print(len(K), 'Korean clips written')
