@@ -1,0 +1,1717 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "t0": 0.0,
+   "t1": 42.5,
+   "title": "WELCOME"
+  },
+  {
+   "n": 2,
+   "t0": 42.5,
+   "t1": 112.29,
+   "title": "SOFT, STRONG, TIGHT"
+  },
+  {
+   "n": 3,
+   "t0": 112.29,
+   "t1": 208.093,
+   "title": "FIVE TENSE CONSONANTS"
+  },
+  {
+   "n": 4,
+   "t0": 208.093,
+   "t1": 273.89,
+   "title": "SIDE BY SIDE"
+  },
+  {
+   "n": 5,
+   "t0": 273.89,
+   "t1": 330.42,
+   "title": "REAL WORDS"
+  },
+  {
+   "n": 6,
+   "t0": 330.42,
+   "t1": 389.5,
+   "title": "PRONUNCIATION PRACTICE"
+  },
+  {
+   "n": 7,
+   "t0": 389.5,
+   "t1": 449.517,
+   "title": "MINI QUIZ"
+  },
+  {
+   "n": 8,
+   "t0": 449.517,
+   "t1": 480.697,
+   "title": "SEE YOU NEXT TIME"
+  }
+ ],
+ "lines": [
+  {
+   "id": "en000",
+   "voice": "en",
+   "scene": 1,
+   "t0": 7.5,
+   "dur": 1.82,
+   "text": "Listen to these three sounds.",
+   "sub": "Listen to these three sounds.",
+   "k": "listen",
+   "lead": 0
+  },
+  {
+   "id": "ko001",
+   "voice": "ko",
+   "scene": 1,
+   "t0": 9.82,
+   "dur": 1.06,
+   "text": "가, 카, 까",
+   "sub": "가 ga – 카 ka – 까 kka",
+   "k": "hook3",
+   "lead": 0
+  },
+  {
+   "id": "en002",
+   "voice": "en",
+   "scene": 1,
+   "t0": 11.78,
+   "dur": 5.84,
+   "text": "To English ears they sound almost the same. To Koreans, they are three different sounds.",
+   "sub": "To English ears they sound almost the same. To Koreans, they are three different sounds.",
+   "k": "hook",
+   "lead": 0
+  },
+  {
+   "id": "en003",
+   "voice": "en",
+   "scene": 1,
+   "t0": 18.32,
+   "dur": 5.52,
+   "text": "Welcome back to our Korean course! Last time, you learned the fourteen basic consonants.",
+   "sub": "Welcome back to our Korean course! Last time, you learned the fourteen basic consonants.",
+   "k": "cons14",
+   "lead": 0
+  },
+  {
+   "id": "en004",
+   "voice": "en",
+   "scene": 1,
+   "t0": 24.44,
+   "dur": 4.24,
+   "text": "Today, we'll finish the consonants with the five tense consonants.",
+   "sub": "Today, we'll finish the consonants with the five tense consonants.",
+   "k": "five",
+   "lead": 0
+  },
+  {
+   "id": "en005",
+   "voice": "en",
+   "scene": 1,
+   "t0": 29.28,
+   "dur": 8.0,
+   "text": "By the end of this lesson, you'll hear the difference between 가, 카 and 까, and read words like 아빠 and 토끼.",
+   "sub": "By the end of this lesson, you'll hear the difference between ga, ka and kka, and read words like appa and tokki.",
+   "k": "goal",
+   "lead": 0
+  },
+  {
+   "id": "en006",
+   "voice": "en",
+   "scene": 1,
+   "t0": 37.98,
+   "dur": 2.32,
+   "text": "Pen and paper ready? Let's go!",
+   "sub": "Pen and paper ready? Let's go!",
+   "k": "pen",
+   "lead": 0
+  },
+  {
+   "id": "en007",
+   "voice": "en",
+   "scene": 2,
+   "t0": 46.5,
+   "dur": 2.4,
+   "text": "Korean has three kinds of these sounds.",
+   "sub": "Korean has three kinds of these sounds.",
+   "k": "three",
+   "lead": 0
+  },
+  {
+   "id": "en008",
+   "voice": "en",
+   "scene": 2,
+   "t0": 49.5,
+   "dur": 3.76,
+   "text": "Plain: soft and relaxed, like 가.",
+   "sub": "Plain: soft and relaxed, like ga.",
+   "k": [
+    "kind",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko009",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 53.56,
+   "dur": 0.33,
+   "text": "가",
+   "sub": "가 – ga",
+   "k": [
+    "kind",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en010",
+   "voice": "en",
+   "scene": 2,
+   "t0": 54.79,
+   "dur": 3.57,
+   "text": "Aspirated: with a strong puff of air, like 카.",
+   "sub": "Aspirated: with a strong puff of air, like ka.",
+   "k": [
+    "kind",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko011",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 58.66,
+   "dur": 0.3,
+   "text": "카",
+   "sub": "카 – ka",
+   "k": [
+    "kind",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en012",
+   "voice": "en",
+   "scene": 2,
+   "t0": 59.86,
+   "dur": 8.16,
+   "text": "And tense: no air at all. Tighten your throat, and the sound comes out short and sharp, like 까.",
+   "sub": "And tense: no air at all. Tighten your throat, and the sound comes out short and sharp, like kka.",
+   "k": [
+    "kind",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko013",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 68.32,
+   "dur": 0.47,
+   "text": "까",
+   "sub": "까 – kka",
+   "k": [
+    "kind",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en014",
+   "voice": "en",
+   "scene": 2,
+   "t0": 69.89,
+   "dur": 4.8,
+   "text": "Try the paper test: hold a strip of paper in front of your lips.",
+   "sub": "Try the paper test: hold a strip of paper in front of your lips.",
+   "k": "paper",
+   "lead": 0
+  },
+  {
+   "id": "en015",
+   "voice": "en",
+   "scene": 2,
+   "t0": 75.29,
+   "dur": 2.72,
+   "text": "On 가, it moves a little.",
+   "sub": "On ga, it moves a little.",
+   "k": [
+    "test",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko016",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 78.31,
+   "dur": 0.33,
+   "text": "가",
+   "sub": "가 – ga",
+   "k": [
+    "test",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en017",
+   "voice": "en",
+   "scene": 2,
+   "t0": 79.44,
+   "dur": 1.81,
+   "text": "On 카, it flies.",
+   "sub": "On ka, it flies.",
+   "k": [
+    "test",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko018",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 81.55,
+   "dur": 0.3,
+   "text": "카",
+   "sub": "카 – ka",
+   "k": [
+    "test",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en019",
+   "voice": "en",
+   "scene": 2,
+   "t0": 82.65,
+   "dur": 2.15,
+   "text": "On 까, it hardly moves at all.",
+   "sub": "On kka, it hardly moves at all.",
+   "k": [
+    "test",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko020",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 85.1,
+   "dur": 0.47,
+   "text": "까",
+   "sub": "까 – kka",
+   "k": [
+    "test",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en021",
+   "voice": "en",
+   "scene": 2,
+   "t0": 86.77,
+   "dur": 5.28,
+   "text": "Writing them is easy: write the plain consonant twice, a little narrower.",
+   "sub": "Writing them is easy: write the plain consonant twice, a little narrower.",
+   "k": "write",
+   "lead": 0
+  },
+  {
+   "id": "en022",
+   "voice": "en",
+   "scene": 2,
+   "t0": 92.65,
+   "dur": 6.8,
+   "text": "Only five consonants can double: 기역, 디귿, 비읍, 시옷 and 지읒.",
+   "sub": "Only five consonants can double: giyeok, digeut, bieup, siot and jieut.",
+   "k": "double5",
+   "lead": 0
+  },
+  {
+   "id": "en023",
+   "voice": "en",
+   "scene": 2,
+   "t0": 100.05,
+   "dur": 5.6,
+   "text": "The names are easy too. Just add 쌍, which means 'twin', in front of the name.",
+   "sub": "The names are easy too. Just add ssang, which means 'twin', in front of the name.",
+   "k": "ssang",
+   "lead": 0
+  },
+  {
+   "id": "en024",
+   "voice": "en",
+   "scene": 2,
+   "t0": 106.25,
+   "dur": 3.84,
+   "text": "We'll say each one with 아. Listen, then repeat.",
+   "sub": "We'll say each one with a. Listen, then repeat.",
+   "k": "withA",
+   "lead": 0
+  },
+  {
+   "id": "en025",
+   "voice": "en",
+   "scene": 3,
+   "t0": 116.29,
+   "dur": 5.44,
+   "text": "Here are the five tense consonants. After each sound, say it out loud.",
+   "sub": "Here are the five tense consonants. After each sound, say it out loud.",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en026",
+   "voice": "en",
+   "scene": 3,
+   "t0": 122.63,
+   "dur": 1.52,
+   "text": "First: 쌍기역.",
+   "sub": "First: ㄲ, ssanggiyeok.",
+   "k": [
+    "name",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en027",
+   "voice": "en",
+   "scene": 3,
+   "t0": 124.6,
+   "dur": 7.28,
+   "text": "Two 기역 letters, side by side. Like the 'k' in 'sky': no puff of air, and a tight throat.",
+   "sub": "Two giyeok letters, side by side. Like the 'k' in 'sky': no puff of air, and a tight throat.",
+   "k": [
+    "tip",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko028",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 132.43,
+   "dur": 1.12,
+   "text": "쌍기역. 까.",
+   "sub": "ㄲ ssanggiyeok – 까 kka",
+   "k": [
+    "model",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko029",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 136.15,
+   "dur": 0.47,
+   "text": "까",
+   "sub": "까 – kka",
+   "k": [
+    "again",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en030",
+   "voice": "en",
+   "scene": 3,
+   "t0": 138.82,
+   "dur": 1.49,
+   "text": "Next: 쌍디귿.",
+   "sub": "Next: ㄸ, ssangdigeut.",
+   "k": [
+    "name",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en031",
+   "voice": "en",
+   "scene": 3,
+   "t0": 140.76,
+   "dur": 5.52,
+   "text": "Two 디귿 letters. Like the 't' in 'stop': short, sharp, and no air.",
+   "sub": "Two digeut letters. Like the 't' in 'stop': short, sharp, and no air.",
+   "k": [
+    "tip",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko032",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 146.83,
+   "dur": 1.363,
+   "text": "쌍디귿. 따.",
+   "sub": "ㄸ ssangdigeut – 따 tta",
+   "k": [
+    "model",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko033",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 150.793,
+   "dur": 0.29,
+   "text": "따",
+   "sub": "따 – tta",
+   "k": [
+    "again",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en034",
+   "voice": "en",
+   "scene": 3,
+   "t0": 153.283,
+   "dur": 1.45,
+   "text": "Now: 쌍비읍.",
+   "sub": "Now: ㅃ, ssangbieup.",
+   "k": [
+    "name",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en035",
+   "voice": "en",
+   "scene": 3,
+   "t0": 155.183,
+   "dur": 6.39,
+   "text": "Two 비읍 letters. Like the 'p' in 'spy'. Keep your lips tight, and let no air out.",
+   "sub": "Two bieup letters. Like the 'p' in 'spy'. Keep your lips tight, and let no air out.",
+   "k": [
+    "tip",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko036",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 162.123,
+   "dur": 1.12,
+   "text": "쌍비읍. 빠.",
+   "sub": "ㅃ ssangbieup – 빠 ppa",
+   "k": [
+    "model",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko037",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 165.843,
+   "dur": 0.48,
+   "text": "빠",
+   "sub": "빠 – ppa",
+   "k": [
+    "again",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en038",
+   "voice": "en",
+   "scene": 3,
+   "t0": 168.523,
+   "dur": 1.9,
+   "text": "Next: 쌍시옷.",
+   "sub": "Next: ㅆ, ssangsiot.",
+   "k": [
+    "name",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en039",
+   "voice": "en",
+   "scene": 3,
+   "t0": 170.873,
+   "dur": 7.68,
+   "text": "Two 시옷 letters. A strong, tense 's', like the 's' in 'see', said with a tight throat.",
+   "sub": "Two siot letters. A strong, tense 's', like the 's' in 'see', said with a tight throat.",
+   "k": [
+    "tip",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko040",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 179.103,
+   "dur": 1.05,
+   "text": "쌍시옷. 싸.",
+   "sub": "ㅆ ssangsiot – 싸 ssa",
+   "k": [
+    "model",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko041",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 182.753,
+   "dur": 0.44,
+   "text": "싸",
+   "sub": "싸 – ssa",
+   "k": [
+    "again",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en042",
+   "voice": "en",
+   "scene": 3,
+   "t0": 185.393,
+   "dur": 2.08,
+   "text": "And finally: 쌍지읒.",
+   "sub": "And finally: ㅉ, ssangjieut.",
+   "k": [
+    "name",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en043",
+   "voice": "en",
+   "scene": 3,
+   "t0": 187.923,
+   "dur": 5.04,
+   "text": "Two 지읒 letters. Like the 'zz' in 'pizza': tight and sharp.",
+   "sub": "Two jieut letters. Like the 'zz' in 'pizza': tight and sharp.",
+   "k": [
+    "tip",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko044",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 193.513,
+   "dur": 1.12,
+   "text": "쌍지읒. 짜.",
+   "sub": "ㅉ ssangjieut – 짜 jja",
+   "k": [
+    "model",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko045",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 197.233,
+   "dur": 0.31,
+   "text": "짜",
+   "sub": "짜 – jja",
+   "k": [
+    "again",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en046",
+   "voice": "en",
+   "scene": 3,
+   "t0": 199.743,
+   "dur": 1.56,
+   "text": "Great! All five together.",
+   "sub": "Great! All five together.",
+   "k": "all5",
+   "lead": 0
+  },
+  {
+   "id": "ko047",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 201.803,
+   "dur": 0.47,
+   "text": "까",
+   "sub": "까 – kka",
+   "k": [
+    "all5",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko048",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 202.773,
+   "dur": 0.29,
+   "text": "따",
+   "sub": "따 – tta",
+   "k": [
+    "all5",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko049",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 203.563,
+   "dur": 0.48,
+   "text": "빠",
+   "sub": "빠 – ppa",
+   "k": [
+    "all5",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko050",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 204.543,
+   "dur": 0.44,
+   "text": "싸",
+   "sub": "싸 – ssa",
+   "k": [
+    "all5",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko051",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 205.483,
+   "dur": 0.31,
+   "text": "짜",
+   "sub": "짜 – jja",
+   "k": [
+    "all5",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en052",
+   "voice": "en",
+   "scene": 4,
+   "t0": 212.093,
+   "dur": 6.85,
+   "text": "Now let's hear the three kinds side by side: plain, aspirated, then tense. Repeat each set.",
+   "sub": "Now let's hear the three kinds side by side: plain, aspirated, then tense. Repeat each set.",
+   "k": "triples",
+   "lead": 0
+  },
+  {
+   "id": "ko053",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 219.743,
+   "dur": 1.06,
+   "text": "가, 카, 까",
+   "sub": "가 ga – 카 ka – 까 kka",
+   "k": [
+    "tri",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko054",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 224.403,
+   "dur": 0.86,
+   "text": "다, 타, 따",
+   "sub": "다 da – 타 ta – 따 tta",
+   "k": [
+    "tri",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko055",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 228.863,
+   "dur": 1.17,
+   "text": "바, 파, 빠",
+   "sub": "바 ba – 파 pa – 빠 ppa",
+   "k": [
+    "tri",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko056",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 233.633,
+   "dur": 1.12,
+   "text": "자, 차, 짜",
+   "sub": "자 ja – 차 cha – 짜 jja",
+   "k": [
+    "tri",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en057",
+   "voice": "en",
+   "scene": 4,
+   "t0": 238.353,
+   "dur": 5.44,
+   "text": "시옷 has only two: plain 사, and tense 싸.",
+   "sub": "Siot has only two: plain sa, and tense ssa.",
+   "k": [
+    "tri",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko058",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 244.193,
+   "dur": 0.77,
+   "text": "사, 싸",
+   "sub": "사 sa – 싸 ssa",
+   "k": [
+    "tri",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en059",
+   "voice": "en",
+   "scene": 4,
+   "t0": 247.563,
+   "dur": 3.88,
+   "text": "Listen closely, because one sound can change the meaning of a word.",
+   "sub": "Listen closely, because one sound can change the meaning of a word.",
+   "k": "meaning",
+   "lead": 0
+  },
+  {
+   "id": "ko060",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 252.143,
+   "dur": 0.6,
+   "text": "자다",
+   "sub": "자다 (jada) – to sleep",
+   "k": [
+    "mw",
+    "자다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en061",
+   "voice": "en",
+   "scene": 4,
+   "t0": 253.143,
+   "dur": 2.0,
+   "text": "자다 means 'to sleep'.",
+   "sub": "Jada means 'to sleep'.",
+   "k": [
+    "mw",
+    "자다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko062",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 256.143,
+   "dur": 0.45,
+   "text": "차다",
+   "sub": "차다 (chada) – cold",
+   "k": [
+    "mw",
+    "차다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en063",
+   "voice": "en",
+   "scene": 4,
+   "t0": 256.993,
+   "dur": 1.68,
+   "text": "차다 means 'cold'.",
+   "sub": "Chada means 'cold'.",
+   "k": [
+    "mw",
+    "차다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko064",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 259.673,
+   "dur": 0.5,
+   "text": "짜다",
+   "sub": "짜다 (jjada) – salty",
+   "k": [
+    "mw",
+    "짜다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en065",
+   "voice": "en",
+   "scene": 4,
+   "t0": 260.573,
+   "dur": 2.16,
+   "text": "And 짜다 means 'salty'!",
+   "sub": "And jjada means 'salty'!",
+   "k": [
+    "mw",
+    "짜다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko066",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 264.133,
+   "dur": 0.53,
+   "text": "사다",
+   "sub": "사다 (sada) – to buy",
+   "k": [
+    "mw",
+    "사다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en067",
+   "voice": "en",
+   "scene": 4,
+   "t0": 265.063,
+   "dur": 1.84,
+   "text": "사다 means 'to buy'.",
+   "sub": "Sada means 'to buy'.",
+   "k": [
+    "mw",
+    "사다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko068",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 267.903,
+   "dur": 0.697,
+   "text": "싸다",
+   "sub": "싸다 (ssada) – cheap",
+   "k": [
+    "mw",
+    "싸다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en069",
+   "voice": "en",
+   "scene": 4,
+   "t0": 269.0,
+   "dur": 3.09,
+   "text": "And 싸다 means 'cheap'. So buy it when it's cheap!",
+   "sub": "And ssada means 'cheap'. So buy it when it's cheap!",
+   "k": [
+    "mw",
+    "싸다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en070",
+   "voice": "en",
+   "scene": 5,
+   "t0": 277.89,
+   "dur": 5.12,
+   "text": "Now let's read real words. Read each one first, then listen and check.",
+   "sub": "Now let's read real words. Read each one first, then listen and check.",
+   "k": "words",
+   "lead": 0
+  },
+  {
+   "id": "ko071",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 285.81,
+   "dur": 0.47,
+   "text": "아빠",
+   "sub": "아빠 (appa) – dad",
+   "k": [
+    "word",
+    "아빠"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en072",
+   "voice": "en",
+   "scene": 5,
+   "t0": 286.68,
+   "dur": 0.56,
+   "text": "Dad.",
+   "sub": "Dad.",
+   "k": [
+    "word",
+    "아빠"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko073",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 290.04,
+   "dur": 0.46,
+   "text": "오빠",
+   "sub": "오빠 (oppa) – older brother, when a girl is speaking",
+   "k": [
+    "word",
+    "오빠"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en074",
+   "voice": "en",
+   "scene": 5,
+   "t0": 290.9,
+   "dur": 2.38,
+   "text": "Older brother, when a girl is speaking.",
+   "sub": "Older brother, when a girl is speaking.",
+   "k": [
+    "word",
+    "오빠"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko075",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 296.08,
+   "dur": 0.5,
+   "text": "토끼",
+   "sub": "토끼 (tokki) – rabbit",
+   "k": [
+    "word",
+    "토끼"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en076",
+   "voice": "en",
+   "scene": 5,
+   "t0": 296.98,
+   "dur": 1.04,
+   "text": "Rabbit.",
+   "sub": "Rabbit.",
+   "k": [
+    "word",
+    "토끼"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko077",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 300.82,
+   "dur": 0.6,
+   "text": "꼬리",
+   "sub": "꼬리 (kkori) – tail",
+   "k": [
+    "word",
+    "꼬리"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en078",
+   "voice": "en",
+   "scene": 5,
+   "t0": 301.82,
+   "dur": 0.56,
+   "text": "Tail.",
+   "sub": "Tail.",
+   "k": [
+    "word",
+    "꼬리"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko079",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 305.18,
+   "dur": 0.6,
+   "text": "가짜",
+   "sub": "가짜 (gajja) – fake",
+   "k": [
+    "word",
+    "가짜"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en080",
+   "voice": "en",
+   "scene": 5,
+   "t0": 306.18,
+   "dur": 0.48,
+   "text": "Fake.",
+   "sub": "Fake.",
+   "k": [
+    "word",
+    "가짜"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko081",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 309.46,
+   "dur": 0.59,
+   "text": "아저씨",
+   "sub": "아저씨 (ajeossi) – mister, for a grown man",
+   "k": [
+    "word",
+    "아저씨"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en082",
+   "voice": "en",
+   "scene": 5,
+   "t0": 310.45,
+   "dur": 2.08,
+   "text": "Mister, for a grown man.",
+   "sub": "Mister, for a grown man.",
+   "k": [
+    "word",
+    "아저씨"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko083",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 315.33,
+   "dur": 0.5,
+   "text": "꼬마",
+   "sub": "꼬마 (kkoma) – little kid",
+   "k": [
+    "word",
+    "꼬마"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en084",
+   "voice": "en",
+   "scene": 5,
+   "t0": 316.23,
+   "dur": 1.11,
+   "text": "Little kid.",
+   "sub": "Little kid.",
+   "k": [
+    "word",
+    "꼬마"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko085",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 320.14,
+   "dur": 0.47,
+   "text": "쓰다",
+   "sub": "쓰다 (sseuda) – to write",
+   "k": [
+    "word",
+    "쓰다"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en086",
+   "voice": "en",
+   "scene": 5,
+   "t0": 321.01,
+   "dur": 1.6,
+   "text": "To write.",
+   "sub": "To write.",
+   "k": [
+    "word",
+    "쓰다"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko087",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 325.41,
+   "dur": 0.32,
+   "text": "뼈",
+   "sub": "뼈 (ppyeo) – bone",
+   "k": [
+    "word",
+    "뼈"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en088",
+   "voice": "en",
+   "scene": 5,
+   "t0": 326.13,
+   "dur": 0.69,
+   "text": "Bone.",
+   "sub": "Bone.",
+   "k": [
+    "word",
+    "뼈"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en089",
+   "voice": "en",
+   "scene": 6,
+   "t0": 334.42,
+   "dur": 5.31,
+   "text": "Your turn. When a syllable lights up, say it first. Then listen and check.",
+   "sub": "Your turn. When a syllable lights up, say it first. Then listen and check.",
+   "k": "rules",
+   "lead": 0
+  },
+  {
+   "id": "ko090",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 342.73,
+   "dur": 0.33,
+   "text": "가",
+   "sub": "가 – ga",
+   "k": [
+    "quiz",
+    0
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko091",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 345.66,
+   "dur": 0.3,
+   "text": "카",
+   "sub": "카 – ka",
+   "k": [
+    "quiz",
+    1
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko092",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 348.56,
+   "dur": 0.47,
+   "text": "까",
+   "sub": "까 – kka",
+   "k": [
+    "quiz",
+    2
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko093",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 351.63,
+   "dur": 0.34,
+   "text": "다",
+   "sub": "다 – da",
+   "k": [
+    "quiz",
+    3
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko094",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 354.57,
+   "dur": 0.35,
+   "text": "타",
+   "sub": "타 – ta",
+   "k": [
+    "quiz",
+    4
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko095",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 357.52,
+   "dur": 0.29,
+   "text": "따",
+   "sub": "따 – tta",
+   "k": [
+    "quiz",
+    5
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko096",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 360.41,
+   "dur": 0.32,
+   "text": "바",
+   "sub": "바 – ba",
+   "k": [
+    "quiz",
+    6
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko097",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 363.33,
+   "dur": 0.34,
+   "text": "파",
+   "sub": "파 – pa",
+   "k": [
+    "quiz",
+    7
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko098",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 366.27,
+   "dur": 0.48,
+   "text": "빠",
+   "sub": "빠 – ppa",
+   "k": [
+    "quiz",
+    8
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko099",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 369.35,
+   "dur": 0.33,
+   "text": "자",
+   "sub": "자 – ja",
+   "k": [
+    "quiz",
+    9
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko100",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 372.28,
+   "dur": 0.39,
+   "text": "차",
+   "sub": "차 – cha",
+   "k": [
+    "quiz",
+    10
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko101",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 375.27,
+   "dur": 0.31,
+   "text": "짜",
+   "sub": "짜 – jja",
+   "k": [
+    "quiz",
+    11
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko102",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 378.18,
+   "dur": 0.44,
+   "text": "사",
+   "sub": "사 – sa",
+   "k": [
+    "quiz",
+    12
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko103",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 381.22,
+   "dur": 0.44,
+   "text": "싸",
+   "sub": "싸 – ssa",
+   "k": [
+    "quiz",
+    13
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "en104",
+   "voice": "en",
+   "scene": 6,
+   "t0": 382.86,
+   "dur": 4.44,
+   "text": "Well done! Pause the video and go through them again if you need more time.",
+   "sub": "Well done! Pause the video and go through them again if you need more time.",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en105",
+   "voice": "en",
+   "scene": 7,
+   "t0": 393.5,
+   "dur": 1.57,
+   "text": "Let's test your ears!",
+   "sub": "Let's test your ears!",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en106",
+   "voice": "en",
+   "scene": 7,
+   "t0": 395.87,
+   "dur": 2.95,
+   "text": "Question one: listen, and choose what you hear.",
+   "sub": "Question one: listen, and choose what you hear.",
+   "k": [
+    "ask",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko107",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 399.22,
+   "dur": 0.29,
+   "text": "따",
+   "sub": "?",
+   "k": [
+    "play",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en108",
+   "voice": "en",
+   "scene": 7,
+   "t0": 404.01,
+   "dur": 2.48,
+   "text": "It was 따, the tense one!",
+   "sub": "It was tta, the tense one!",
+   "k": [
+    "ans",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko109",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 406.69,
+   "dur": 0.29,
+   "text": "따",
+   "sub": "따 – tta",
+   "k": [
+    "ans",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en110",
+   "voice": "en",
+   "scene": 7,
+   "t0": 408.28,
+   "dur": 3.83,
+   "text": "Question two: listen again. Which one is it?",
+   "sub": "Question two: listen again. Which one is it?",
+   "k": [
+    "ask",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko111",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 412.51,
+   "dur": 0.34,
+   "text": "파",
+   "sub": "?",
+   "k": [
+    "play",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en112",
+   "voice": "en",
+   "scene": 7,
+   "t0": 417.35,
+   "dur": 2.87,
+   "text": "It was 파, with a puff of air!",
+   "sub": "It was pa, with a puff of air!",
+   "k": [
+    "ans",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko113",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 420.42,
+   "dur": 0.34,
+   "text": "파",
+   "sub": "파 – pa",
+   "k": [
+    "ans",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en114",
+   "voice": "en",
+   "scene": 7,
+   "t0": 422.06,
+   "dur": 3.18,
+   "text": "Question three: which word means 'salty'?",
+   "sub": "Question three: which word means 'salty'?",
+   "k": [
+    "ask",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en115",
+   "voice": "en",
+   "scene": 7,
+   "t0": 430.24,
+   "dur": 3.84,
+   "text": "짜다! Tense and sharp, just like a salty taste.",
+   "sub": "Jjada! Tense and sharp, just like a salty taste.",
+   "k": [
+    "ans",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko116",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 434.28,
+   "dur": 0.5,
+   "text": "짜다",
+   "sub": "짜다 – jjada",
+   "k": [
+    "ans",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en117",
+   "voice": "en",
+   "scene": 7,
+   "t0": 436.08,
+   "dur": 2.8,
+   "text": "Last one. Which word means 'cheap'?",
+   "sub": "Last one. Which word means 'cheap'?",
+   "k": [
+    "ask",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en118",
+   "voice": "en",
+   "scene": 7,
+   "t0": 443.88,
+   "dur": 2.64,
+   "text": "싸다, with a tense 쌍시옷!",
+   "sub": "Ssada, with a tense ssangsiot!",
+   "k": [
+    "ans",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko119",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 446.72,
+   "dur": 0.697,
+   "text": "싸다",
+   "sub": "싸다 – ssada",
+   "k": [
+    "ans",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en120",
+   "voice": "en",
+   "scene": 8,
+   "t0": 452.517,
+   "dur": 6.16,
+   "text": "Congratulations! You now know all nineteen Korean consonants: fourteen basic, and five tense.",
+   "sub": "Congratulations! You now know all nineteen Korean consonants: fourteen basic, and five tense.",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en121",
+   "voice": "en",
+   "scene": 8,
+   "t0": 459.277,
+   "dur": 6.72,
+   "text": "Practise the sets every day, like 가, 카, 까, and use the paper test to check your air.",
+   "sub": "Practise the sets every day, like ga, ka, kka, and use the paper test to check your air.",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en122",
+   "voice": "en",
+   "scene": 8,
+   "t0": 466.697,
+   "dur": 6.0,
+   "text": "In our next lesson, we'll learn the compound vowels, like 애, 에 and 와.",
+   "sub": "In our next lesson, we'll learn the compound vowels, like ae, e and wa.",
+   "k": "next",
+   "lead": 0
+  },
+  {
+   "id": "en123",
+   "voice": "en",
+   "scene": 8,
+   "t0": 473.297,
+   "dur": 5.6,
+   "text": "Don't forget to subscribe, like this video, and join us for Lesson Five. See you next time!",
+   "sub": "Don't forget to subscribe, like this video, and join us for Lesson Five. See you next time!",
+   "k": "bye",
+   "lead": 0
+  }
+ ],
+ "end": 480.697,
+ "dur": 494.697
+}

@@ -4,14 +4,14 @@ Publishing: every day 10:00 America/New_York, scheduled through vidIQ, **only** 
 Never upload a Korean lesson to Vanished Eras (UCxT1BSEc9GOOsgIdYWQxXOA). If the Korean channel is not connected in vidIQ,
 make the lesson anyway, keep it in the backlog below, and give the owner the connection link.
 
-Format (same as Lesson 2): long-form 16:9, ~8–9 min, teacher Katie (ElevenLabs `YyRJWuwyhKdMZRRnm464`, American English),
-native model Hessi (`fO7cRyAPqxprQ3ZaVbnt`, Korean), English subtitles (.srt uploaded with the video), animation only via
+Format (same as Lesson 2): long-form 16:9, ~8–9 min, teacher Hessi (ElevenLabs `fO7cRyAPqxprQ3ZaVbnt`, eleven_v3) explaining in English with every Korean letter/word written in Hangul
+so it is said natively (owner's request); Korean model clips also Hessi (eleven_multilingual_v2, language ko), English subtitles (.srt uploaded with the video), animation only via
 Lemo-Opuscar, −14 LUFS, mp4 < 100 MB, repetition pauses, mini quiz, "next lesson" teaser. Each lesson in films/korean-lesson-N/.
 
 ## Quality bar (owner: "хорошенько, чётко, ясно и интересно")
 Lessons 1 and 2 are done and uploaded by the owner — never redo them. From Lesson 3 on, each lesson is built on films/korean-lesson-3/parts/.
 - Clear: one idea per screen; the letter or word large; romanisation and meaning always on screen; nothing overlapping or clipped (check frames).
-- Slow enough for beginners: Hessi at speed 0.8, a "your turn" countdown after every model, trimmed with tools/trim.py (not ffmpeg silenceremove).
+- Normal speed (owner: "не делай слишком медленно") — Hessi at speed 1.0, a "your turn" countdown after every model, trimmed with tools/trim.py (not ffmpeg silenceremove).
 - Interesting: a concrete visual idea for each point (pictures of the mouth, families, equations, real words), a hook in the first 30 s, a quiz, a teaser.
 - Accurate: names, romanisation (Revised Romanization) and examples checked; facts listed in FACTS.md.
 
@@ -54,3 +54,4 @@ After 30: continue with a new block (honorifics, -아서/어서, -(으)면, hobb
 | Lesson | Date made | Title | Uploaded (scheduled for) | Link |
 |---|---|---|---|---|
 | 3 | 2026-12-05 | Learn Korean Alphabet \| Hangul Part 2 – 14 Korean Consonants for Beginners (ㄱ ㄴ ㄷ ㄹ…) | BACKLOG — Korean channel not connected in vidIQ (target was 2026-12-05 10:00 ET); upload oldest first once connected | films/korean-lesson-3/korean-lesson-3.mp4 |
+| 4 | 2026-12-06 | Learn Korean Alphabet \| Hangul Part 3 – Korean Double (Tense) Consonants ㄲ ㄸ ㅃ ㅆ ㅉ | BACKLOG — Korean channel still not connected in vidIQ (target was 2026-12-06 10:00 ET); upload after lesson 3 | films/korean-lesson-4/korean-lesson-4.mp4 |

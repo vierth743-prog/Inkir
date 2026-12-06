@@ -1,0 +1,622 @@
+[
+ {
+  "t0": 7.5,
+  "t1": 9.82,
+  "text": "Listen to these three sounds."
+ },
+ {
+  "t0": 9.82,
+  "t1": 11.62,
+  "text": "가 ga – 카 ka – 까 kka"
+ },
+ {
+  "t0": 11.78,
+  "t1": 18.12,
+  "text": "To English ears they sound almost the same. To Koreans, they are three different sounds."
+ },
+ {
+  "t0": 18.32,
+  "t1": 24.34,
+  "text": "Welcome back to our Korean course! Last time, you learned the fourteen basic consonants."
+ },
+ {
+  "t0": 24.44,
+  "t1": 29.18,
+  "text": "Today, we'll finish the consonants with the five tense consonants."
+ },
+ {
+  "t0": 29.28,
+  "t1": 37.78,
+  "text": "By the end of this lesson, you'll hear the difference between ga, ka and kka, and read words like appa and tokki."
+ },
+ {
+  "t0": 37.98,
+  "t1": 40.8,
+  "text": "Pen and paper ready? Let's go!"
+ },
+ {
+  "t0": 46.5,
+  "t1": 49.4,
+  "text": "Korean has three kinds of these sounds."
+ },
+ {
+  "t0": 49.5,
+  "t1": 53.76,
+  "text": "Plain: soft and relaxed, like ga."
+ },
+ {
+  "t0": 53.56,
+  "t1": 55.36,
+  "text": "가 – ga"
+ },
+ {
+  "t0": 54.79,
+  "t1": 58.86,
+  "text": "Aspirated: with a strong puff of air, like ka."
+ },
+ {
+  "t0": 58.66,
+  "t1": 60.46,
+  "text": "카 – ka"
+ },
+ {
+  "t0": 59.86,
+  "t1": 68.52,
+  "text": "And tense: no air at all. Tighten your throat, and the sound comes out short and sharp, like kka."
+ },
+ {
+  "t0": 68.32,
+  "t1": 70.12,
+  "text": "까 – kka"
+ },
+ {
+  "t0": 69.89,
+  "t1": 75.19,
+  "text": "Try the paper test: hold a strip of paper in front of your lips."
+ },
+ {
+  "t0": 75.29,
+  "t1": 78.51,
+  "text": "On ga, it moves a little."
+ },
+ {
+  "t0": 78.31,
+  "t1": 80.11,
+  "text": "가 – ga"
+ },
+ {
+  "t0": 79.44,
+  "t1": 81.75,
+  "text": "On ka, it flies."
+ },
+ {
+  "t0": 81.55,
+  "t1": 83.35,
+  "text": "카 – ka"
+ },
+ {
+  "t0": 82.65,
+  "t1": 85.3,
+  "text": "On kka, it hardly moves at all."
+ },
+ {
+  "t0": 85.1,
+  "t1": 86.9,
+  "text": "까 – kka"
+ },
+ {
+  "t0": 86.77,
+  "t1": 92.55,
+  "text": "Writing them is easy: write the plain consonant twice, a little narrower."
+ },
+ {
+  "t0": 92.65,
+  "t1": 99.95,
+  "text": "Only five consonants can double: giyeok, digeut, bieup, siot and jieut."
+ },
+ {
+  "t0": 100.05,
+  "t1": 106.15,
+  "text": "The names are easy too. Just add ssang, which means 'twin', in front of the name."
+ },
+ {
+  "t0": 106.25,
+  "t1": 110.59,
+  "text": "We'll say each one with a. Listen, then repeat."
+ },
+ {
+  "t0": 116.29,
+  "t1": 122.23,
+  "text": "Here are the five tense consonants. After each sound, say it out loud."
+ },
+ {
+  "t0": 122.63,
+  "t1": 124.65,
+  "text": "First: ㄲ, ssanggiyeok."
+ },
+ {
+  "t0": 124.6,
+  "t1": 132.38,
+  "text": "Two giyeok letters, side by side. Like the 'k' in 'sky': no puff of air, and a tight throat."
+ },
+ {
+  "t0": 132.43,
+  "t1": 134.23,
+  "text": "ㄲ ssanggiyeok – 까 kka"
+ },
+ {
+  "t0": 136.15,
+  "t1": 137.95,
+  "text": "까 – kka"
+ },
+ {
+  "t0": 138.82,
+  "t1": 140.81,
+  "text": "Next: ㄸ, ssangdigeut."
+ },
+ {
+  "t0": 140.76,
+  "t1": 146.78,
+  "text": "Two digeut letters. Like the 't' in 'stop': short, sharp, and no air."
+ },
+ {
+  "t0": 146.83,
+  "t1": 148.693,
+  "text": "ㄸ ssangdigeut – 따 tta"
+ },
+ {
+  "t0": 150.793,
+  "t1": 152.593,
+  "text": "따 – tta"
+ },
+ {
+  "t0": 153.283,
+  "t1": 155.233,
+  "text": "Now: ㅃ, ssangbieup."
+ },
+ {
+  "t0": 155.183,
+  "t1": 162.073,
+  "text": "Two bieup letters. Like the 'p' in 'spy'. Keep your lips tight, and let no air out."
+ },
+ {
+  "t0": 162.123,
+  "t1": 163.923,
+  "text": "ㅃ ssangbieup – 빠 ppa"
+ },
+ {
+  "t0": 165.843,
+  "t1": 167.643,
+  "text": "빠 – ppa"
+ },
+ {
+  "t0": 168.523,
+  "t1": 170.923,
+  "text": "Next: ㅆ, ssangsiot."
+ },
+ {
+  "t0": 170.873,
+  "t1": 179.053,
+  "text": "Two siot letters. A strong, tense 's', like the 's' in 'see', said with a tight throat."
+ },
+ {
+  "t0": 179.103,
+  "t1": 180.903,
+  "text": "ㅆ ssangsiot – 싸 ssa"
+ },
+ {
+  "t0": 182.753,
+  "t1": 184.553,
+  "text": "싸 – ssa"
+ },
+ {
+  "t0": 185.393,
+  "t1": 187.973,
+  "text": "And finally: ㅉ, ssangjieut."
+ },
+ {
+  "t0": 187.923,
+  "t1": 193.463,
+  "text": "Two jieut letters. Like the 'zz' in 'pizza': tight and sharp."
+ },
+ {
+  "t0": 193.513,
+  "t1": 195.313,
+  "text": "ㅉ ssangjieut – 짜 jja"
+ },
+ {
+  "t0": 197.233,
+  "t1": 199.033,
+  "text": "짜 – jja"
+ },
+ {
+  "t0": 199.743,
+  "t1": 201.803,
+  "text": "Great! All five together."
+ },
+ {
+  "t0": 201.803,
+  "t1": 203.603,
+  "text": "까 – kka"
+ },
+ {
+  "t0": 202.773,
+  "t1": 204.573,
+  "text": "따 – tta"
+ },
+ {
+  "t0": 203.563,
+  "t1": 205.363,
+  "text": "빠 – ppa"
+ },
+ {
+  "t0": 204.543,
+  "t1": 206.343,
+  "text": "싸 – ssa"
+ },
+ {
+  "t0": 205.483,
+  "t1": 207.283,
+  "text": "짜 – jja"
+ },
+ {
+  "t0": 212.093,
+  "t1": 219.443,
+  "text": "Now let's hear the three kinds side by side: plain, aspirated, then tense. Repeat each set."
+ },
+ {
+  "t0": 219.743,
+  "t1": 221.543,
+  "text": "가 ga – 카 ka – 까 kka"
+ },
+ {
+  "t0": 224.403,
+  "t1": 226.203,
+  "text": "다 da – 타 ta – 따 tta"
+ },
+ {
+  "t0": 228.863,
+  "t1": 230.663,
+  "text": "바 ba – 파 pa – 빠 ppa"
+ },
+ {
+  "t0": 233.633,
+  "t1": 235.433,
+  "text": "자 ja – 차 cha – 짜 jja"
+ },
+ {
+  "t0": 238.353,
+  "t1": 244.293,
+  "text": "Siot has only two: plain sa, and tense ssa."
+ },
+ {
+  "t0": 244.193,
+  "t1": 245.993,
+  "text": "사 sa – 싸 ssa"
+ },
+ {
+  "t0": 247.563,
+  "t1": 251.943,
+  "text": "Listen closely, because one sound can change the meaning of a word."
+ },
+ {
+  "t0": 252.143,
+  "t1": 253.943,
+  "text": "자다 (jada) – to sleep"
+ },
+ {
+  "t0": 253.143,
+  "t1": 255.643,
+  "text": "Jada means 'to sleep'."
+ },
+ {
+  "t0": 256.143,
+  "t1": 257.943,
+  "text": "차다 (chada) – cold"
+ },
+ {
+  "t0": 256.993,
+  "t1": 259.173,
+  "text": "Chada means 'cold'."
+ },
+ {
+  "t0": 259.673,
+  "t1": 261.473,
+  "text": "짜다 (jjada) – salty"
+ },
+ {
+  "t0": 260.573,
+  "t1": 263.233,
+  "text": "And jjada means 'salty'!"
+ },
+ {
+  "t0": 264.133,
+  "t1": 265.933,
+  "text": "사다 (sada) – to buy"
+ },
+ {
+  "t0": 265.063,
+  "t1": 267.403,
+  "text": "Sada means 'to buy'."
+ },
+ {
+  "t0": 267.903,
+  "t1": 269.703,
+  "text": "싸다 (ssada) – cheap"
+ },
+ {
+  "t0": 269.0,
+  "t1": 272.59,
+  "text": "And ssada means 'cheap'. So buy it when it's cheap!"
+ },
+ {
+  "t0": 277.89,
+  "t1": 283.51,
+  "text": "Now let's read real words. Read each one first, then listen and check."
+ },
+ {
+  "t0": 285.81,
+  "t1": 287.61,
+  "text": "아빠 (appa) – dad"
+ },
+ {
+  "t0": 286.68,
+  "t1": 288.48,
+  "text": "Dad."
+ },
+ {
+  "t0": 290.04,
+  "t1": 291.84,
+  "text": "오빠 (oppa) – older brother, when a girl is speaking"
+ },
+ {
+  "t0": 290.9,
+  "t1": 293.78,
+  "text": "Older brother, when a girl is speaking."
+ },
+ {
+  "t0": 296.08,
+  "t1": 297.88,
+  "text": "토끼 (tokki) – rabbit"
+ },
+ {
+  "t0": 296.98,
+  "t1": 298.78,
+  "text": "Rabbit."
+ },
+ {
+  "t0": 300.82,
+  "t1": 302.62,
+  "text": "꼬리 (kkori) – tail"
+ },
+ {
+  "t0": 301.82,
+  "t1": 303.62,
+  "text": "Tail."
+ },
+ {
+  "t0": 305.18,
+  "t1": 306.98,
+  "text": "가짜 (gajja) – fake"
+ },
+ {
+  "t0": 306.18,
+  "t1": 307.98,
+  "text": "Fake."
+ },
+ {
+  "t0": 309.46,
+  "t1": 311.26,
+  "text": "아저씨 (ajeossi) – mister, for a grown man"
+ },
+ {
+  "t0": 310.45,
+  "t1": 313.03,
+  "text": "Mister, for a grown man."
+ },
+ {
+  "t0": 315.33,
+  "t1": 317.13,
+  "text": "꼬마 (kkoma) – little kid"
+ },
+ {
+  "t0": 316.23,
+  "t1": 318.03,
+  "text": "Little kid."
+ },
+ {
+  "t0": 320.14,
+  "t1": 321.94,
+  "text": "쓰다 (sseuda) – to write"
+ },
+ {
+  "t0": 321.01,
+  "t1": 323.11,
+  "text": "To write."
+ },
+ {
+  "t0": 325.41,
+  "t1": 327.21,
+  "text": "뼈 (ppyeo) – bone"
+ },
+ {
+  "t0": 326.13,
+  "t1": 327.93,
+  "text": "Bone."
+ },
+ {
+  "t0": 334.42,
+  "t1": 340.23,
+  "text": "Your turn. When a syllable lights up, say it first. Then listen and check."
+ },
+ {
+  "t0": 342.73,
+  "t1": 344.53,
+  "text": "가 – ga"
+ },
+ {
+  "t0": 345.66,
+  "t1": 347.46,
+  "text": "카 – ka"
+ },
+ {
+  "t0": 348.56,
+  "t1": 350.36,
+  "text": "까 – kka"
+ },
+ {
+  "t0": 351.63,
+  "t1": 353.43,
+  "text": "다 – da"
+ },
+ {
+  "t0": 354.57,
+  "t1": 356.37,
+  "text": "타 – ta"
+ },
+ {
+  "t0": 357.52,
+  "t1": 359.32,
+  "text": "따 – tta"
+ },
+ {
+  "t0": 360.41,
+  "t1": 362.21,
+  "text": "바 – ba"
+ },
+ {
+  "t0": 363.33,
+  "t1": 365.13,
+  "text": "파 – pa"
+ },
+ {
+  "t0": 366.27,
+  "t1": 368.07,
+  "text": "빠 – ppa"
+ },
+ {
+  "t0": 369.35,
+  "t1": 371.15,
+  "text": "자 – ja"
+ },
+ {
+  "t0": 372.28,
+  "t1": 374.08,
+  "text": "차 – cha"
+ },
+ {
+  "t0": 375.27,
+  "t1": 377.07,
+  "text": "짜 – jja"
+ },
+ {
+  "t0": 378.18,
+  "t1": 379.98,
+  "text": "사 – sa"
+ },
+ {
+  "t0": 381.22,
+  "t1": 383.02,
+  "text": "싸 – ssa"
+ },
+ {
+  "t0": 382.86,
+  "t1": 387.8,
+  "text": "Well done! Pause the video and go through them again if you need more time."
+ },
+ {
+  "t0": 393.5,
+  "t1": 395.57,
+  "text": "Let's test your ears!"
+ },
+ {
+  "t0": 395.87,
+  "t1": 399.32,
+  "text": "Question one: listen, and choose what you hear."
+ },
+ {
+  "t0": 399.22,
+  "t1": 401.02,
+  "text": "?"
+ },
+ {
+  "t0": 404.01,
+  "t1": 406.99,
+  "text": "It was tta, the tense one!"
+ },
+ {
+  "t0": 406.69,
+  "t1": 408.49,
+  "text": "따 – tta"
+ },
+ {
+  "t0": 408.28,
+  "t1": 412.61,
+  "text": "Question two: listen again. Which one is it?"
+ },
+ {
+  "t0": 412.51,
+  "t1": 414.31,
+  "text": "?"
+ },
+ {
+  "t0": 417.35,
+  "t1": 420.72,
+  "text": "It was pa, with a puff of air!"
+ },
+ {
+  "t0": 420.42,
+  "t1": 422.22,
+  "text": "파 – pa"
+ },
+ {
+  "t0": 422.06,
+  "t1": 425.74,
+  "text": "Question three: which word means 'salty'?"
+ },
+ {
+  "t0": 430.24,
+  "t1": 434.58,
+  "text": "Jjada! Tense and sharp, just like a salty taste."
+ },
+ {
+  "t0": 434.28,
+  "t1": 436.08,
+  "text": "짜다 – jjada"
+ },
+ {
+  "t0": 436.08,
+  "t1": 439.38,
+  "text": "Last one. Which word means 'cheap'?"
+ },
+ {
+  "t0": 443.88,
+  "t1": 447.02,
+  "text": "Ssada, with a tense ssangsiot!"
+ },
+ {
+  "t0": 446.72,
+  "t1": 448.52,
+  "text": "싸다 – ssada"
+ },
+ {
+  "t0": 452.517,
+  "t1": 459.177,
+  "text": "Congratulations! You now know all nineteen Korean consonants: fourteen basic, and five tense."
+ },
+ {
+  "t0": 459.277,
+  "t1": 466.497,
+  "text": "Practise the sets every day, like ga, ka, kka, and use the paper test to check your air."
+ },
+ {
+  "t0": 466.697,
+  "t1": 473.197,
+  "text": "In our next lesson, we'll learn the compound vowels, like ae, e and wa."
+ },
+ {
+  "t0": 473.297,
+  "t1": 479.397,
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Five. See you next time!"
+ }
+]
