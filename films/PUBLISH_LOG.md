@@ -3,7 +3,6 @@
 Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go through vidIQ (free plan: 3 YouTube uploads per day, reset at midnight Pacific).
 
 ## Backlog (finished, not yet on YouTube) — publish one per day, oldest first, before the daily new video
-- films/doggerland/doggerland.mp4 — title idea "Doggerland: The Lost Land Under the North Sea #shorts" (Short, 9:16)
 - films/derinkuyu/derinkuyu.mp4 — "Derinkuyu: The Underground City Found Behind A Wall #shorts" (Short, 9:16)
 
 ## Published
