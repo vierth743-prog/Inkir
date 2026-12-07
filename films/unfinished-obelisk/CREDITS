@@ -1,0 +1,16 @@
+The Unfinished Obelisk — credits for third-party material
+
+Style and engine: Lemo-Opuscar "Copperplate Engraving" style (github.com/lemomo-ai/lemo-opuscar, styles/engraving); engine/ is copied
+from the style's demo (burin lines, plate, wash, copper); film.js adapts its camera, roundel, peel and subtitle code to a 9:16 plate.
+
+Voice-over: ElevenLabs text-to-speech, model eleven_multilingual_v2, voice ID CwhRBWXzGAHq8TQ4Fs17 (the user's chosen voice;
+use is subject to the user's ElevenLabs plan and terms).
+
+Script: written for the channel to vidIQ's script guidance; topic from vidIQ outlier research; length checked with vidIQ.
+
+Music: original score (music/score.py), performed with samples from
+  - VCSL: harpsichord — CC0 1.0
+  - VSCO 2 Community Edition: violins, violas, cellos, contrabass (sustained and pizzicato) — CC0 1.0
+
+Fonts: Bodoni Moda and Pinyon Script, SIL Open Font License 1.1 (fonts/OFL.txt); fetched by tools/fonts.sh.
+Facts: see FACTS.md. The plate is schematic.
