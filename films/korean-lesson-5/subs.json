@@ -1,0 +1,677 @@
+[
+ {
+  "t0": 7.5,
+  "t1": 9.68,
+  "text": "Listen to these two vowels."
+ },
+ {
+  "t0": 9.58,
+  "t1": 11.38,
+  "text": "오 o – 아 a"
+ },
+ {
+  "t0": 11.568,
+  "t1": 15.308,
+  "text": "Now say them fast, and they melt into one sound."
+ },
+ {
+  "t0": 15.208,
+  "t1": 17.008,
+  "text": "와 – wa"
+ },
+ {
+  "t0": 16.418,
+  "t1": 20.278,
+  "text": "That's a compound vowel: two vowels in one letter."
+ },
+ {
+  "t0": 20.478,
+  "t1": 27.698,
+  "text": "Welcome back to our Korean course! You already know all nineteen consonants and the ten basic vowels."
+ },
+ {
+  "t0": 27.798,
+  "t1": 32.618,
+  "text": "Today, we'll learn the last eleven vowels, and finish the whole Korean alphabet."
+ },
+ {
+  "t0": 32.718,
+  "t1": 38.968,
+  "text": "By the end of this lesson, you'll read words like sagwa, dwaeji and uisa."
+ },
+ {
+  "t0": 39.168,
+  "t1": 42.148,
+  "text": "Pen and paper ready? Let's go!"
+ },
+ {
+  "t0": 47.848,
+  "t1": 53.308,
+  "text": "Every compound vowel is built from vowels you already know."
+ },
+ {
+  "t0": 53.408,
+  "t1": 61.648,
+  "text": "Add one more upright stroke, and a becomes ae, and eo becomes e."
+ },
+ {
+  "t0": 61.848,
+  "t1": 71.548,
+  "text": "Put o or u in front of another vowel, and you get a 'w' sound: o and a make wa."
+ },
+ {
+  "t0": 71.748,
+  "t1": 74.968,
+  "text": "And eu plus i makes ui."
+ },
+ {
+  "t0": 75.268,
+  "t1": 85.198,
+  "text": "A trick for spelling: o goes with a, and u goes with eo. You will never see o and eo together."
+ },
+ {
+  "t0": 85.498,
+  "t1": 90.698,
+  "text": "We'll learn them in three groups. Listen, then repeat after me."
+ },
+ {
+  "t0": 96.398,
+  "t1": 103.898,
+  "text": "Group one: the vowels with an extra upright stroke. After each sound, say it out loud."
+ },
+ {
+  "t0": 104.298,
+  "t1": 106.218,
+  "text": "First: ㅐ, ae."
+ },
+ {
+  "t0": 106.168,
+  "t1": 112.188,
+  "text": "ㅏ (a) with an extra stroke. Open your mouth a little, like the 'e' in 'bed'."
+ },
+ {
+  "t0": 112.238,
+  "t1": 114.038,
+  "text": "ㅐ – 애 ae"
+ },
+ {
+  "t0": 114.648,
+  "t1": 116.448,
+  "text": "애 – ae"
+ },
+ {
+  "t0": 117.058,
+  "t1": 119.318,
+  "text": "Next: ㅔ, e."
+ },
+ {
+  "t0": 119.268,
+  "t1": 124.248,
+  "text": "ㅓ (eo) with an extra stroke. Also like the 'e' in 'bed'."
+ },
+ {
+  "t0": 124.298,
+  "t1": 126.098,
+  "text": "ㅔ – 에 e"
+ },
+ {
+  "t0": 126.608,
+  "t1": 128.408,
+  "text": "에 – e"
+ },
+ {
+  "t0": 128.918,
+  "t1": 130.758,
+  "text": "Now: ㅒ, yae."
+ },
+ {
+  "t0": 130.708,
+  "t1": 136.008,
+  "text": "Two short strokes, so add a 'y': like the 'ye' in 'yes'."
+ },
+ {
+  "t0": 136.058,
+  "t1": 137.858,
+  "text": "ㅒ – 얘 yae"
+ },
+ {
+  "t0": 138.478,
+  "t1": 140.278,
+  "text": "얘 – yae"
+ },
+ {
+  "t0": 140.898,
+  "t1": 142.698,
+  "text": "And: ㅖ, ye."
+ },
+ {
+  "t0": 142.548,
+  "t1": 149.358,
+  "text": "Also like the 'ye' in 'yes'. And ye is a real word: it means 'yes'!"
+ },
+ {
+  "t0": 149.408,
+  "t1": 151.208,
+  "text": "ㅖ – 예 ye"
+ },
+ {
+  "t0": 151.758,
+  "t1": 153.558,
+  "text": "예 – ye"
+ },
+ {
+  "t0": 154.108,
+  "t1": 162.368,
+  "text": "Good news: most Koreans today say ae and e the same way. And yae and ye sound the same too."
+ },
+ {
+  "t0": 162.468,
+  "t1": 164.268,
+  "text": "All four together."
+ },
+ {
+  "t0": 164.088,
+  "t1": 165.888,
+  "text": "애 – ae"
+ },
+ {
+  "t0": 164.998,
+  "t1": 166.798,
+  "text": "에 – e"
+ },
+ {
+  "t0": 165.808,
+  "t1": 167.608,
+  "text": "얘 – yae"
+ },
+ {
+  "t0": 166.728,
+  "t1": 168.528,
+  "text": "예 – ye"
+ },
+ {
+  "t0": 173.278,
+  "t1": 179.138,
+  "text": "Group two: the 'w' vowels. Each one starts with o or u."
+ },
+ {
+  "t0": 179.538,
+  "t1": 181.758,
+  "text": "First: ㅘ, wa."
+ },
+ {
+  "t0": 181.708,
+  "t1": 189.408,
+  "text": "ㅗ (o) plus ㅏ (a). Say them fast, and you get 'wa', as in 'wow'."
+ },
+ {
+  "t0": 189.458,
+  "t1": 191.908,
+  "text": "오 – 아 – 와 wa"
+ },
+ {
+  "t0": 193.808,
+  "t1": 195.608,
+  "text": "와 – wa"
+ },
+ {
+  "t0": 196.118,
+  "t1": 198.218,
+  "text": "Next: ㅝ, wo."
+ },
+ {
+  "t0": 198.168,
+  "t1": 202.108,
+  "text": "ㅜ (u) plus ㅓ (eo). Like the 'wo' in 'won'."
+ },
+ {
+  "t0": 202.158,
+  "t1": 205.008,
+  "text": "우 – 어 – 워 wo"
+ },
+ {
+  "t0": 206.908,
+  "t1": 208.708,
+  "text": "워 – wo"
+ },
+ {
+  "t0": 209.558,
+  "t1": 211.358,
+  "text": "Now: ㅙ, wae."
+ },
+ {
+  "t0": 211.248,
+  "t1": 217.828,
+  "text": "ㅗ (o) plus ㅐ (ae). Like the 'we' in 'wet'. Wae also means 'why?'"
+ },
+ {
+  "t0": 217.878,
+  "t1": 220.548,
+  "text": "오 – 애 – 왜 wae"
+ },
+ {
+  "t0": 222.448,
+  "t1": 224.248,
+  "text": "왜 – wae"
+ },
+ {
+  "t0": 224.868,
+  "t1": 226.888,
+  "text": "Next: ㅞ, we."
+ },
+ {
+  "t0": 226.838,
+  "t1": 232.458,
+  "text": "ㅜ (u) plus ㅔ (e). It sounds just like wae: 'we', as in 'wet'."
+ },
+ {
+  "t0": 232.508,
+  "t1": 234.908,
+  "text": "우 – 에 – 웨 we"
+ },
+ {
+  "t0": 236.808,
+  "t1": 238.608,
+  "text": "웨 – we"
+ },
+ {
+  "t0": 239.458,
+  "t1": 241.398,
+  "text": "Then: ㅚ, oe."
+ },
+ {
+  "t0": 241.348,
+  "t1": 249.588,
+  "text": "ㅗ (o) plus ㅣ (i). It looks like 'oi', but today most people say 'we' again, as in 'wet'."
+ },
+ {
+  "t0": 249.638,
+  "t1": 251.968,
+  "text": "오 – 이 – 외 oe"
+ },
+ {
+  "t0": 253.868,
+  "t1": 255.668,
+  "text": "외 – oe"
+ },
+ {
+  "t0": 256.248,
+  "t1": 258.428,
+  "text": "And finally: ㅟ, wi."
+ },
+ {
+  "t0": 258.378,
+  "t1": 264.458,
+  "text": "ㅜ (u) plus ㅣ (i). Like 'wee' in 'week'. Wi means 'up'."
+ },
+ {
+  "t0": 264.508,
+  "t1": 266.898,
+  "text": "우 – 이 – 위 wi"
+ },
+ {
+  "t0": 268.798,
+  "t1": 270.598,
+  "text": "위 – wi"
+ },
+ {
+  "t0": 271.128,
+  "t1": 278.348,
+  "text": "So wae, we and oe all sound like 'we' today. Only the spelling is different."
+ },
+ {
+  "t0": 278.448,
+  "t1": 280.248,
+  "text": "All six together."
+ },
+ {
+  "t0": 280.078,
+  "t1": 281.878,
+  "text": "와 – wa"
+ },
+ {
+  "t0": 280.888,
+  "t1": 282.688,
+  "text": "워 – wo"
+ },
+ {
+  "t0": 282.038,
+  "t1": 283.838,
+  "text": "왜 – wae"
+ },
+ {
+  "t0": 282.958,
+  "t1": 284.758,
+  "text": "웨 – we"
+ },
+ {
+  "t0": 284.108,
+  "t1": 285.908,
+  "text": "외 – oe"
+ },
+ {
+  "t0": 284.988,
+  "t1": 286.788,
+  "text": "위 – wi"
+ },
+ {
+  "t0": 291.518,
+  "t1": 296.098,
+  "text": "Group three has just one vowel, and it's a special one."
+ },
+ {
+  "t0": 296.498,
+  "t1": 298.998,
+  "text": "Here it is: ㅢ, ui."
+ },
+ {
+  "t0": 298.948,
+  "t1": 306.888,
+  "text": "ㅡ (eu) plus ㅣ (i), in one quick glide. Keep your lips flat and wide, and slide from eu to i."
+ },
+ {
+  "t0": 306.938,
+  "t1": 309.408,
+  "text": "으 – 이 – 의 ui"
+ },
+ {
+  "t0": 311.308,
+  "t1": 313.108,
+  "text": "의 – ui"
+ },
+ {
+  "t0": 313.688,
+  "t1": 320.268,
+  "text": "After a consonant, people usually say just i. So hui is said hi."
+ },
+ {
+  "t0": 320.168,
+  "t1": 321.968,
+  "text": "희 – hui, said hi"
+ },
+ {
+  "t0": 322.108,
+  "t1": 326.928,
+  "text": "Because some vowels sound alike, learn each word with its spelling."
+ },
+ {
+  "t0": 327.028,
+  "t1": 330.148,
+  "text": "Gae, with ae, means 'dog'."
+ },
+ {
+  "t0": 329.948,
+  "t1": 331.748,
+  "text": "개 (gae) – dog"
+ },
+ {
+  "t0": 331.238,
+  "t1": 334.298,
+  "text": "Ge, with e, means 'crab'."
+ },
+ {
+  "t0": 334.098,
+  "t1": 335.898,
+  "text": "게 (ge) – crab"
+ },
+ {
+  "t0": 335.348,
+  "t1": 339.128,
+  "text": "Same sound, different spelling, different meaning!"
+ },
+ {
+  "t0": 344.828,
+  "t1": 350.768,
+  "text": "Now let's read real words. Read each one first, then listen and check."
+ },
+ {
+  "t0": 353.068,
+  "t1": 354.868,
+  "text": "사과 (sagwa) – apple"
+ },
+ {
+  "t0": 353.998,
+  "t1": 355.798,
+  "text": "Apple."
+ },
+ {
+  "t0": 357.718,
+  "t1": 359.518,
+  "text": "돼지 (dwaeji) – pig"
+ },
+ {
+  "t0": 358.768,
+  "t1": 360.568,
+  "text": "Pig."
+ },
+ {
+  "t0": 362.288,
+  "t1": 364.088,
+  "text": "회사 (hoesa) – company"
+ },
+ {
+  "t0": 363.55,
+  "t1": 365.35,
+  "text": "Company."
+ },
+ {
+  "t0": 367.31,
+  "t1": 369.11,
+  "text": "뭐 (mwo) – what?"
+ },
+ {
+  "t0": 368.19,
+  "t1": 369.99,
+  "text": "What?"
+ },
+ {
+  "t0": 371.87,
+  "t1": 373.67,
+  "text": "귀 (gwi) – ear"
+ },
+ {
+  "t0": 372.67,
+  "t1": 374.47,
+  "text": "Ear."
+ },
+ {
+  "t0": 376.18,
+  "t1": 377.98,
+  "text": "의사 (uisa) – doctor"
+ },
+ {
+  "t0": 377.06,
+  "t1": 378.86,
+  "text": "Doctor."
+ },
+ {
+  "t0": 380.42,
+  "t1": 382.22,
+  "text": "시계 (sigye) – clock"
+ },
+ {
+  "t0": 381.34,
+  "t1": 383.14,
+  "text": "Clock."
+ },
+ {
+  "t0": 385.41,
+  "t1": 387.21,
+  "text": "얘기 (yaegi) – a talk, a story"
+ },
+ {
+  "t0": 386.36,
+  "t1": 388.32,
+  "text": "A talk, a story."
+ },
+ {
+  "t0": 390.62,
+  "t1": 392.42,
+  "text": "웨이터 (weiteo) – waiter"
+ },
+ {
+  "t0": 391.64,
+  "t1": 393.44,
+  "text": "Waiter."
+ },
+ {
+  "t0": 399.88,
+  "t1": 405.7,
+  "text": "Your turn. When a vowel lights up, say it first. Then listen and check."
+ },
+ {
+  "t0": 408.2,
+  "t1": 410.0,
+  "text": "애 – ae"
+ },
+ {
+  "t0": 411.21,
+  "t1": 413.01,
+  "text": "에 – e"
+ },
+ {
+  "t0": 414.12,
+  "t1": 415.92,
+  "text": "얘 – yae"
+ },
+ {
+  "t0": 417.14,
+  "t1": 418.94,
+  "text": "예 – ye"
+ },
+ {
+  "t0": 420.09,
+  "t1": 421.89,
+  "text": "와 – wa"
+ },
+ {
+  "t0": 423.0,
+  "t1": 424.8,
+  "text": "워 – wo"
+ },
+ {
+  "t0": 426.25,
+  "t1": 428.05,
+  "text": "왜 – wae"
+ },
+ {
+  "t0": 429.27,
+  "t1": 431.07,
+  "text": "웨 – we"
+ },
+ {
+  "t0": 432.52,
+  "t1": 434.32,
+  "text": "외 – oe"
+ },
+ {
+  "t0": 435.5,
+  "t1": 437.3,
+  "text": "위 – wi"
+ },
+ {
+  "t0": 438.43,
+  "t1": 440.23,
+  "text": "의 – ui"
+ },
+ {
+  "t0": 440.01,
+  "t1": 444.82,
+  "text": "Well done! Pause the video and go through them again if you need more time."
+ },
+ {
+  "t0": 450.52,
+  "t1": 452.62,
+  "text": "Let's test your ears!"
+ },
+ {
+  "t0": 452.92,
+  "t1": 456.86,
+  "text": "Question one: listen, and choose what you hear."
+ },
+ {
+  "t0": 456.76,
+  "t1": 458.56,
+  "text": "?"
+ },
+ {
+  "t0": 461.91,
+  "t1": 466.06,
+  "text": "It was wo: u plus eo!"
+ },
+ {
+  "t0": 465.76,
+  "t1": 467.56,
+  "text": "워 – wo"
+ },
+ {
+  "t0": 467.71,
+  "t1": 471.33,
+  "text": "Question two: listen again. Which one is it?"
+ },
+ {
+  "t0": 471.23,
+  "t1": 473.03,
+  "text": "?"
+ },
+ {
+  "t0": 476.11,
+  "t1": 480.13,
+  "text": "It was ui, the quick glide from eu to i!"
+ },
+ {
+  "t0": 479.83,
+  "t1": 481.63,
+  "text": "의 – ui"
+ },
+ {
+  "t0": 481.51,
+  "t1": 484.97,
+  "text": "Question three: which word means 'apple'?"
+ },
+ {
+  "t0": 489.47,
+  "t1": 492.85,
+  "text": "Sagwa! With the 'w' vowel wa."
+ },
+ {
+  "t0": 492.55,
+  "t1": 494.35,
+  "text": "사과 – sagwa"
+ },
+ {
+  "t0": 494.38,
+  "t1": 497.52,
+  "text": "Last one. Which word means 'ear'?"
+ },
+ {
+  "t0": 502.02,
+  "t1": 504.84,
+  "text": "Gwi, with wi!"
+ },
+ {
+  "t0": 504.54,
+  "t1": 506.34,
+  "text": "귀 – gwi"
+ },
+ {
+  "t0": 510.04,
+  "t1": 517.58,
+  "text": "Congratulations! You now know every letter of Hangul: nineteen consonants and twenty-one vowels."
+ },
+ {
+  "t0": 517.68,
+  "t1": 524.58,
+  "text": "Remember the trick: o goes with a, u goes with eo, and say the two parts fast."
+ },
+ {
+  "t0": 524.78,
+  "t1": 531.28,
+  "text": "In our next lesson, we'll learn the final consonants, called batchim, so you can read words like 한국."
+ },
+ {
+  "t0": 531.38,
+  "t1": 536.98,
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Six. See you next time!"
+ }
+]

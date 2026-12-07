@@ -1,0 +1,1658 @@
+[
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Listen to these two vowels.",
+  "sub": "Listen to these two vowels.",
+  "gap": 0.4,
+  "k": "listen",
+  "lead": 0,
+  "id": "en000"
+ },
+ {
+  "scene": 1,
+  "voice": "ko",
+  "text": "오, 아",
+  "sub": "오 o – 아 a",
+  "gap": 0.8,
+  "k": "hook2",
+  "lead": 0,
+  "id": "ko001"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Now say them fast, and they melt into one sound.",
+  "sub": "Now say them fast, and they melt into one sound.",
+  "gap": 0.4,
+  "k": "melt",
+  "lead": 0,
+  "id": "en002"
+ },
+ {
+  "scene": 1,
+  "voice": "ko",
+  "text": "와",
+  "sub": "와 – wa",
+  "gap": 0.9,
+  "k": "hookwa",
+  "lead": 0,
+  "id": "ko003"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "That's a compound vowel: two vowels in one letter.",
+  "sub": "That's a compound vowel: two vowels in one letter.",
+  "gap": 0.7,
+  "k": "hook",
+  "lead": 0,
+  "id": "en004"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Welcome back to our Korean course! You already know all nineteen consonants and the ten basic vowels.",
+  "sub": "Welcome back to our Korean course! You already know all nineteen consonants and the ten basic vowels.",
+  "gap": 0.6,
+  "k": "known",
+  "lead": 0,
+  "id": "en005"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Today, we'll learn the last eleven vowels, and finish the whole Korean alphabet.",
+  "sub": "Today, we'll learn the last eleven vowels, and finish the whole Korean alphabet.",
+  "gap": 0.6,
+  "k": "eleven",
+  "lead": 0,
+  "id": "en006"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "By the end of this lesson, you'll read words like 사과, 돼지 and 의사.",
+  "sub": "By the end of this lesson, you'll read words like sagwa, dwaeji and uisa.",
+  "gap": 0.7,
+  "k": "goal",
+  "lead": 0,
+  "id": "en007"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Pen and paper ready? Let's go!",
+  "sub": "Pen and paper ready? Let's go!",
+  "gap": 1.4,
+  "k": "pen",
+  "lead": 0,
+  "id": "en008"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Every compound vowel is built from vowels you already know.",
+  "sub": "Every compound vowel is built from vowels you already know.",
+  "gap": 0.6,
+  "k": "build",
+  "lead": 0,
+  "id": "en009"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Add one more upright stroke, and 아 becomes 애, and 어 becomes 에.",
+  "sub": "Add one more upright stroke, and a becomes ae, and eo becomes e.",
+  "gap": 0.7,
+  "k": "addi",
+  "lead": 0,
+  "id": "en010"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Put 오 or 우 in front of another vowel, and you get a 'w' sound: 오 and 아 make 와.",
+  "sub": "Put o or u in front of another vowel, and you get a 'w' sound: o and a make wa.",
+  "gap": 0.7,
+  "k": "addw",
+  "lead": 0,
+  "id": "en011"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "And 으 plus 이 makes 의.",
+  "sub": "And eu plus i makes ui.",
+  "gap": 0.8,
+  "k": "addui",
+  "lead": 0,
+  "id": "en012"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "A trick for spelling: 오 goes with 아, and 우 goes with 어. You will never see 오 and 어 together.",
+  "sub": "A trick for spelling: o goes with a, and u goes with eo. You will never see o and eo together.",
+  "gap": 0.8,
+  "k": "harmony",
+  "lead": 0,
+  "id": "en013"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "We'll learn them in three groups. Listen, then repeat after me.",
+  "sub": "We'll learn them in three groups. Listen, then repeat after me.",
+  "gap": 1.4,
+  "k": "groups",
+  "lead": 0,
+  "id": "en014"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Group one: the vowels with an extra upright stroke. After each sound, say it out loud.",
+  "sub": "Group one: the vowels with an extra upright stroke. After each sound, say it out loud.",
+  "gap": 0.9,
+  "k": "g1",
+  "lead": 0,
+  "id": "en015"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "First: 애.",
+  "sub": "First: ㅐ, ae.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   0
+  ],
+  "lead": 0,
+  "id": "en016"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "아 with an extra stroke. Open your mouth a little, like the 'e' in 'bed'.",
+  "sub": "ㅏ (a) with an extra stroke. Open your mouth a little, like the 'e' in 'bed'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   0
+  ],
+  "lead": 0,
+  "id": "en017"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "애",
+  "sub": "ㅐ – 애 ae",
+  "gap": 2.0,
+  "k": [
+   "model",
+   0
+  ],
+  "lead": 0,
+  "id": "ko018"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "애",
+  "sub": "애 – ae",
+  "gap": 2.0,
+  "k": [
+   "again",
+   0
+  ],
+  "lead": 0,
+  "id": "ko019"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Next: 에.",
+  "sub": "Next: ㅔ, e.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   1
+  ],
+  "lead": 0,
+  "id": "en020"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "어 with an extra stroke. Also like the 'e' in 'bed'.",
+  "sub": "ㅓ (eo) with an extra stroke. Also like the 'e' in 'bed'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   1
+  ],
+  "lead": 0,
+  "id": "en021"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "에",
+  "sub": "ㅔ – 에 e",
+  "gap": 2.0,
+  "k": [
+   "model",
+   1
+  ],
+  "lead": 0,
+  "id": "ko022"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "에",
+  "sub": "에 – e",
+  "gap": 2.0,
+  "k": [
+   "again",
+   1
+  ],
+  "lead": 0,
+  "id": "ko023"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Now: 얘.",
+  "sub": "Now: ㅒ, yae.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   2
+  ],
+  "lead": 0,
+  "id": "en024"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Two short strokes, so add a 'y': like the 'ye' in 'yes'.",
+  "sub": "Two short strokes, so add a 'y': like the 'ye' in 'yes'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   2
+  ],
+  "lead": 0,
+  "id": "en025"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "얘",
+  "sub": "ㅒ – 얘 yae",
+  "gap": 2.0,
+  "k": [
+   "model",
+   2
+  ],
+  "lead": 0,
+  "id": "ko026"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "얘",
+  "sub": "얘 – yae",
+  "gap": 2.0,
+  "k": [
+   "again",
+   2
+  ],
+  "lead": 0,
+  "id": "ko027"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "And: 예.",
+  "sub": "And: ㅖ, ye.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   3
+  ],
+  "lead": 0,
+  "id": "en028"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Also like the 'ye' in 'yes'. And 예 is a real word: it means 'yes'!",
+  "sub": "Also like the 'ye' in 'yes'. And ye is a real word: it means 'yes'!",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   3
+  ],
+  "lead": 0,
+  "id": "en029"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "예",
+  "sub": "ㅖ – 예 ye",
+  "gap": 2.0,
+  "k": [
+   "model",
+   3
+  ],
+  "lead": 0,
+  "id": "ko030"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "예",
+  "sub": "예 – ye",
+  "gap": 2.0,
+  "k": [
+   "again",
+   3
+  ],
+  "lead": 0,
+  "id": "ko031"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Good news: most Koreans today say 애 and 에 the same way. And 얘 and 예 sound the same too.",
+  "sub": "Good news: most Koreans today say ae and e the same way. And yae and ye sound the same too.",
+  "gap": 0.6,
+  "k": "same1",
+  "lead": 0,
+  "id": "en032"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "All four together.",
+  "sub": "All four together.",
+  "gap": 0.5,
+  "k": "all4",
+  "lead": 0,
+  "id": "en033"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "애",
+  "sub": "애 – ae",
+  "gap": 0.5,
+  "k": [
+   "all4",
+   0
+  ],
+  "lead": 0,
+  "id": "ko034"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "에",
+  "sub": "에 – e",
+  "gap": 0.5,
+  "k": [
+   "all4",
+   1
+  ],
+  "lead": 0,
+  "id": "ko035"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "얘",
+  "sub": "얘 – yae",
+  "gap": 0.5,
+  "k": [
+   "all4",
+   2
+  ],
+  "lead": 0,
+  "id": "ko036"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "예",
+  "sub": "예 – ye",
+  "gap": 1.4,
+  "k": [
+   "all4",
+   3
+  ],
+  "lead": 0,
+  "id": "ko037"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Group two: the 'w' vowels. Each one starts with 오 or 우.",
+  "sub": "Group two: the 'w' vowels. Each one starts with o or u.",
+  "gap": 0.9,
+  "k": "g2",
+  "lead": 0,
+  "id": "en038"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "First: 와.",
+  "sub": "First: ㅘ, wa.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   4
+  ],
+  "lead": 0,
+  "id": "en039"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "오 plus 아. Say them fast, and you get 'wa', as in 'wow'.",
+  "sub": "ㅗ (o) plus ㅏ (a). Say them fast, and you get 'wa', as in 'wow'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   4
+  ],
+  "lead": 0,
+  "id": "en040"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "오, 아, 와.",
+  "sub": "오 – 아 – 와 wa",
+  "gap": 2.4,
+  "k": [
+   "model",
+   4
+  ],
+  "lead": 0,
+  "id": "ko041"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "와",
+  "sub": "와 – wa",
+  "gap": 2.0,
+  "k": [
+   "again",
+   4
+  ],
+  "lead": 0,
+  "id": "ko042"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Next: 워.",
+  "sub": "Next: ㅝ, wo.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   5
+  ],
+  "lead": 0,
+  "id": "en043"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "우 plus 어. Like the 'wo' in 'won'.",
+  "sub": "ㅜ (u) plus ㅓ (eo). Like the 'wo' in 'won'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   5
+  ],
+  "lead": 0,
+  "id": "en044"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "우, 어, 워.",
+  "sub": "우 – 어 – 워 wo",
+  "gap": 2.4,
+  "k": [
+   "model",
+   5
+  ],
+  "lead": 0,
+  "id": "ko045"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "워",
+  "sub": "워 – wo",
+  "gap": 2.0,
+  "k": [
+   "again",
+   5
+  ],
+  "lead": 0,
+  "id": "ko046"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Now: 왜.",
+  "sub": "Now: ㅙ, wae.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   6
+  ],
+  "lead": 0,
+  "id": "en047"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "오 plus 애. Like the 'we' in 'wet'. 왜 also means 'why?'",
+  "sub": "ㅗ (o) plus ㅐ (ae). Like the 'we' in 'wet'. Wae also means 'why?'",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   6
+  ],
+  "lead": 0,
+  "id": "en048"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "오, 애, 왜.",
+  "sub": "오 – 애 – 왜 wae",
+  "gap": 2.4,
+  "k": [
+   "model",
+   6
+  ],
+  "lead": 0,
+  "id": "ko049"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "왜",
+  "sub": "왜 – wae",
+  "gap": 2.0,
+  "k": [
+   "again",
+   6
+  ],
+  "lead": 0,
+  "id": "ko050"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Next: 웨.",
+  "sub": "Next: ㅞ, we.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   7
+  ],
+  "lead": 0,
+  "id": "en051"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "우 plus 에. It sounds just like 왜: 'we', as in 'wet'.",
+  "sub": "ㅜ (u) plus ㅔ (e). It sounds just like wae: 'we', as in 'wet'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   7
+  ],
+  "lead": 0,
+  "id": "en052"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "우, 에, 웨.",
+  "sub": "우 – 에 – 웨 we",
+  "gap": 2.4,
+  "k": [
+   "model",
+   7
+  ],
+  "lead": 0,
+  "id": "ko053"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "웨",
+  "sub": "웨 – we",
+  "gap": 2.0,
+  "k": [
+   "again",
+   7
+  ],
+  "lead": 0,
+  "id": "ko054"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Then: 외.",
+  "sub": "Then: ㅚ, oe.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   8
+  ],
+  "lead": 0,
+  "id": "en055"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "오 plus 이. It looks like 'oi', but today most people say 'we' again, as in 'wet'.",
+  "sub": "ㅗ (o) plus ㅣ (i). It looks like 'oi', but today most people say 'we' again, as in 'wet'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   8
+  ],
+  "lead": 0,
+  "id": "en056"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "오, 이, 외.",
+  "sub": "오 – 이 – 외 oe",
+  "gap": 2.4,
+  "k": [
+   "model",
+   8
+  ],
+  "lead": 0,
+  "id": "ko057"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "외",
+  "sub": "외 – oe",
+  "gap": 2.0,
+  "k": [
+   "again",
+   8
+  ],
+  "lead": 0,
+  "id": "ko058"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "And finally: 위.",
+  "sub": "And finally: ㅟ, wi.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   9
+  ],
+  "lead": 0,
+  "id": "en059"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "우 plus 이. Like 'wee' in 'week'. 위 means 'up'.",
+  "sub": "ㅜ (u) plus ㅣ (i). Like 'wee' in 'week'. Wi means 'up'.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   9
+  ],
+  "lead": 0,
+  "id": "en060"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "우, 이, 위.",
+  "sub": "우 – 이 – 위 wi",
+  "gap": 2.4,
+  "k": [
+   "model",
+   9
+  ],
+  "lead": 0,
+  "id": "ko061"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "위",
+  "sub": "위 – wi",
+  "gap": 2.0,
+  "k": [
+   "again",
+   9
+  ],
+  "lead": 0,
+  "id": "ko062"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "So 왜, 웨 and 외 all sound like 'we' today. Only the spelling is different.",
+  "sub": "So wae, we and oe all sound like 'we' today. Only the spelling is different.",
+  "gap": 0.6,
+  "k": "same2",
+  "lead": 0,
+  "id": "en063"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "All six together.",
+  "sub": "All six together.",
+  "gap": 0.5,
+  "k": "all6",
+  "lead": 0,
+  "id": "en064"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "와",
+  "sub": "와 – wa",
+  "gap": 0.5,
+  "k": [
+   "all6",
+   4
+  ],
+  "lead": 0,
+  "id": "ko065"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "워",
+  "sub": "워 – wo",
+  "gap": 0.5,
+  "k": [
+   "all6",
+   5
+  ],
+  "lead": 0,
+  "id": "ko066"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "왜",
+  "sub": "왜 – wae",
+  "gap": 0.5,
+  "k": [
+   "all6",
+   6
+  ],
+  "lead": 0,
+  "id": "ko067"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "웨",
+  "sub": "웨 – we",
+  "gap": 0.5,
+  "k": [
+   "all6",
+   7
+  ],
+  "lead": 0,
+  "id": "ko068"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "외",
+  "sub": "외 – oe",
+  "gap": 0.5,
+  "k": [
+   "all6",
+   8
+  ],
+  "lead": 0,
+  "id": "ko069"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "위",
+  "sub": "위 – wi",
+  "gap": 1.4,
+  "k": [
+   "all6",
+   9
+  ],
+  "lead": 0,
+  "id": "ko070"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Group three has just one vowel, and it's a special one.",
+  "sub": "Group three has just one vowel, and it's a special one.",
+  "gap": 0.9,
+  "k": "g3",
+  "lead": 0,
+  "id": "en071"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Here it is: 의.",
+  "sub": "Here it is: ㅢ, ui.",
+  "gap": 0.45,
+  "k": [
+   "name",
+   10
+  ],
+  "lead": 0,
+  "id": "en072"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "으 plus 이, in one quick glide. Keep your lips flat and wide, and slide from 으 to 이.",
+  "sub": "ㅡ (eu) plus ㅣ (i), in one quick glide. Keep your lips flat and wide, and slide from eu to i.",
+  "gap": 0.55,
+  "k": [
+   "tip",
+   10
+  ],
+  "lead": 0,
+  "id": "en073"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "으, 이, 의.",
+  "sub": "으 – 이 – 의 ui",
+  "gap": 2.4,
+  "k": [
+   "model",
+   10
+  ],
+  "lead": 0,
+  "id": "ko074"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "의",
+  "sub": "의 – ui",
+  "gap": 2.0,
+  "k": [
+   "again",
+   10
+  ],
+  "lead": 0,
+  "id": "ko075"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "After a consonant, people usually say just 이. So 희 is said 히.",
+  "sub": "After a consonant, people usually say just i. So hui is said hi.",
+  "gap": 0.4,
+  "k": "hui",
+  "lead": 0,
+  "id": "en076"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "희",
+  "sub": "희 – hui, said hi",
+  "gap": 1.4,
+  "k": "hui",
+  "lead": 0,
+  "id": "ko077"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Because some vowels sound alike, learn each word with its spelling.",
+  "sub": "Because some vowels sound alike, learn each word with its spelling.",
+  "gap": 0.6,
+  "k": "alike",
+  "lead": 0,
+  "id": "en078"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "개, with 애, means 'dog'.",
+  "sub": "Gae, with ae, means 'dog'.",
+  "gap": 0.3,
+  "k": [
+   "alike",
+   0
+  ],
+  "lead": 0,
+  "id": "en079"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "개",
+  "sub": "개 (gae) – dog",
+  "gap": 0.8,
+  "k": [
+   "alike",
+   0
+  ],
+  "lead": 0,
+  "id": "ko080"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "게, with 에, means 'crab'.",
+  "sub": "Ge, with e, means 'crab'.",
+  "gap": 0.3,
+  "k": [
+   "alike",
+   1
+  ],
+  "lead": 0,
+  "id": "en081"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "게",
+  "sub": "게 (ge) – crab",
+  "gap": 0.8,
+  "k": [
+   "alike",
+   1
+  ],
+  "lead": 0,
+  "id": "ko082"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Same sound, different spelling, different meaning!",
+  "sub": "Same sound, different spelling, different meaning!",
+  "gap": 1.4,
+  "k": [
+   "alike",
+   2
+  ],
+  "lead": 0,
+  "id": "en083"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Now let's read real words. Read each one first, then listen and check.",
+  "sub": "Now let's read real words. Read each one first, then listen and check.",
+  "gap": 2.8,
+  "k": "words",
+  "lead": 0,
+  "id": "en084"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "사과",
+  "sub": "사과 (sagwa) – apple",
+  "gap": 0.4,
+  "k": [
+   "word",
+   "사과"
+  ],
+  "lead": 2.6,
+  "id": "ko085"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Apple.",
+  "sub": "Apple.",
+  "gap": 2.8,
+  "k": [
+   "word",
+   "사과"
+  ],
+  "lead": 0,
+  "id": "en086"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "돼지",
+  "sub": "돼지 (dwaeji) – pig",
+  "gap": 0.4,
+  "k": [
+   "word",
+   "돼지"
+  ],
+  "lead": 2.6,
+  "id": "ko087"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Pig.",
+  "sub": "Pig.",
+  "gap": 2.8,
+  "k": [
+   "word",
+   "돼지"
+  ],
+  "lead": 0,
+  "id": "en088"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "회사",
+  "sub": "회사 (hoesa) – company",
+  "gap": 0.4,
+  "k": [
+   "word",
+   "회사"
+  ],
+  "lead": 2.6,
+  "id": "ko089"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Company.",
+  "sub": "Company.",
+  "gap": 2.8,
+  "k": [
+   "word",
+   "회사"
+  ],
+  "lead": 0,
+  "id": "en090"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "뭐",
+  "sub": "뭐 (mwo) – what?",
+  "gap": 0.4,
+  "k": [
+   "word",
+   "뭐"
+  ],
+  "lead": 2.6,
+  "id": "ko091"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "What?",
+  "sub": "What?",
+  "gap": 2.8,
+  "k": [
+   "word",
+   "뭐"
+  ],
+  "lead": 0,
+  "id": "en092"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "귀",
+  "sub": "귀 (gwi) – ear",
+  "gap": 0.4,
+  "k": [
+   "word",
+   "귀"
+  ],
+  "lead": 2.6,
+  "id": "ko093"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Ear.",
+  "sub": "Ear.",
+  "gap": 2.8,
+  "k": [
+   "word",
+   "귀"
+  ],
+  "lead": 0,
+  "id": "en094"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "의사",
+  "sub": "의사 (uisa) – doctor",
+  "gap": 0.4,
+  "k": [
+   "word",
+   "의사"
+  ],
+  "lead": 2.6,
+  "id": "ko095"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Doctor.",
+  "sub": "Doctor.",
+  "gap": 2.8,
+  "k": [
+   "word",
+   "의사"
+  ],
+  "lead": 0,
+  "id": "en096"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "시계",
+  "sub": "시계 (sigye) – clock",
+  "gap": 0.4,
+  "k": [
+   "word",
+   "시계"
+  ],
+  "lead": 2.6,
+  "id": "ko097"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Clock.",
+  "sub": "Clock.",
+  "gap": 2.8,
+  "k": [
+   "word",
+   "시계"
+  ],
+  "lead": 0,
+  "id": "en098"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "얘기",
+  "sub": "얘기 (yaegi) – a talk, a story",
+  "gap": 0.4,
+  "k": [
+   "word",
+   "얘기"
+  ],
+  "lead": 2.6,
+  "id": "ko099"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "A talk, a story.",
+  "sub": "A talk, a story.",
+  "gap": 2.8,
+  "k": [
+   "word",
+   "얘기"
+  ],
+  "lead": 0,
+  "id": "en100"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "웨이터",
+  "sub": "웨이터 (weiteo) – waiter",
+  "gap": 0.4,
+  "k": [
+   "word",
+   "웨이터"
+  ],
+  "lead": 2.6,
+  "id": "ko101"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Waiter.",
+  "sub": "Waiter.",
+  "gap": 2.8,
+  "k": [
+   "word",
+   "웨이터"
+  ],
+  "lead": 0,
+  "id": "en102"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Your turn. When a vowel lights up, say it first. Then listen and check.",
+  "sub": "Your turn. When a vowel lights up, say it first. Then listen and check.",
+  "gap": 3.0,
+  "k": "rules",
+  "lead": 0,
+  "id": "en103"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "애",
+  "sub": "애 – ae",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   0
+  ],
+  "lead": 2.3,
+  "id": "ko104"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "에",
+  "sub": "에 – e",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   1
+  ],
+  "lead": 2.3,
+  "id": "ko105"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "얘",
+  "sub": "얘 – yae",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   2
+  ],
+  "lead": 2.3,
+  "id": "ko106"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "예",
+  "sub": "예 – ye",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   3
+  ],
+  "lead": 2.3,
+  "id": "ko107"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "와",
+  "sub": "와 – wa",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   4
+  ],
+  "lead": 2.3,
+  "id": "ko108"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "워",
+  "sub": "워 – wo",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   5
+  ],
+  "lead": 2.3,
+  "id": "ko109"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "왜",
+  "sub": "왜 – wae",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   6
+  ],
+  "lead": 2.3,
+  "id": "ko110"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "웨",
+  "sub": "웨 – we",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   7
+  ],
+  "lead": 2.3,
+  "id": "ko111"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "외",
+  "sub": "외 – oe",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   8
+  ],
+  "lead": 2.3,
+  "id": "ko112"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "위",
+  "sub": "위 – wi",
+  "gap": 2.6,
+  "k": [
+   "quiz",
+   9
+  ],
+  "lead": 2.3,
+  "id": "ko113"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "의",
+  "sub": "의 – ui",
+  "gap": 1.2,
+  "k": [
+   "quiz",
+   10
+  ],
+  "lead": 2.3,
+  "id": "ko114"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Well done! Pause the video and go through them again if you need more time.",
+  "sub": "Well done! Pause the video and go through them again if you need more time.",
+  "gap": 1.4,
+  "k": null,
+  "lead": 0,
+  "id": "en115"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Let's test your ears!",
+  "sub": "Let's test your ears!",
+  "gap": 0.8,
+  "k": null,
+  "lead": 0,
+  "id": "en116"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Question one: listen, and choose what you hear.",
+  "sub": "Question one: listen, and choose what you hear.",
+  "gap": 0.4,
+  "k": [
+   "ask",
+   0
+  ],
+  "lead": 0,
+  "id": "en117"
+ },
+ {
+  "scene": 8,
+  "voice": "ko",
+  "text": "워",
+  "sub": "?",
+  "gap": 4.5,
+  "k": [
+   "play",
+   0
+  ],
+  "lead": 0,
+  "id": "ko118"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "It was 워: 우 plus 어!",
+  "sub": "It was wo: u plus eo!",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   0
+  ],
+  "lead": 0,
+  "id": "en119"
+ },
+ {
+  "scene": 8,
+  "voice": "ko",
+  "text": "워",
+  "sub": "워 – wo",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   0
+  ],
+  "lead": 0,
+  "id": "ko120"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Question two: listen again. Which one is it?",
+  "sub": "Question two: listen again. Which one is it?",
+  "gap": 0.4,
+  "k": [
+   "ask",
+   1
+  ],
+  "lead": 0,
+  "id": "en121"
+ },
+ {
+  "scene": 8,
+  "voice": "ko",
+  "text": "의",
+  "sub": "?",
+  "gap": 4.5,
+  "k": [
+   "play",
+   1
+  ],
+  "lead": 0,
+  "id": "ko122"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "It was 의, the quick glide from 으 to 이!",
+  "sub": "It was ui, the quick glide from eu to i!",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   1
+  ],
+  "lead": 0,
+  "id": "en123"
+ },
+ {
+  "scene": 8,
+  "voice": "ko",
+  "text": "의",
+  "sub": "의 – ui",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   1
+  ],
+  "lead": 0,
+  "id": "ko124"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Question three: which word means 'apple'?",
+  "sub": "Question three: which word means 'apple'?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   2
+  ],
+  "lead": 0,
+  "id": "en125"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "사과! With the 'w' vowel 와.",
+  "sub": "Sagwa! With the 'w' vowel wa.",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   2
+  ],
+  "lead": 0,
+  "id": "en126"
+ },
+ {
+  "scene": 8,
+  "voice": "ko",
+  "text": "사과",
+  "sub": "사과 – sagwa",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   2
+  ],
+  "lead": 0,
+  "id": "ko127"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Last one. Which word means 'ear'?",
+  "sub": "Last one. Which word means 'ear'?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   3
+  ],
+  "lead": 0,
+  "id": "en128"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "귀, with 위!",
+  "sub": "Gwi, with wi!",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   3
+  ],
+  "lead": 0,
+  "id": "en129"
+ },
+ {
+  "scene": 8,
+  "voice": "ko",
+  "text": "귀",
+  "sub": "귀 – gwi",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   3
+  ],
+  "lead": 0,
+  "id": "ko130"
+ },
+ {
+  "scene": 9,
+  "voice": "en",
+  "text": "Congratulations! You now know every letter of Hangul: nineteen consonants and twenty-one vowels.",
+  "sub": "Congratulations! You now know every letter of Hangul: nineteen consonants and twenty-one vowels.",
+  "gap": 0.6,
+  "k": null,
+  "lead": 0,
+  "id": "en131"
+ },
+ {
+  "scene": 9,
+  "voice": "en",
+  "text": "Remember the trick: 오 goes with 아, 우 goes with 어, and say the two parts fast.",
+  "sub": "Remember the trick: o goes with a, u goes with eo, and say the two parts fast.",
+  "gap": 0.7,
+  "k": null,
+  "lead": 0,
+  "id": "en132"
+ },
+ {
+  "scene": 9,
+  "voice": "en",
+  "text": "In our next lesson, we'll learn the final consonants, called 받침, so you can read words like 한국.",
+  "sub": "In our next lesson, we'll learn the final consonants, called batchim, so you can read words like 한국.",
+  "gap": 0.6,
+  "k": "next",
+  "lead": 0,
+  "id": "en133"
+ },
+ {
+  "scene": 9,
+  "voice": "en",
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Six. See you next time!",
+  "sub": "Don't forget to subscribe, like this video, and join us for Lesson Six. See you next time!",
+  "gap": 1.0,
+  "k": "bye",
+  "lead": 0,
+  "id": "en134"
+ }
+]
