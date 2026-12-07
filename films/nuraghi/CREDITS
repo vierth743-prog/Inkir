@@ -1,0 +1,17 @@
+The Nuraghi — credits for third-party material
+
+Style and engine: Lemo-Opuscar "Risograph Print" style (github.com/lemomo-ai/lemo-opuscar, styles/risograph); engine/riso.js and
+engine/draw.js are copied from the style's demo (separation canvas, halftone print shader, gates and roller sweeps), draw.js set to 1080×1920;
+tools/video_png.mjs and tools/mux.sh are copies of the demo's tools. Spot inks: Federal Blue, Red, Sunflower.
+
+Voice-over: ElevenLabs text-to-speech, model eleven_multilingual_v2, voice ID CwhRBWXzGAHq8TQ4Fs17 (the user's chosen voice;
+use is subject to the user's ElevenLabs plan and terms).
+
+Script: written for the channel to vidIQ's script guidance; topic from vidIQ outlier research; length checked with vidIQ.
+
+Music: original score (music/score.py), performed with CC0 samples from the Lemo-Opuscar sampler library
+(VCSL / VSCO 2 Community Edition: vibraphone, marimba, kalimba, glockenspiel, upright bass, frame drum, shaker, log drum — CC0 1.0).
+Sound effects: synthesised in mix.py.
+
+Fonts: Jost and Bricolage Grotesque, SIL Open Font License 1.1 (fonts/*-OFL.txt); fetched by tools/fonts.sh.
+Facts: see FACTS.md. Drawings are schematic.
