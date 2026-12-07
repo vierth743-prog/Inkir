@@ -13,9 +13,10 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 | 2026-12-04 | Poverty Point: Why Did Hunter-Gatherers Build This? (scheduled 18:31 ET) | LiDAR Survey | https://www.youtube.com/watch?v=1noYXjCj3BQ |
 | 2026-12-06 | What Really Happened To Doggerland? (public now) | 3D Map Explainer | https://www.youtube.com/watch?v=llsU0ebVoE4 |
 | 2026-12-07 | Why Did They Build A City Underground? (Derinkuyu, public now) | Line-Art Cutaway | https://www.youtube.com/watch?v=c4ztSAx53qk |
+| 2026-12-07 | Why They Stopped Building This Giant Monument (Unfinished Obelisk, scheduled 2026-12-07 15:31 ET) | Copperplate Engraving | https://www.youtube.com/watch?v=Oa5cSWIeSe4 |
 
 ## Not for YouTube (owner's decision)
 - films/korean-lesson-1/korean-lesson-1.mp4 — Korean Lesson 1: made for the owner only. Never upload it.
 
 ## Topics and styles already used (do not repeat a topic; prefer a style not used recently)
-Mohenjo-daro (Blueprint) · Doggerland (3D Map Explainer) · Derinkuyu (Line-Art Cutaway) · Poverty Point (LiDAR Survey) · Çatalhöyük (Low-poly Isometric Island) · Korean lesson (Silkscreen Travel Poster)
+Mohenjo-daro (Blueprint) · Doggerland (3D Map Explainer) · Derinkuyu (Line-Art Cutaway) · Poverty Point (LiDAR Survey) · Çatalhöyük (Low-poly Isometric Island) · Korean lesson (Silkscreen Travel Poster) · Unfinished Obelisk, Aswan (Copperplate Engraving)
