@@ -1,0 +1,18 @@
+Lothal — credits for third-party material
+
+Style and engine: Lemo-Opuscar "Woodcut Print" style (github.com/lemomo-ai/lemo-opuscar, styles/woodcut); engine/ is copied from the
+style's demo (knife strokes, form-following hatching, relief tone, letterpress print shader with misregistration and a colour plate);
+tools/video_png.mjs and tools/mux.sh are copies of the library's render tools. One colour plate: Prussian blue (#1F4E8C) for water.
+
+Voice-over: ElevenLabs text-to-speech, voice ID CwhRBWXzGAHq8TQ4Fs17 (the user's chosen voice; use is subject to the user's
+ElevenLabs plan and terms).
+
+Script: written for the channel; topic from vidIQ outlier research ("Lothal: The 4,000-Year-Old Port That Should Not Exist").
+
+Music: original score (music/score.py), performed with CC0 samples from the Lemo-Opuscar sampler library
+(VSCO 2 Community Edition, VCSL, FreePats: cellos, contrabass, cello pizzicato, harp, log drum, frame drum, darbuka, timpani,
+gran cassa, tam-tam — CC0 1.0). See music/CREDITS.txt.
+Sound effects: synthesised in mix.py (knife, chips, press, paper, water, rain).
+
+Fonts: IM Fell English / IM Fell English SC by Igino Marini, SIL Open Font License 1.1 (fonts/OFL-IMFell.txt).
+Facts: see FACTS.md. Drawings are schematic.
