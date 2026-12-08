@@ -1,0 +1,652 @@
+[
+ {
+  "t0": 7.5,
+  "t1": 9.74,
+  "text": "Listen to this syllable."
+ },
+ {
+  "t0": 9.59,
+  "t1": 11.39,
+  "text": "가 – ga"
+ },
+ {
+  "t0": 10.72,
+  "t1": 13.54,
+  "text": "Now I'll add one letter underneath."
+ },
+ {
+  "t0": 13.39,
+  "t1": 15.19,
+  "text": "각 – gak"
+ },
+ {
+  "t0": 14.49,
+  "t1": 16.29,
+  "text": "간 – gan"
+ },
+ {
+  "t0": 15.59,
+  "t1": 17.39,
+  "text": "감 – gam"
+ },
+ {
+  "t0": 16.84,
+  "t1": 24.22,
+  "text": "One letter at the bottom, and the sound changes. That bottom letter is called batchim."
+ },
+ {
+  "t0": 24.42,
+  "t1": 29.54,
+  "text": "Welcome back to our Korean course! You already know every letter of Hangul."
+ },
+ {
+  "t0": 29.64,
+  "t1": 35.66,
+  "text": "Today you'll learn where letters go at the bottom of a syllable, and the seven sounds they make there."
+ },
+ {
+  "t0": 35.76,
+  "t1": 41.22,
+  "text": "By the end of this lesson, you'll read words like hanguk, sarang and gimchi."
+ },
+ {
+  "t0": 41.42,
+  "t1": 44.16,
+  "text": "Grab a pen and paper, and let's start!"
+ },
+ {
+  "t0": 49.86,
+  "t1": 58.74,
+  "text": "Until now, every syllable had two parts: a consonant and a vowel. Ga is g plus a."
+ },
+ {
+  "t0": 58.84,
+  "t1": 66.06,
+  "text": "A batchim is a third part, written underneath. Add n under ga, and you get gan."
+ },
+ {
+  "t0": 66.26,
+  "t1": 74.36,
+  "text": "With a flat vowel, the block stacks three high: g, u, and k at the bottom make guk, as in soup."
+ },
+ {
+  "t0": 74.56,
+  "t1": 79.46,
+  "text": "Batchim means 'support', like the floor that holds the whole block up."
+ },
+ {
+  "t0": 79.66,
+  "t1": 87.12,
+  "text": "Here's the good news. Almost any consonant can sit at the bottom, but there, they make only seven sounds."
+ },
+ {
+  "t0": 87.32,
+  "t1": 93.9,
+  "text": "Learn these seven, and you can read every final consonant. We'll take them in two groups."
+ },
+ {
+  "t0": 99.6,
+  "t1": 105.14,
+  "text": "Group one: four sounds that keep going. You can hold them as long as you like."
+ },
+ {
+  "t0": 105.54,
+  "t1": 109.22,
+  "text": "First: ㄴ (nieun) at the bottom says 'n'."
+ },
+ {
+  "t0": 109.17,
+  "t1": 115.19,
+  "text": "A clear 'n', as in 'sun'. The tip of your tongue touches the ridge behind your top teeth."
+ },
+ {
+  "t0": 115.24,
+  "t1": 117.04,
+  "text": "아 + ㄴ = 안 an"
+ },
+ {
+  "t0": 117.897,
+  "t1": 120.777,
+  "text": "In a word: san, 'mountain'."
+ },
+ {
+  "t0": 120.627,
+  "t1": 122.427,
+  "text": "산 (san) – mountain"
+ },
+ {
+  "t0": 123.247,
+  "t1": 126.787,
+  "text": "Next: ㅁ (mieum) at the bottom says 'm'."
+ },
+ {
+  "t0": 126.737,
+  "t1": 131.877,
+  "text": "An 'm'. Close your lips and let the sound hum through your nose."
+ },
+ {
+  "t0": 131.927,
+  "t1": 133.727,
+  "text": "아 + ㅁ = 암 am"
+ },
+ {
+  "t0": 134.457,
+  "t1": 137.487,
+  "text": "In a word: bam, 'night'."
+ },
+ {
+  "t0": 137.337,
+  "t1": 139.137,
+  "text": "밤 (bam) – night"
+ },
+ {
+  "t0": 139.867,
+  "t1": 144.107,
+  "text": "Now: ㅇ (ieung) at the bottom says 'ng'."
+ },
+ {
+  "t0": 144.057,
+  "t1": 150.557,
+  "text": "At the top, ㅇ is silent. At the bottom, it says 'ng', as in 'sing'."
+ },
+ {
+  "t0": 150.607,
+  "t1": 152.407,
+  "text": "아 + ㅇ = 앙 ang"
+ },
+ {
+  "t0": 153.311,
+  "t1": 156.451,
+  "text": "In a word: bang, 'room'."
+ },
+ {
+  "t0": 156.301,
+  "t1": 158.101,
+  "text": "방 (bang) – room"
+ },
+ {
+  "t0": 158.901,
+  "t1": 161.961,
+  "text": "And: ㄹ (rieul) at the bottom says 'l'."
+ },
+ {
+  "t0": 161.911,
+  "t1": 166.211,
+  "text": "An 'l'. The tip of your tongue goes up and stays there."
+ },
+ {
+  "t0": 166.261,
+  "t1": 168.061,
+  "text": "아 + ㄹ = 알 al"
+ },
+ {
+  "t0": 168.761,
+  "t1": 172.531,
+  "text": "In a word: mul, 'water'."
+ },
+ {
+  "t0": 172.381,
+  "t1": 174.181,
+  "text": "물 (mul) – water"
+ },
+ {
+  "t0": 174.921,
+  "t1": 178.461,
+  "text": "Listen to how one bottom letter changes the word."
+ },
+ {
+  "t0": 178.361,
+  "t1": 180.161,
+  "text": "반 (ban) – half"
+ },
+ {
+  "t0": 179.421,
+  "t1": 181.221,
+  "text": "밤 (bam) – night"
+ },
+ {
+  "t0": 180.451,
+  "t1": 182.251,
+  "text": "방 (bang) – room"
+ },
+ {
+  "t0": 187.151,
+  "t1": 194.891,
+  "text": "Group two: three sounds that stop. Your mouth gets ready for the sound, and then it just stops."
+ },
+ {
+  "t0": 195.291,
+  "t1": 199.081,
+  "text": "First: ㄱ (giyeok) at the bottom says 'k'."
+ },
+ {
+  "t0": 199.031,
+  "t1": 204.111,
+  "text": "A 'k' that stops. The back of your tongue closes, and no air comes out."
+ },
+ {
+  "t0": 204.161,
+  "t1": 205.961,
+  "text": "아 + ㄱ = 악 ak"
+ },
+ {
+  "t0": 206.621,
+  "t1": 209.521,
+  "text": "In a word: chaek, 'book'."
+ },
+ {
+  "t0": 209.371,
+  "t1": 211.171,
+  "text": "책 (chaek) – book"
+ },
+ {
+  "t0": 211.851,
+  "t1": 215.761,
+  "text": "Next: ㄷ (digeut) at the bottom says 't'."
+ },
+ {
+  "t0": 215.711,
+  "t1": 221.061,
+  "text": "A 't' that stops. Your tongue tip closes behind your teeth, and you hold it there."
+ },
+ {
+  "t0": 221.111,
+  "t1": 222.911,
+  "text": "아 + ㄷ = 앋 at"
+ },
+ {
+  "t0": 223.571,
+  "t1": 226.951,
+  "text": "In a word: got, 'soon'."
+ },
+ {
+  "t0": 226.801,
+  "t1": 228.601,
+  "text": "곧 (got) – soon"
+ },
+ {
+  "t0": 229.351,
+  "t1": 232.651,
+  "text": "And: ㅂ (bieup) at the bottom says 'p'."
+ },
+ {
+  "t0": 232.601,
+  "t1": 239.811,
+  "text": "A 'p' that stops. Your lips close, and they stay closed. No puff of air."
+ },
+ {
+  "t0": 239.861,
+  "t1": 241.661,
+  "text": "아 + ㅂ = 압 ap"
+ },
+ {
+  "t0": 242.211,
+  "t1": 246.251,
+  "text": "In a word: bap, 'rice, a meal'."
+ },
+ {
+  "t0": 246.101,
+  "t1": 247.901,
+  "text": "밥 (bap) – rice, a meal"
+ },
+ {
+  "t0": 248.541,
+  "t1": 255.521,
+  "text": "In English you often let a little puff out at the end. In Korean, keep your mouth closed. Listen."
+ },
+ {
+  "t0": 255.421,
+  "t1": 257.221,
+  "text": "박 (bak) – gourd"
+ },
+ {
+  "t0": 256.451,
+  "t1": 258.251,
+  "text": "밥 (bap) – rice"
+ },
+ {
+  "t0": 262.991,
+  "t1": 270.361,
+  "text": "So what happens to all the other consonants? At the bottom, each one borrows one of the seven sounds."
+ },
+ {
+  "t0": 270.661,
+  "t1": 276.761,
+  "text": "ㄱ, ㅋ and ㄲ all sound like ㄱ: 'k'."
+ },
+ {
+  "t0": 276.611,
+  "t1": 278.411,
+  "text": "부엌 (bueok) – kitchen"
+ },
+ {
+  "t0": 277.611,
+  "t1": 279.411,
+  "text": "밖 (bak) – outside"
+ },
+ {
+  "t0": 279.101,
+  "t1": 282.721,
+  "text": "ㅂ and ㅍ sound like ㅂ: 'p'."
+ },
+ {
+  "t0": 282.571,
+  "t1": 284.371,
+  "text": "앞 (ap) – front"
+ },
+ {
+  "t0": 283.811,
+  "t1": 294.791,
+  "text": "And seven letters all sound like ㄷ, 't': ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ and ㅎ."
+ },
+ {
+  "t0": 294.641,
+  "t1": 296.441,
+  "text": "옷 (ot) – clothes"
+ },
+ {
+  "t0": 295.541,
+  "t1": 297.341,
+  "text": "꽃 (kkot) – flower"
+ },
+ {
+  "t0": 296.351,
+  "t1": 298.151,
+  "text": "낮 (nat) – daytime"
+ },
+ {
+  "t0": 297.731,
+  "t1": 305.991,
+  "text": "옷 (ot) is written with ㅅ, but at the end, it says 't'. The spelling keeps the letter; the sound changes."
+ },
+ {
+  "t0": 306.191,
+  "t1": 314.691,
+  "text": "So every batchim lands on one of seven sounds: k, n, t, l, m, p and ng."
+ },
+ {
+  "t0": 314.591,
+  "t1": 316.391,
+  "text": "악 – ak"
+ },
+ {
+  "t0": 315.451,
+  "t1": 317.251,
+  "text": "안 – an"
+ },
+ {
+  "t0": 316.508,
+  "t1": 318.308,
+  "text": "앋 – at"
+ },
+ {
+  "t0": 317.368,
+  "t1": 319.168,
+  "text": "알 – al"
+ },
+ {
+  "t0": 318.268,
+  "t1": 320.068,
+  "text": "암 – am"
+ },
+ {
+  "t0": 319.198,
+  "t1": 320.998,
+  "text": "압 – ap"
+ },
+ {
+  "t0": 319.948,
+  "t1": 321.748,
+  "text": "앙 – ang"
+ },
+ {
+  "t0": 326.752,
+  "t1": 332.122,
+  "text": "Now let's read real words. Read each one first, then listen and check."
+ },
+ {
+  "t0": 334.422,
+  "t1": 336.222,
+  "text": "한국 (hanguk) – Korea"
+ },
+ {
+  "t0": 335.472,
+  "t1": 337.272,
+  "text": "Korea."
+ },
+ {
+  "t0": 338.812,
+  "t1": 340.612,
+  "text": "사랑 (sarang) – love"
+ },
+ {
+  "t0": 339.682,
+  "t1": 341.482,
+  "text": "Love."
+ },
+ {
+  "t0": 343.412,
+  "t1": 345.212,
+  "text": "김치 (gimchi) – kimchi"
+ },
+ {
+  "t0": 344.422,
+  "t1": 346.222,
+  "text": "Kimchi."
+ },
+ {
+  "t0": 348.062,
+  "t1": 349.862,
+  "text": "친구 (chingu) – friend"
+ },
+ {
+  "t0": 349.072,
+  "t1": 350.872,
+  "text": "Friend."
+ },
+ {
+  "t0": 352.432,
+  "t1": 354.232,
+  "text": "학교 (hakgyo) – school"
+ },
+ {
+  "t0": 353.432,
+  "t1": 355.232,
+  "text": "School."
+ },
+ {
+  "t0": 356.872,
+  "t1": 358.672,
+  "text": "공항 (gonghang) – airport"
+ },
+ {
+  "t0": 357.902,
+  "t1": 359.702,
+  "text": "Airport."
+ },
+ {
+  "t0": 361.652,
+  "t1": 363.452,
+  "text": "음식 (eumsik) – food"
+ },
+ {
+  "t0": 362.612,
+  "t1": 364.412,
+  "text": "Food."
+ },
+ {
+  "t0": 366.452,
+  "t1": 368.252,
+  "text": "시간 (sigan) – time"
+ },
+ {
+  "t0": 367.542,
+  "t1": 369.342,
+  "text": "Time."
+ },
+ {
+  "t0": 370.902,
+  "t1": 372.702,
+  "text": "선생님 (seonsaengnim) – teacher"
+ },
+ {
+  "t0": 371.982,
+  "t1": 373.782,
+  "text": "Teacher."
+ },
+ {
+  "t0": 380.212,
+  "t1": 385.502,
+  "text": "Your turn. When a syllable lights up, say it first. Then listen and check."
+ },
+ {
+  "t0": 388.002,
+  "t1": 389.802,
+  "text": "각 – gak"
+ },
+ {
+  "t0": 391.102,
+  "t1": 392.902,
+  "text": "간 – gan"
+ },
+ {
+  "t0": 394.202,
+  "t1": 396.002,
+  "text": "갇 – gat"
+ },
+ {
+  "t0": 397.272,
+  "t1": 399.072,
+  "text": "갈 – gal"
+ },
+ {
+  "t0": 400.332,
+  "t1": 402.132,
+  "text": "감 – gam"
+ },
+ {
+  "t0": 403.382,
+  "t1": 405.182,
+  "text": "갑 – gap"
+ },
+ {
+  "t0": 406.472,
+  "t1": 408.272,
+  "text": "강 – gang"
+ },
+ {
+  "t0": 409.532,
+  "t1": 411.332,
+  "text": "옷 – ot"
+ },
+ {
+  "t0": 412.532,
+  "t1": 414.332,
+  "text": "앞 – ap"
+ },
+ {
+  "t0": 415.372,
+  "t1": 417.172,
+  "text": "밖 – bak"
+ },
+ {
+  "t0": 417.062,
+  "t1": 421.292,
+  "text": "Well done! Pause the video and go through them again if you need more time."
+ },
+ {
+  "t0": 426.992,
+  "t1": 429.162,
+  "text": "Let's test your ears!"
+ },
+ {
+  "t0": 429.462,
+  "t1": 433.242,
+  "text": "Question one: listen, and choose the word you hear."
+ },
+ {
+  "t0": 433.142,
+  "t1": 434.942,
+  "text": "?"
+ },
+ {
+  "t0": 438.142,
+  "t1": 443.202,
+  "text": "It was bang, with 'ng' at the bottom: room!"
+ },
+ {
+  "t0": 442.902,
+  "t1": 444.702,
+  "text": "방 – bang"
+ },
+ {
+  "t0": 444.702,
+  "t1": 448.242,
+  "text": "Question two: listen again. Which one is it?"
+ },
+ {
+  "t0": 448.142,
+  "t1": 449.942,
+  "text": "?"
+ },
+ {
+  "t0": 452.982,
+  "t1": 456.422,
+  "text": "It was bap, with the lips closed at the end!"
+ },
+ {
+  "t0": 456.122,
+  "t1": 457.922,
+  "text": "밥 – bap"
+ },
+ {
+  "t0": 457.762,
+  "t1": 462.082,
+  "text": "Question three: how do you say this word, 'clothes'?"
+ },
+ {
+  "t0": 466.582,
+  "t1": 471.002,
+  "text": "Ot! The ㅅ at the bottom sounds like 't'."
+ },
+ {
+  "t0": 470.702,
+  "t1": 472.502,
+  "text": "옷 – ot"
+ },
+ {
+  "t0": 472.402,
+  "t1": 475.572,
+  "text": "Last one. Which word means 'friend'?"
+ },
+ {
+  "t0": 480.072,
+  "t1": 481.872,
+  "text": "Chingu!"
+ },
+ {
+  "t0": 480.992,
+  "t1": 482.792,
+  "text": "친구 – chingu"
+ },
+ {
+  "t0": 486.702,
+  "t1": 492.402,
+  "text": "Great job! Remember: many letters can sit at the bottom, but they make only seven sounds."
+ },
+ {
+  "t0": 492.502,
+  "t1": 501.962,
+  "text": "Four that hum: n, m, ng and l. And three that stop: k, t and p."
+ },
+ {
+  "t0": 502.162,
+  "t1": 512.902,
+  "text": "In our next lesson, we'll read thirty real words, and learn what happens when a batchim meets a vowel: eumak is said eu-mak."
+ },
+ {
+  "t0": 513.002,
+  "t1": 518.702,
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Seven. See you next time!"
+ }
+]

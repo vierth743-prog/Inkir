@@ -1,0 +1,1792 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "t0": 0.0,
+   "t1": 45.86,
+   "title": "WELCOME"
+  },
+  {
+   "n": 2,
+   "t0": 45.86,
+   "t1": 95.6,
+   "title": "THE THIRD PART"
+  },
+  {
+   "n": 3,
+   "t0": 95.6,
+   "t1": 183.151,
+   "title": "FOUR SOUNDS THAT HUM"
+  },
+  {
+   "n": 4,
+   "t0": 183.151,
+   "t1": 258.991,
+   "title": "THREE SOUNDS THAT STOP"
+  },
+  {
+   "n": 5,
+   "t0": 258.991,
+   "t1": 322.752,
+   "title": "MANY LETTERS, SEVEN SOUNDS"
+  },
+  {
+   "n": 6,
+   "t0": 322.752,
+   "t1": 376.212,
+   "title": "REAL WORDS"
+  },
+  {
+   "n": 7,
+   "t0": 376.212,
+   "t1": 422.992,
+   "title": "PRONUNCIATION PRACTICE"
+  },
+  {
+   "n": 8,
+   "t0": 422.992,
+   "t1": 483.702,
+   "title": "MINI QUIZ"
+  },
+  {
+   "n": 9,
+   "t0": 483.702,
+   "t1": 520.002,
+   "title": "SEE YOU NEXT TIME"
+  }
+ ],
+ "lines": [
+  {
+   "id": "en000",
+   "voice": "en",
+   "scene": 1,
+   "t0": 7.5,
+   "dur": 1.74,
+   "text": "Listen to this syllable.",
+   "sub": "Listen to this syllable.",
+   "k": "listen",
+   "lead": 0
+  },
+  {
+   "id": "ko001",
+   "voice": "ko",
+   "scene": 1,
+   "t0": 9.59,
+   "dur": 0.33,
+   "text": "가",
+   "sub": "가 – ga",
+   "k": "hga",
+   "lead": 0
+  },
+  {
+   "id": "en002",
+   "voice": "en",
+   "scene": 1,
+   "t0": 10.72,
+   "dur": 2.32,
+   "text": "Now I'll add one letter underneath.",
+   "sub": "Now I'll add one letter underneath.",
+   "k": "add",
+   "lead": 0
+  },
+  {
+   "id": "ko003",
+   "voice": "ko",
+   "scene": 1,
+   "t0": 13.39,
+   "dur": 0.5,
+   "text": "각",
+   "sub": "각 – gak",
+   "k": "hgak",
+   "lead": 0
+  },
+  {
+   "id": "ko004",
+   "voice": "ko",
+   "scene": 1,
+   "t0": 14.49,
+   "dur": 0.5,
+   "text": "간",
+   "sub": "간 – gan",
+   "k": "hgan",
+   "lead": 0
+  },
+  {
+   "id": "ko005",
+   "voice": "ko",
+   "scene": 1,
+   "t0": 15.59,
+   "dur": 0.45,
+   "text": "감",
+   "sub": "감 – gam",
+   "k": "hgam",
+   "lead": 0
+  },
+  {
+   "id": "en006",
+   "voice": "en",
+   "scene": 1,
+   "t0": 16.84,
+   "dur": 6.88,
+   "text": "One letter at the bottom, and the sound changes. That bottom letter is called 받침.",
+   "sub": "One letter at the bottom, and the sound changes. That bottom letter is called batchim.",
+   "k": "hook",
+   "lead": 0
+  },
+  {
+   "id": "en007",
+   "voice": "en",
+   "scene": 1,
+   "t0": 24.42,
+   "dur": 4.62,
+   "text": "Welcome back to our Korean course! You already know every letter of Hangul.",
+   "sub": "Welcome back to our Korean course! You already know every letter of Hangul.",
+   "k": "known",
+   "lead": 0
+  },
+  {
+   "id": "en008",
+   "voice": "en",
+   "scene": 1,
+   "t0": 29.64,
+   "dur": 5.52,
+   "text": "Today you'll learn where letters go at the bottom of a syllable, and the seven sounds they make there.",
+   "sub": "Today you'll learn where letters go at the bottom of a syllable, and the seven sounds they make there.",
+   "k": "seven",
+   "lead": 0
+  },
+  {
+   "id": "en009",
+   "voice": "en",
+   "scene": 1,
+   "t0": 35.76,
+   "dur": 4.96,
+   "text": "By the end of this lesson, you'll read words like 한국, 사랑 and 김치.",
+   "sub": "By the end of this lesson, you'll read words like hanguk, sarang and gimchi.",
+   "k": "goal",
+   "lead": 0
+  },
+  {
+   "id": "en010",
+   "voice": "en",
+   "scene": 1,
+   "t0": 41.42,
+   "dur": 2.24,
+   "text": "Grab a pen and paper, and let's start!",
+   "sub": "Grab a pen and paper, and let's start!",
+   "k": "pen",
+   "lead": 0
+  },
+  {
+   "id": "en011",
+   "voice": "en",
+   "scene": 2,
+   "t0": 49.86,
+   "dur": 8.38,
+   "text": "Until now, every syllable had two parts: a consonant and a vowel. 가 is ㄱ plus ㅏ.",
+   "sub": "Until now, every syllable had two parts: a consonant and a vowel. Ga is g plus a.",
+   "k": "two",
+   "lead": 0
+  },
+  {
+   "id": "en012",
+   "voice": "en",
+   "scene": 2,
+   "t0": 58.84,
+   "dur": 6.72,
+   "text": "A 받침 is a third part, written underneath. Add ㄴ under 가, and you get 간.",
+   "sub": "A batchim is a third part, written underneath. Add n under ga, and you get gan.",
+   "k": "three",
+   "lead": 0
+  },
+  {
+   "id": "en013",
+   "voice": "en",
+   "scene": 2,
+   "t0": 66.26,
+   "dur": 7.6,
+   "text": "With a flat vowel, the block stacks three high: ㄱ, ㅜ, and ㄱ at the bottom make 국, as in soup.",
+   "sub": "With a flat vowel, the block stacks three high: g, u, and k at the bottom make guk, as in soup.",
+   "k": "stack",
+   "lead": 0
+  },
+  {
+   "id": "en014",
+   "voice": "en",
+   "scene": 2,
+   "t0": 74.56,
+   "dur": 4.4,
+   "text": "받침 means 'support', like the floor that holds the whole block up.",
+   "sub": "Batchim means 'support', like the floor that holds the whole block up.",
+   "k": "floor",
+   "lead": 0
+  },
+  {
+   "id": "en015",
+   "voice": "en",
+   "scene": 2,
+   "t0": 79.66,
+   "dur": 6.96,
+   "text": "Here's the good news. Almost any consonant can sit at the bottom, but there, they make only seven sounds.",
+   "sub": "Here's the good news. Almost any consonant can sit at the bottom, but there, they make only seven sounds.",
+   "k": "only7",
+   "lead": 0
+  },
+  {
+   "id": "en016",
+   "voice": "en",
+   "scene": 2,
+   "t0": 87.32,
+   "dur": 6.08,
+   "text": "Learn these seven, and you can read every final consonant. We'll take them in two groups.",
+   "sub": "Learn these seven, and you can read every final consonant. We'll take them in two groups.",
+   "k": "groups",
+   "lead": 0
+  },
+  {
+   "id": "en017",
+   "voice": "en",
+   "scene": 3,
+   "t0": 99.6,
+   "dur": 5.04,
+   "text": "Group one: four sounds that keep going. You can hold them as long as you like.",
+   "sub": "Group one: four sounds that keep going. You can hold them as long as you like.",
+   "k": "g1",
+   "lead": 0
+  },
+  {
+   "id": "en018",
+   "voice": "en",
+   "scene": 3,
+   "t0": 105.54,
+   "dur": 3.18,
+   "text": "First: 니은 at the bottom says 'n'.",
+   "sub": "First: ㄴ (nieun) at the bottom says 'n'.",
+   "k": [
+    "name",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en019",
+   "voice": "en",
+   "scene": 3,
+   "t0": 109.17,
+   "dur": 5.52,
+   "text": "A clear 'n', as in 'sun'. The tip of your tongue touches the ridge behind your top teeth.",
+   "sub": "A clear 'n', as in 'sun'. The tip of your tongue touches the ridge behind your top teeth.",
+   "k": [
+    "tip",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko020",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 115.24,
+   "dur": 0.557,
+   "text": "안",
+   "sub": "아 + ㄴ = 안 an",
+   "k": [
+    "model",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en021",
+   "voice": "en",
+   "scene": 3,
+   "t0": 117.897,
+   "dur": 2.38,
+   "text": "In a word: 산, 'mountain'.",
+   "sub": "In a word: san, 'mountain'.",
+   "k": [
+    "word",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko022",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 120.627,
+   "dur": 0.52,
+   "text": "산",
+   "sub": "산 (san) – mountain",
+   "k": [
+    "wordko",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en023",
+   "voice": "en",
+   "scene": 3,
+   "t0": 123.247,
+   "dur": 3.04,
+   "text": "Next: 미음 at the bottom says 'm'.",
+   "sub": "Next: ㅁ (mieum) at the bottom says 'm'.",
+   "k": [
+    "name",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en024",
+   "voice": "en",
+   "scene": 3,
+   "t0": 126.737,
+   "dur": 4.64,
+   "text": "An 'm'. Close your lips and let the sound hum through your nose.",
+   "sub": "An 'm'. Close your lips and let the sound hum through your nose.",
+   "k": [
+    "tip",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko025",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 131.927,
+   "dur": 0.43,
+   "text": "암",
+   "sub": "아 + ㅁ = 암 am",
+   "k": [
+    "model",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en026",
+   "voice": "en",
+   "scene": 3,
+   "t0": 134.457,
+   "dur": 2.53,
+   "text": "In a word: 밤, 'night'.",
+   "sub": "In a word: bam, 'night'.",
+   "k": [
+    "word",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko027",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 137.337,
+   "dur": 0.43,
+   "text": "밤",
+   "sub": "밤 (bam) – night",
+   "k": [
+    "wordko",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en028",
+   "voice": "en",
+   "scene": 3,
+   "t0": 139.867,
+   "dur": 3.74,
+   "text": "Now: 이응 at the bottom says 'ng'.",
+   "sub": "Now: ㅇ (ieung) at the bottom says 'ng'.",
+   "k": [
+    "name",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en029",
+   "voice": "en",
+   "scene": 3,
+   "t0": 144.057,
+   "dur": 6.0,
+   "text": "At the top, 이응 is silent. At the bottom, it says 'ng', as in 'sing'.",
+   "sub": "At the top, ㅇ is silent. At the bottom, it says 'ng', as in 'sing'.",
+   "k": [
+    "tip",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko030",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 150.607,
+   "dur": 0.604,
+   "text": "앙",
+   "sub": "아 + ㅇ = 앙 ang",
+   "k": [
+    "model",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en031",
+   "voice": "en",
+   "scene": 3,
+   "t0": 153.311,
+   "dur": 2.64,
+   "text": "In a word: 방, 'room'.",
+   "sub": "In a word: bang, 'room'.",
+   "k": [
+    "word",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko032",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 156.301,
+   "dur": 0.5,
+   "text": "방",
+   "sub": "방 (bang) – room",
+   "k": [
+    "wordko",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en033",
+   "voice": "en",
+   "scene": 3,
+   "t0": 158.901,
+   "dur": 2.56,
+   "text": "And: 리을 at the bottom says 'l'.",
+   "sub": "And: ㄹ (rieul) at the bottom says 'l'.",
+   "k": [
+    "name",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en034",
+   "voice": "en",
+   "scene": 3,
+   "t0": 161.911,
+   "dur": 3.8,
+   "text": "An 'l'. The tip of your tongue goes up and stays there.",
+   "sub": "An 'l'. The tip of your tongue goes up and stays there.",
+   "k": [
+    "tip",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko035",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 166.261,
+   "dur": 0.4,
+   "text": "알",
+   "sub": "아 + ㄹ = 알 al",
+   "k": [
+    "model",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en036",
+   "voice": "en",
+   "scene": 3,
+   "t0": 168.761,
+   "dur": 3.27,
+   "text": "In a word: 물, 'water'.",
+   "sub": "In a word: mul, 'water'.",
+   "k": [
+    "word",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko037",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 172.381,
+   "dur": 0.44,
+   "text": "물",
+   "sub": "물 (mul) – water",
+   "k": [
+    "wordko",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en038",
+   "voice": "en",
+   "scene": 3,
+   "t0": 174.921,
+   "dur": 3.04,
+   "text": "Listen to how one bottom letter changes the word.",
+   "sub": "Listen to how one bottom letter changes the word.",
+   "k": "trio",
+   "lead": 0
+  },
+  {
+   "id": "ko039",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 178.361,
+   "dur": 0.46,
+   "text": "반",
+   "sub": "반 (ban) – half",
+   "k": [
+    "trio",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko040",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 179.421,
+   "dur": 0.43,
+   "text": "밤",
+   "sub": "밤 (bam) – night",
+   "k": [
+    "trio",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko041",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 180.451,
+   "dur": 0.5,
+   "text": "방",
+   "sub": "방 (bang) – room",
+   "k": [
+    "trio",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en042",
+   "voice": "en",
+   "scene": 4,
+   "t0": 187.151,
+   "dur": 7.24,
+   "text": "Group two: three sounds that stop. Your mouth gets ready for the sound, and then it just stops.",
+   "sub": "Group two: three sounds that stop. Your mouth gets ready for the sound, and then it just stops.",
+   "k": "g2",
+   "lead": 0
+  },
+  {
+   "id": "en043",
+   "voice": "en",
+   "scene": 4,
+   "t0": 195.291,
+   "dur": 3.29,
+   "text": "First: 기역 at the bottom says 'k'.",
+   "sub": "First: ㄱ (giyeok) at the bottom says 'k'.",
+   "k": [
+    "name",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en044",
+   "voice": "en",
+   "scene": 4,
+   "t0": 199.031,
+   "dur": 4.58,
+   "text": "A 'k' that stops. The back of your tongue closes, and no air comes out.",
+   "sub": "A 'k' that stops. The back of your tongue closes, and no air comes out.",
+   "k": [
+    "tip",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko045",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 204.161,
+   "dur": 0.36,
+   "text": "악",
+   "sub": "아 + ㄱ = 악 ak",
+   "k": [
+    "model",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en046",
+   "voice": "en",
+   "scene": 4,
+   "t0": 206.621,
+   "dur": 2.4,
+   "text": "In a word: 책, 'book'.",
+   "sub": "In a word: chaek, 'book'.",
+   "k": [
+    "word",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko047",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 209.371,
+   "dur": 0.38,
+   "text": "책",
+   "sub": "책 (chaek) – book",
+   "k": [
+    "wordko",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en048",
+   "voice": "en",
+   "scene": 4,
+   "t0": 211.851,
+   "dur": 3.41,
+   "text": "Next: 디귿 at the bottom says 't'.",
+   "sub": "Next: ㄷ (digeut) at the bottom says 't'.",
+   "k": [
+    "name",
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en049",
+   "voice": "en",
+   "scene": 4,
+   "t0": 215.711,
+   "dur": 4.85,
+   "text": "A 't' that stops. Your tongue tip closes behind your teeth, and you hold it there.",
+   "sub": "A 't' that stops. Your tongue tip closes behind your teeth, and you hold it there.",
+   "k": [
+    "tip",
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko050",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 221.111,
+   "dur": 0.36,
+   "text": "앋",
+   "sub": "아 + ㄷ = 앋 at",
+   "k": [
+    "model",
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en051",
+   "voice": "en",
+   "scene": 4,
+   "t0": 223.571,
+   "dur": 2.88,
+   "text": "In a word: 곧, 'soon'.",
+   "sub": "In a word: got, 'soon'.",
+   "k": [
+    "word",
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko052",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 226.801,
+   "dur": 0.45,
+   "text": "곧",
+   "sub": "곧 (got) – soon",
+   "k": [
+    "wordko",
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en053",
+   "voice": "en",
+   "scene": 4,
+   "t0": 229.351,
+   "dur": 2.8,
+   "text": "And: 비읍 at the bottom says 'p'.",
+   "sub": "And: ㅂ (bieup) at the bottom says 'p'.",
+   "k": [
+    "name",
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en054",
+   "voice": "en",
+   "scene": 4,
+   "t0": 232.601,
+   "dur": 6.71,
+   "text": "A 'p' that stops. Your lips close, and they stay closed. No puff of air.",
+   "sub": "A 'p' that stops. Your lips close, and they stay closed. No puff of air.",
+   "k": [
+    "tip",
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko055",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 239.861,
+   "dur": 0.25,
+   "text": "압",
+   "sub": "아 + ㅂ = 압 ap",
+   "k": [
+    "model",
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en056",
+   "voice": "en",
+   "scene": 4,
+   "t0": 242.211,
+   "dur": 3.54,
+   "text": "In a word: 밥, 'rice, a meal'.",
+   "sub": "In a word: bap, 'rice, a meal'.",
+   "k": [
+    "word",
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko057",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 246.101,
+   "dur": 0.34,
+   "text": "밥",
+   "sub": "밥 (bap) – rice, a meal",
+   "k": [
+    "wordko",
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en058",
+   "voice": "en",
+   "scene": 4,
+   "t0": 248.541,
+   "dur": 6.48,
+   "text": "In English you often let a little puff out at the end. In Korean, keep your mouth closed. Listen.",
+   "sub": "In English you often let a little puff out at the end. In Korean, keep your mouth closed. Listen.",
+   "k": "puff",
+   "lead": 0
+  },
+  {
+   "id": "ko059",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 255.421,
+   "dur": 0.43,
+   "text": "박",
+   "sub": "박 (bak) – gourd",
+   "k": [
+    "pair",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko060",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 256.451,
+   "dur": 0.34,
+   "text": "밥",
+   "sub": "밥 (bap) – rice",
+   "k": [
+    "pair",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en061",
+   "voice": "en",
+   "scene": 5,
+   "t0": 262.991,
+   "dur": 6.87,
+   "text": "So what happens to all the other consonants? At the bottom, each one borrows one of the seven sounds.",
+   "sub": "So what happens to all the other consonants? At the bottom, each one borrows one of the seven sounds.",
+   "k": "fam",
+   "lead": 0
+  },
+  {
+   "id": "en062",
+   "voice": "en",
+   "scene": 5,
+   "t0": 270.661,
+   "dur": 5.6,
+   "text": "기역, 키윽 and 쌍기역 all sound like 기역: 'k'.",
+   "sub": "ㄱ, ㅋ and ㄲ all sound like ㄱ: 'k'.",
+   "k": [
+    "fam",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko063",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 276.611,
+   "dur": 0.5,
+   "text": "부엌",
+   "sub": "부엌 (bueok) – kitchen",
+   "k": [
+    "famw",
+    0,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko064",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 277.611,
+   "dur": 0.49,
+   "text": "밖",
+   "sub": "밖 (bak) – outside",
+   "k": [
+    "famw",
+    0,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en065",
+   "voice": "en",
+   "scene": 5,
+   "t0": 279.101,
+   "dur": 3.12,
+   "text": "비읍 and 피읍 sound like 비읍: 'p'.",
+   "sub": "ㅂ and ㅍ sound like ㅂ: 'p'.",
+   "k": [
+    "fam",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko066",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 282.571,
+   "dur": 0.24,
+   "text": "앞",
+   "sub": "앞 (ap) – front",
+   "k": [
+    "famw",
+    1,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en067",
+   "voice": "en",
+   "scene": 5,
+   "t0": 283.811,
+   "dur": 10.48,
+   "text": "And seven letters all sound like 디귿, 't': 디귿, 티읃, 시옫, 쌍시옫, 지읃, 치읃 and 히읃.",
+   "sub": "And seven letters all sound like ㄷ, 't': ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ and ㅎ.",
+   "k": [
+    "fam",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko068",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 294.641,
+   "dur": 0.4,
+   "text": "옷",
+   "sub": "옷 (ot) – clothes",
+   "k": [
+    "famw",
+    2,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko069",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 295.541,
+   "dur": 0.31,
+   "text": "꽃",
+   "sub": "꽃 (kkot) – flower",
+   "k": [
+    "famw",
+    2,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko070",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 296.351,
+   "dur": 0.48,
+   "text": "낮",
+   "sub": "낮 (nat) – daytime",
+   "k": [
+    "famw",
+    2,
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en071",
+   "voice": "en",
+   "scene": 5,
+   "t0": 297.731,
+   "dur": 7.76,
+   "text": "옷 is written with 시옫, but at the end, it says 't'. The spelling keeps the letter; the sound changes.",
+   "sub": "옷 (ot) is written with ㅅ, but at the end, it says 't'. The spelling keeps the letter; the sound changes.",
+   "k": "spell",
+   "lead": 0
+  },
+  {
+   "id": "en072",
+   "voice": "en",
+   "scene": 5,
+   "t0": 306.191,
+   "dur": 8.0,
+   "text": "So every batchim lands on one of seven sounds: k, n, t, l, m, p and ng.",
+   "sub": "So every batchim lands on one of seven sounds: k, n, t, l, m, p and ng.",
+   "k": "seven7",
+   "lead": 0
+  },
+  {
+   "id": "ko073",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 314.591,
+   "dur": 0.36,
+   "text": "악",
+   "sub": "악 – ak",
+   "k": [
+    "s7",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko074",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 315.451,
+   "dur": 0.557,
+   "text": "안",
+   "sub": "안 – an",
+   "k": [
+    "s7",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko075",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 316.508,
+   "dur": 0.36,
+   "text": "앋",
+   "sub": "앋 – at",
+   "k": [
+    "s7",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko076",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 317.368,
+   "dur": 0.4,
+   "text": "알",
+   "sub": "알 – al",
+   "k": [
+    "s7",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko077",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 318.268,
+   "dur": 0.43,
+   "text": "암",
+   "sub": "암 – am",
+   "k": [
+    "s7",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko078",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 319.198,
+   "dur": 0.25,
+   "text": "압",
+   "sub": "압 – ap",
+   "k": [
+    "s7",
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko079",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 319.948,
+   "dur": 0.604,
+   "text": "앙",
+   "sub": "앙 – ang",
+   "k": [
+    "s7",
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en080",
+   "voice": "en",
+   "scene": 6,
+   "t0": 326.752,
+   "dur": 4.87,
+   "text": "Now let's read real words. Read each one first, then listen and check.",
+   "sub": "Now let's read real words. Read each one first, then listen and check.",
+   "k": "words",
+   "lead": 0
+  },
+  {
+   "id": "ko081",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 334.422,
+   "dur": 0.65,
+   "text": "한국",
+   "sub": "한국 (hanguk) – Korea",
+   "k": [
+    "word6",
+    "한국"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en082",
+   "voice": "en",
+   "scene": 6,
+   "t0": 335.472,
+   "dur": 0.54,
+   "text": "Korea.",
+   "sub": "Korea.",
+   "k": [
+    "word6",
+    "한국"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko083",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 338.812,
+   "dur": 0.47,
+   "text": "사랑",
+   "sub": "사랑 (sarang) – love",
+   "k": [
+    "word6",
+    "사랑"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en084",
+   "voice": "en",
+   "scene": 6,
+   "t0": 339.682,
+   "dur": 0.93,
+   "text": "Love.",
+   "sub": "Love.",
+   "k": [
+    "word6",
+    "사랑"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko085",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 343.412,
+   "dur": 0.61,
+   "text": "김치",
+   "sub": "김치 (gimchi) – kimchi",
+   "k": [
+    "word6",
+    "김치"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en086",
+   "voice": "en",
+   "scene": 6,
+   "t0": 344.422,
+   "dur": 0.84,
+   "text": "Kimchi.",
+   "sub": "Kimchi.",
+   "k": [
+    "word6",
+    "김치"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko087",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 348.062,
+   "dur": 0.61,
+   "text": "친구",
+   "sub": "친구 (chingu) – friend",
+   "k": [
+    "word6",
+    "친구"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en088",
+   "voice": "en",
+   "scene": 6,
+   "t0": 349.072,
+   "dur": 0.56,
+   "text": "Friend.",
+   "sub": "Friend.",
+   "k": [
+    "word6",
+    "친구"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko089",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 352.432,
+   "dur": 0.6,
+   "text": "학교",
+   "sub": "학교 (hakgyo) – school",
+   "k": [
+    "word6",
+    "학교"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en090",
+   "voice": "en",
+   "scene": 6,
+   "t0": 353.432,
+   "dur": 0.64,
+   "text": "School.",
+   "sub": "School.",
+   "k": [
+    "word6",
+    "학교"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko091",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 356.872,
+   "dur": 0.63,
+   "text": "공항",
+   "sub": "공항 (gonghang) – airport",
+   "k": [
+    "word6",
+    "공항"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en092",
+   "voice": "en",
+   "scene": 6,
+   "t0": 357.902,
+   "dur": 0.95,
+   "text": "Airport.",
+   "sub": "Airport.",
+   "k": [
+    "word6",
+    "공항"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko093",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 361.652,
+   "dur": 0.56,
+   "text": "음식",
+   "sub": "음식 (eumsik) – food",
+   "k": [
+    "word6",
+    "음식"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en094",
+   "voice": "en",
+   "scene": 6,
+   "t0": 362.612,
+   "dur": 1.04,
+   "text": "Food.",
+   "sub": "Food.",
+   "k": [
+    "word6",
+    "음식"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko095",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 366.452,
+   "dur": 0.69,
+   "text": "시간",
+   "sub": "시간 (sigan) – time",
+   "k": [
+    "word6",
+    "시간"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en096",
+   "voice": "en",
+   "scene": 6,
+   "t0": 367.542,
+   "dur": 0.56,
+   "text": "Time.",
+   "sub": "Time.",
+   "k": [
+    "word6",
+    "시간"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko097",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 370.902,
+   "dur": 0.68,
+   "text": "선생님",
+   "sub": "선생님 (seonsaengnim) – teacher",
+   "k": [
+    "word6",
+    "선생님"
+   ],
+   "lead": 2.6
+  },
+  {
+   "id": "en098",
+   "voice": "en",
+   "scene": 6,
+   "t0": 371.982,
+   "dur": 0.63,
+   "text": "Teacher.",
+   "sub": "Teacher.",
+   "k": [
+    "word6",
+    "선생님"
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en099",
+   "voice": "en",
+   "scene": 7,
+   "t0": 380.212,
+   "dur": 4.79,
+   "text": "Your turn. When a syllable lights up, say it first. Then listen and check.",
+   "sub": "Your turn. When a syllable lights up, say it first. Then listen and check.",
+   "k": "rules",
+   "lead": 0
+  },
+  {
+   "id": "ko100",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 388.002,
+   "dur": 0.5,
+   "text": "각",
+   "sub": "각 – gak",
+   "k": [
+    "quiz",
+    0
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko101",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 391.102,
+   "dur": 0.5,
+   "text": "간",
+   "sub": "간 – gan",
+   "k": [
+    "quiz",
+    1
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko102",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 394.202,
+   "dur": 0.47,
+   "text": "갇",
+   "sub": "갇 – gat",
+   "k": [
+    "quiz",
+    2
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko103",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 397.272,
+   "dur": 0.46,
+   "text": "갈",
+   "sub": "갈 – gal",
+   "k": [
+    "quiz",
+    3
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko104",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 400.332,
+   "dur": 0.45,
+   "text": "감",
+   "sub": "감 – gam",
+   "k": [
+    "quiz",
+    4
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko105",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 403.382,
+   "dur": 0.49,
+   "text": "갑",
+   "sub": "갑 – gap",
+   "k": [
+    "quiz",
+    5
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko106",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 406.472,
+   "dur": 0.46,
+   "text": "강",
+   "sub": "강 – gang",
+   "k": [
+    "quiz",
+    6
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko107",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 409.532,
+   "dur": 0.4,
+   "text": "옷",
+   "sub": "옷 – ot",
+   "k": [
+    "quiz",
+    7
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko108",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 412.532,
+   "dur": 0.24,
+   "text": "앞",
+   "sub": "앞 – ap",
+   "k": [
+    "quiz",
+    8
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "ko109",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 415.372,
+   "dur": 0.49,
+   "text": "밖",
+   "sub": "밖 – bak",
+   "k": [
+    "quiz",
+    9
+   ],
+   "lead": 2.3
+  },
+  {
+   "id": "en110",
+   "voice": "en",
+   "scene": 7,
+   "t0": 417.062,
+   "dur": 3.73,
+   "text": "Well done! Pause the video and go through them again if you need more time.",
+   "sub": "Well done! Pause the video and go through them again if you need more time.",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en111",
+   "voice": "en",
+   "scene": 8,
+   "t0": 426.992,
+   "dur": 1.67,
+   "text": "Let's test your ears!",
+   "sub": "Let's test your ears!",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en112",
+   "voice": "en",
+   "scene": 8,
+   "t0": 429.462,
+   "dur": 3.28,
+   "text": "Question one: listen, and choose the word you hear.",
+   "sub": "Question one: listen, and choose the word you hear.",
+   "k": [
+    "ask",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko113",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 433.142,
+   "dur": 0.5,
+   "text": "방",
+   "sub": "?",
+   "k": [
+    "play",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en114",
+   "voice": "en",
+   "scene": 8,
+   "t0": 438.142,
+   "dur": 4.56,
+   "text": "It was 방, with 'ng' at the bottom: room!",
+   "sub": "It was bang, with 'ng' at the bottom: room!",
+   "k": [
+    "ans",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko115",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 442.902,
+   "dur": 0.5,
+   "text": "방",
+   "sub": "방 – bang",
+   "k": [
+    "ans",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en116",
+   "voice": "en",
+   "scene": 8,
+   "t0": 444.702,
+   "dur": 3.04,
+   "text": "Question two: listen again. Which one is it?",
+   "sub": "Question two: listen again. Which one is it?",
+   "k": [
+    "ask",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko117",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 448.142,
+   "dur": 0.34,
+   "text": "밥",
+   "sub": "?",
+   "k": [
+    "play",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en118",
+   "voice": "en",
+   "scene": 8,
+   "t0": 452.982,
+   "dur": 2.94,
+   "text": "It was 밥, with the lips closed at the end!",
+   "sub": "It was bap, with the lips closed at the end!",
+   "k": [
+    "ans",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko119",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 456.122,
+   "dur": 0.34,
+   "text": "밥",
+   "sub": "밥 – bap",
+   "k": [
+    "ans",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en120",
+   "voice": "en",
+   "scene": 8,
+   "t0": 457.762,
+   "dur": 3.82,
+   "text": "Question three: how do you say this word, 'clothes'?",
+   "sub": "Question three: how do you say this word, 'clothes'?",
+   "k": [
+    "ask",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en121",
+   "voice": "en",
+   "scene": 8,
+   "t0": 466.582,
+   "dur": 3.92,
+   "text": "옷! The 시옫 at the bottom sounds like 't'.",
+   "sub": "Ot! The ㅅ at the bottom sounds like 't'.",
+   "k": [
+    "ans",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko122",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 470.702,
+   "dur": 0.4,
+   "text": "옷",
+   "sub": "옷 – ot",
+   "k": [
+    "ans",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en123",
+   "voice": "en",
+   "scene": 8,
+   "t0": 472.402,
+   "dur": 2.67,
+   "text": "Last one. Which word means 'friend'?",
+   "sub": "Last one. Which word means 'friend'?",
+   "k": [
+    "ask",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en124",
+   "voice": "en",
+   "scene": 8,
+   "t0": 480.072,
+   "dur": 0.72,
+   "text": "친구!",
+   "sub": "Chingu!",
+   "k": [
+    "ans",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko125",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 480.992,
+   "dur": 0.61,
+   "text": "친구",
+   "sub": "친구 – chingu",
+   "k": [
+    "ans",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en126",
+   "voice": "en",
+   "scene": 9,
+   "t0": 486.702,
+   "dur": 5.2,
+   "text": "Great job! Remember: many letters can sit at the bottom, but they make only seven sounds.",
+   "sub": "Great job! Remember: many letters can sit at the bottom, but they make only seven sounds.",
+   "k": "sum",
+   "lead": 0
+  },
+  {
+   "id": "en127",
+   "voice": "en",
+   "scene": 9,
+   "t0": 492.502,
+   "dur": 8.96,
+   "text": "Four that hum: n, m, ng and l. And three that stop: k, t and p.",
+   "sub": "Four that hum: n, m, ng and l. And three that stop: k, t and p.",
+   "k": "sum2",
+   "lead": 0
+  },
+  {
+   "id": "en128",
+   "voice": "en",
+   "scene": 9,
+   "t0": 502.162,
+   "dur": 10.24,
+   "text": "In our next lesson, we'll read thirty real words, and learn what happens when a batchim meets a vowel: 음악 is said 으막.",
+   "sub": "In our next lesson, we'll read thirty real words, and learn what happens when a batchim meets a vowel: eumak is said eu-mak.",
+   "k": "next",
+   "lead": 0
+  },
+  {
+   "id": "en129",
+   "voice": "en",
+   "scene": 9,
+   "t0": 513.002,
+   "dur": 5.2,
+   "text": "Don't forget to subscribe, like this video, and join us for Lesson Seven. See you next time!",
+   "sub": "Don't forget to subscribe, like this video, and join us for Lesson Seven. See you next time!",
+   "k": "bye",
+   "lead": 0
+  }
+ ],
+ "end": 520.002,
+ "dur": 534.002
+}
