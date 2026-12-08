@@ -104,7 +104,8 @@ function scene1(t) {
   rich([['-(으)면', P.red], [' 좋겠다', P.blue]], 720, 640, 140, { a: ep, weight: 800 });
   rise('-(eu)myeon joketda', 720, 730, { size: 40, weight: 500, align: 'center', col: P.ink, track: 2 }, seg(t, T0('ending') + .3, T0('ending') + .8), seg(t, e1 - .6, e1));
   // the dreamer, from the hook on
-  const dp = eo(seg(t, hk.t0 - .6, hk.t0)) * (1 - eio(seg(t, e1 - .5, e1)));
+  const dp = eo(seg(t, .05, .5)) * (1 - eio(seg(t, e1 - .5, e1)));
+  rise('LISTEN', 720, 520, { size: 110, weight: 800, align: 'center', track: 14, col: P.red }, seg(t, .1, .5), seg(t, hk.t0 - .5, hk.t0 - .2));
   const dm = T0('dreamer'); if (t > dm) { const k = back(seg(t, dm, dm + .6)); ringS(1500, 520, 230 * k - 10, 230 * k, P.yel); }
   dreamer(t, 1500, 470, 1.05, 'coin', dp, { ct: seg(t, hk.t0, hk.t0 + .6), ip: seg(t, hk.t0 + .4, hk.t0 + .9) });
   label('THE DREAMER', 1500, 860, seg(t, dm + .2, dm + .7) * (1 - seg(t, e1 - .5, e1)), P.red, 30);
