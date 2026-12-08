@@ -1,0 +1,519 @@
+1
+00:00:07,500 --> 00:00:09,590
+Listen to this syllable.
+
+2
+00:00:09,590 --> 00:00:10,720
+가 – ga
+
+3
+00:00:10,720 --> 00:00:13,390
+Now I'll add one letter underneath.
+
+4
+00:00:13,390 --> 00:00:14,490
+각 – gak
+
+5
+00:00:14,490 --> 00:00:15,590
+간 – gan
+
+6
+00:00:15,590 --> 00:00:16,840
+감 – gam
+
+7
+00:00:16,840 --> 00:00:24,220
+One letter at the bottom, and the sound changes. That bottom letter is called batchim.
+
+8
+00:00:24,420 --> 00:00:29,540
+Welcome back to our Korean course! You already know every letter of Hangul.
+
+9
+00:00:29,640 --> 00:00:35,660
+Today you'll learn where letters go at the bottom of a syllable, and the seven sounds they make there.
+
+10
+00:00:35,760 --> 00:00:41,220
+By the end of this lesson, you'll read words like hanguk, sarang and gimchi.
+
+11
+00:00:41,420 --> 00:00:44,160
+Grab a pen and paper, and let's start!
+
+12
+00:00:49,860 --> 00:00:58,740
+Until now, every syllable had two parts: a consonant and a vowel. Ga is g plus a.
+
+13
+00:00:58,840 --> 00:01:06,060
+A batchim is a third part, written underneath. Add n under ga, and you get gan.
+
+14
+00:01:06,260 --> 00:01:14,360
+With a flat vowel, the block stacks three high: g, u, and k at the bottom make guk, as in soup.
+
+15
+00:01:14,560 --> 00:01:19,460
+Batchim means 'support', like the floor that holds the whole block up.
+
+16
+00:01:19,660 --> 00:01:27,120
+Here's the good news. Almost any consonant can sit at the bottom, but there, they make only seven sounds.
+
+17
+00:01:27,320 --> 00:01:33,900
+Learn these seven, and you can read every final consonant. We'll take them in two groups.
+
+18
+00:01:39,600 --> 00:01:45,140
+Group one: four sounds that keep going. You can hold them as long as you like.
+
+19
+00:01:45,540 --> 00:01:49,170
+First: ㄴ (nieun) at the bottom says 'n'.
+
+20
+00:01:49,170 --> 00:01:55,190
+A clear 'n', as in 'sun'. The tip of your tongue touches the ridge behind your top teeth.
+
+21
+00:01:55,240 --> 00:01:57,040
+아 + ㄴ = 안 an
+
+22
+00:01:57,897 --> 00:02:00,627
+In a word: san, 'mountain'.
+
+23
+00:02:00,627 --> 00:02:02,427
+산 (san) – mountain
+
+24
+00:02:03,247 --> 00:02:06,737
+Next: ㅁ (mieum) at the bottom says 'm'.
+
+25
+00:02:06,737 --> 00:02:11,877
+An 'm'. Close your lips and let the sound hum through your nose.
+
+26
+00:02:11,927 --> 00:02:13,727
+아 + ㅁ = 암 am
+
+27
+00:02:14,457 --> 00:02:17,337
+In a word: bam, 'night'.
+
+28
+00:02:17,337 --> 00:02:19,137
+밤 (bam) – night
+
+29
+00:02:19,867 --> 00:02:24,057
+Now: ㅇ (ieung) at the bottom says 'ng'.
+
+30
+00:02:24,057 --> 00:02:30,557
+At the top, ㅇ is silent. At the bottom, it says 'ng', as in 'sing'.
+
+31
+00:02:30,607 --> 00:02:32,407
+아 + ㅇ = 앙 ang
+
+32
+00:02:33,311 --> 00:02:36,301
+In a word: bang, 'room'.
+
+33
+00:02:36,301 --> 00:02:38,101
+방 (bang) – room
+
+34
+00:02:38,901 --> 00:02:41,911
+And: ㄹ (rieul) at the bottom says 'l'.
+
+35
+00:02:41,911 --> 00:02:46,211
+An 'l'. The tip of your tongue goes up and stays there.
+
+36
+00:02:46,261 --> 00:02:48,061
+아 + ㄹ = 알 al
+
+37
+00:02:48,761 --> 00:02:52,381
+In a word: mul, 'water'.
+
+38
+00:02:52,381 --> 00:02:54,181
+물 (mul) – water
+
+39
+00:02:54,921 --> 00:02:58,361
+Listen to how one bottom letter changes the word.
+
+40
+00:02:58,361 --> 00:02:59,421
+반 (ban) – half
+
+41
+00:02:59,421 --> 00:03:00,451
+밤 (bam) – night
+
+42
+00:03:00,451 --> 00:03:02,251
+방 (bang) – room
+
+43
+00:03:07,151 --> 00:03:14,891
+Group two: three sounds that stop. Your mouth gets ready for the sound, and then it just stops.
+
+44
+00:03:15,291 --> 00:03:19,031
+First: ㄱ (giyeok) at the bottom says 'k'.
+
+45
+00:03:19,031 --> 00:03:24,111
+A 'k' that stops. The back of your tongue closes, and no air comes out.
+
+46
+00:03:24,161 --> 00:03:25,961
+아 + ㄱ = 악 ak
+
+47
+00:03:26,621 --> 00:03:29,371
+In a word: chaek, 'book'.
+
+48
+00:03:29,371 --> 00:03:31,171
+책 (chaek) – book
+
+49
+00:03:31,851 --> 00:03:35,711
+Next: ㄷ (digeut) at the bottom says 't'.
+
+50
+00:03:35,711 --> 00:03:41,061
+A 't' that stops. Your tongue tip closes behind your teeth, and you hold it there.
+
+51
+00:03:41,111 --> 00:03:42,911
+아 + ㄷ = 앋 at
+
+52
+00:03:43,571 --> 00:03:46,801
+In a word: got, 'soon'.
+
+53
+00:03:46,801 --> 00:03:48,601
+곧 (got) – soon
+
+54
+00:03:49,351 --> 00:03:52,601
+And: ㅂ (bieup) at the bottom says 'p'.
+
+55
+00:03:52,601 --> 00:03:59,811
+A 'p' that stops. Your lips close, and they stay closed. No puff of air.
+
+56
+00:03:59,861 --> 00:04:01,661
+아 + ㅂ = 압 ap
+
+57
+00:04:02,211 --> 00:04:06,101
+In a word: bap, 'rice, a meal'.
+
+58
+00:04:06,101 --> 00:04:07,901
+밥 (bap) – rice, a meal
+
+59
+00:04:08,541 --> 00:04:15,421
+In English you often let a little puff out at the end. In Korean, keep your mouth closed. Listen.
+
+60
+00:04:15,421 --> 00:04:16,451
+박 (bak) – gourd
+
+61
+00:04:16,451 --> 00:04:18,251
+밥 (bap) – rice
+
+62
+00:04:22,991 --> 00:04:30,361
+So what happens to all the other consonants? At the bottom, each one borrows one of the seven sounds.
+
+63
+00:04:30,661 --> 00:04:36,611
+ㄱ, ㅋ and ㄲ all sound like ㄱ: 'k'.
+
+64
+00:04:36,611 --> 00:04:37,611
+부엌 (bueok) – kitchen
+
+65
+00:04:37,611 --> 00:04:39,101
+밖 (bak) – outside
+
+66
+00:04:39,101 --> 00:04:42,571
+ㅂ and ㅍ sound like ㅂ: 'p'.
+
+67
+00:04:42,571 --> 00:04:43,811
+앞 (ap) – front
+
+68
+00:04:43,811 --> 00:04:54,641
+And seven letters all sound like ㄷ, 't': ㄷ, ㅌ, ㅅ, ㅆ, ㅈ, ㅊ and ㅎ.
+
+69
+00:04:54,641 --> 00:04:55,541
+옷 (ot) – clothes
+
+70
+00:04:55,541 --> 00:04:56,351
+꽃 (kkot) – flower
+
+71
+00:04:56,351 --> 00:04:57,731
+낮 (nat) – daytime
+
+72
+00:04:57,731 --> 00:05:05,991
+옷 (ot) is written with ㅅ, but at the end, it says 't'. The spelling keeps the letter; the sound changes.
+
+73
+00:05:06,191 --> 00:05:14,591
+So every batchim lands on one of seven sounds: k, n, t, l, m, p and ng.
+
+74
+00:05:14,591 --> 00:05:15,451
+악 – ak
+
+75
+00:05:15,451 --> 00:05:16,508
+안 – an
+
+76
+00:05:16,508 --> 00:05:17,368
+앋 – at
+
+77
+00:05:17,368 --> 00:05:18,268
+알 – al
+
+78
+00:05:18,268 --> 00:05:19,198
+암 – am
+
+79
+00:05:19,198 --> 00:05:19,948
+압 – ap
+
+80
+00:05:19,948 --> 00:05:21,748
+앙 – ang
+
+81
+00:05:26,752 --> 00:05:32,122
+Now let's read real words. Read each one first, then listen and check.
+
+82
+00:05:34,422 --> 00:05:35,472
+한국 (hanguk) – Korea
+
+83
+00:05:35,472 --> 00:05:37,272
+Korea.
+
+84
+00:05:38,812 --> 00:05:39,682
+사랑 (sarang) – love
+
+85
+00:05:39,682 --> 00:05:41,482
+Love.
+
+86
+00:05:43,412 --> 00:05:44,422
+김치 (gimchi) – kimchi
+
+87
+00:05:44,422 --> 00:05:46,222
+Kimchi.
+
+88
+00:05:48,062 --> 00:05:49,072
+친구 (chingu) – friend
+
+89
+00:05:49,072 --> 00:05:50,872
+Friend.
+
+90
+00:05:52,432 --> 00:05:53,432
+학교 (hakgyo) – school
+
+91
+00:05:53,432 --> 00:05:55,232
+School.
+
+92
+00:05:56,872 --> 00:05:57,902
+공항 (gonghang) – airport
+
+93
+00:05:57,902 --> 00:05:59,702
+Airport.
+
+94
+00:06:01,652 --> 00:06:02,612
+음식 (eumsik) – food
+
+95
+00:06:02,612 --> 00:06:04,412
+Food.
+
+96
+00:06:06,452 --> 00:06:07,542
+시간 (sigan) – time
+
+97
+00:06:07,542 --> 00:06:09,342
+Time.
+
+98
+00:06:10,902 --> 00:06:11,982
+선생님 (seonsaengnim) – teacher
+
+99
+00:06:11,982 --> 00:06:13,782
+Teacher.
+
+100
+00:06:20,212 --> 00:06:25,502
+Your turn. When a syllable lights up, say it first. Then listen and check.
+
+101
+00:06:28,002 --> 00:06:29,802
+각 – gak
+
+102
+00:06:31,102 --> 00:06:32,902
+간 – gan
+
+103
+00:06:34,202 --> 00:06:36,002
+갇 – gat
+
+104
+00:06:37,272 --> 00:06:39,072
+갈 – gal
+
+105
+00:06:40,332 --> 00:06:42,132
+감 – gam
+
+106
+00:06:43,382 --> 00:06:45,182
+갑 – gap
+
+107
+00:06:46,472 --> 00:06:48,272
+강 – gang
+
+108
+00:06:49,532 --> 00:06:51,332
+옷 – ot
+
+109
+00:06:52,532 --> 00:06:54,332
+앞 – ap
+
+110
+00:06:55,372 --> 00:06:57,062
+밖 – bak
+
+111
+00:06:57,062 --> 00:07:01,292
+Well done! Pause the video and go through them again if you need more time.
+
+112
+00:07:06,992 --> 00:07:09,162
+Let's test your ears!
+
+113
+00:07:09,462 --> 00:07:13,142
+Question one: listen, and choose the word you hear.
+
+114
+00:07:13,142 --> 00:07:14,942
+?
+
+115
+00:07:18,142 --> 00:07:22,902
+It was bang, with 'ng' at the bottom: room!
+
+116
+00:07:22,902 --> 00:07:24,702
+방 – bang
+
+117
+00:07:24,702 --> 00:07:28,142
+Question two: listen again. Which one is it?
+
+118
+00:07:28,142 --> 00:07:29,942
+?
+
+119
+00:07:32,982 --> 00:07:36,122
+It was bap, with the lips closed at the end!
+
+120
+00:07:36,122 --> 00:07:37,762
+밥 – bap
+
+121
+00:07:37,762 --> 00:07:42,082
+Question three: how do you say this word, 'clothes'?
+
+122
+00:07:46,582 --> 00:07:50,702
+Ot! The ㅅ at the bottom sounds like 't'.
+
+123
+00:07:50,702 --> 00:07:52,402
+옷 – ot
+
+124
+00:07:52,402 --> 00:07:55,572
+Last one. Which word means 'friend'?
+
+125
+00:08:00,072 --> 00:08:00,992
+Chingu!
+
+126
+00:08:00,992 --> 00:08:02,792
+친구 – chingu
+
+127
+00:08:06,702 --> 00:08:12,402
+Great job! Remember: many letters can sit at the bottom, but they make only seven sounds.
+
+128
+00:08:12,502 --> 00:08:21,962
+Four that hum: n, m, ng and l. And three that stop: k, t and p.
+
+129
+00:08:22,162 --> 00:08:32,902
+In our next lesson, we'll read thirty real words, and learn what happens when a batchim meets a vowel: eumak is said eu-mak.
+
+130
+00:08:33,002 --> 00:08:38,702
+Don't forget to subscribe, like this video, and join us for Lesson Seven. See you next time!
