@@ -1,0 +1,18 @@
+# Facts used in «Кымбатчылык» (checked against widely reported figures; numbers that change are given as approximate)
+- Billionaires: Forbes counted 2 781 in 2024 and 3 028 in 2025 → "about three thousand".
+- 1 billion $ at 1 000 $ a day = 1 000 000 days ≈ 2 738 years.
+- Antilia (Mumbai, Mukesh Ambani): about 173 m tall, 27 (double-height) floors, helipads on the roof, a theatre, gardens and a garage for about 168 cars.
+- Prime property in Monaco can exceed 100 000 $ per m² (most expensive market in the world per m²); flats in New York, London and Monaco sell for tens of millions.
+- Azzam: about 180 m, among the longest private motor yachts. A football pitch is about 105 m long, so 180 m > 1.5 pitches (157 m).
+- Rule of thumb in the yacht industry: annual running costs ≈ 10 % of the purchase price.
+- A new long-range business jet (e.g. Gulfstream G700) lists at over 70 million $.
+- Rolls-Royce Boat Tail (2021, coachbuilt, three made): widely reported at about 28 million $ ("деп айтылат").
+- Some limited models are sold only to customers the maker selects (e.g. Ferrari special series).
+- Patek Philippe Grandmaster Chime ref. 6300A-010: sold at Only Watch, Geneva, November 2019, for 31 million CHF — the most expensive wristwatch ever sold at auction; the movement has over 1 300 parts.
+- The Empathy Suite (Palms, Las Vegas) was listed at 100 000 $ per night (two-night minimum).
+- White truffles sell for thousands of dollars per kilogram.
+- Space tourism: Richard Branson and Jeff Bezos flew in July 2021; private orbital flights (Inspiration4, Axiom) followed.
+- "Quiet luxury" (logo-less, high-quality clothing) became a widely reported fashion trend in 2023.
+- 10 % a year doubles money in about 7.2 years (rule of 72).
+- Happiness and income: life satisfaction rises roughly with the logarithm of income (Kahneman & Deaton 2010; Killingsworth 2021, 2023) — big gains when money is short, smaller gains later. Hedonic adaptation: people get used to new possessions (Brickman & Campbell 1971).
+- Proverb: «Ден соолук — зор байлык» (Kyrgyz).
