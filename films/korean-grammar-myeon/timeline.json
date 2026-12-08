@@ -1,0 +1,1034 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "t0": 0.0,
+   "t1": 32.43,
+   "title": "WELCOME"
+  },
+  {
+   "n": 2,
+   "t0": 32.43,
+   "t1": 69.51,
+   "title": "HOW IT WORKS"
+  },
+  {
+   "n": 3,
+   "t0": 69.51,
+   "t1": 114.47,
+   "title": "THREE RULES"
+  },
+  {
+   "n": 4,
+   "t0": 114.47,
+   "t1": 142.73,
+   "title": "POLITE OR CASUAL"
+  },
+  {
+   "n": 5,
+   "t0": 142.73,
+   "t1": 197.56,
+   "title": "EVERYDAY WISHES"
+  },
+  {
+   "n": 6,
+   "t0": 197.56,
+   "t1": 225.15,
+   "title": "A STRONGER WISH"
+  },
+  {
+   "n": 7,
+   "t0": 225.15,
+   "t1": 258.08,
+   "title": "WANT OR WISH?"
+  },
+  {
+   "n": 8,
+   "t0": 258.08,
+   "t1": 319.58,
+   "title": "YOUR TURN"
+  },
+  {
+   "n": 9,
+   "t0": 319.58,
+   "t1": 368.402,
+   "title": "MINI QUIZ"
+  },
+  {
+   "n": 10,
+   "t0": 368.402,
+   "t1": 396.792,
+   "title": "SEE YOU NEXT TIME"
+  }
+ ],
+ "lines": [
+  {
+   "id": "en000",
+   "voice": "en",
+   "scene": 1,
+   "t0": 1.0,
+   "dur": 1.44,
+   "text": "Listen to this sentence.",
+   "sub": "Listen to this sentence.",
+   "k": "listen",
+   "lead": 0
+  },
+  {
+   "id": "ko001",
+   "voice": "ko",
+   "scene": 1,
+   "t0": 2.79,
+   "dur": 1.74,
+   "text": "일 안 해도 돈이 많으면 좋겠다.",
+   "sub": "일 안 해도 돈이 많으면 좋겠다.",
+   "k": "hook",
+   "lead": 0
+  },
+  {
+   "id": "en002",
+   "voice": "en",
+   "scene": 1,
+   "t0": 5.13,
+   "dur": 4.08,
+   "text": "It means: I wish I had lots of money, without working.",
+   "sub": "It means: I wish I had lots of money, without working.",
+   "k": "hookmean",
+   "lead": 0
+  },
+  {
+   "id": "en003",
+   "voice": "en",
+   "scene": 1,
+   "t0": 9.81,
+   "dur": 6.86,
+   "text": "We all have dreams like that. Today you'll learn how to say 'I wish' and 'I hope' in Korean.",
+   "sub": "We all have dreams like that. Today you'll learn how to say 'I wish' and 'I hope' in Korean.",
+   "k": "today",
+   "lead": 0
+  },
+  {
+   "id": "en004",
+   "voice": "en",
+   "scene": 1,
+   "t0": 17.27,
+   "dur": 2.56,
+   "text": "With one ending: 으면 좋겠다.",
+   "sub": "With one ending: -(eu)myeon joketda, -(으)면 좋겠다.",
+   "k": "ending",
+   "lead": 0
+  },
+  {
+   "id": "en005",
+   "voice": "en",
+   "scene": 1,
+   "t0": 20.43,
+   "dur": 5.2,
+   "text": "Meet the Dreamer. Every time she wishes for something, she uses this grammar.",
+   "sub": "Meet the Dreamer. Every time she wishes for something, she uses this grammar.",
+   "k": "dreamer",
+   "lead": 0
+  },
+  {
+   "id": "en006",
+   "voice": "en",
+   "scene": 1,
+   "t0": 26.23,
+   "dur": 4.0,
+   "text": "By the end, you'll make your own wishes in Korean. Let's start!",
+   "sub": "By the end, you'll make your own wishes in Korean. Let's start!",
+   "k": "start",
+   "lead": 0
+  },
+  {
+   "id": "en007",
+   "voice": "en",
+   "scene": 2,
+   "t0": 36.43,
+   "dur": 2.08,
+   "text": "This ending has two parts.",
+   "sub": "This ending has two parts.",
+   "k": "two",
+   "lead": 0
+  },
+  {
+   "id": "en008",
+   "voice": "en",
+   "scene": 2,
+   "t0": 38.91,
+   "dur": 3.1,
+   "text": "The first part, 으면, means 'if'.",
+   "sub": "The first part, -(eu)myeon, means 'if'.",
+   "k": "if",
+   "lead": 0
+  },
+  {
+   "id": "en009",
+   "voice": "en",
+   "scene": 2,
+   "t0": 42.51,
+   "dur": 4.13,
+   "text": "The second part, 좋겠다, means 'it would be good'.",
+   "sub": "The second part, joketda, means 'it would be good'.",
+   "k": "good",
+   "lead": 0
+  },
+  {
+   "id": "en010",
+   "voice": "en",
+   "scene": 2,
+   "t0": 47.14,
+   "dur": 7.35,
+   "text": "Put them together: 'if this happens, it would be good.' And that is how Korean says: I wish, or I hope.",
+   "sub": "Put them together: 'if this happens, it would be good.' And that is how Korean says: I wish, or I hope.",
+   "k": "together",
+   "lead": 0
+  },
+  {
+   "id": "en011",
+   "voice": "en",
+   "scene": 2,
+   "t0": 55.19,
+   "dur": 6.08,
+   "text": "To use it, take a verb or an adjective, and drop the 다 at the end. That's the stem.",
+   "sub": "To use it, take a verb or an adjective, and drop the -da at the end. That's the stem.",
+   "k": "stem",
+   "lead": 0
+  },
+  {
+   "id": "ko012",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 61.67,
+   "dur": 0.46,
+   "text": "가다",
+   "sub": "가다 (gada) – to go → 가 (stem)",
+   "k": "stemko",
+   "lead": 0
+  },
+  {
+   "id": "en013",
+   "voice": "en",
+   "scene": 2,
+   "t0": 62.63,
+   "dur": 4.88,
+   "text": "Then look at the last letter of the stem. It tells you which ending to add.",
+   "sub": "Then look at the last letter of the stem. It tells you which ending to add.",
+   "k": "look",
+   "lead": 0
+  },
+  {
+   "id": "en014",
+   "voice": "en",
+   "scene": 3,
+   "t0": 73.51,
+   "dur": 4.96,
+   "text": "Rule one: the stem ends in a vowel. Just add 면 좋겠다.",
+   "sub": "Rule one: the stem ends in a vowel. Just add myeon joketda.",
+   "k": [
+    "rule",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko015",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 78.87,
+   "dur": 0.89,
+   "text": "가면 좋겠다",
+   "sub": "가다 → 가면 좋겠다 (gamyeon joketda)",
+   "k": [
+    "ex",
+    0,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko016",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 80.26,
+   "dur": 0.97,
+   "text": "자면 좋겠다",
+   "sub": "자다 → 자면 좋겠다 (jamyeon joketda)",
+   "k": [
+    "ex",
+    0,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en017",
+   "voice": "en",
+   "scene": 3,
+   "t0": 82.13,
+   "dur": 6.88,
+   "text": "Rule two: the stem ends in a consonant, a batchim. Add 으 first: 으면 좋겠다.",
+   "sub": "Rule two: the stem ends in a consonant, a batchim. Add eu first: eumyeon joketda.",
+   "k": [
+    "rule",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko018",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 89.41,
+   "dur": 0.99,
+   "text": "먹으면 좋겠다",
+   "sub": "먹다 → 먹으면 좋겠다 (meogeumyeon joketda)",
+   "k": [
+    "ex",
+    1,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko019",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 90.9,
+   "dur": 1.02,
+   "text": "많으면 좋겠다",
+   "sub": "많다 → 많으면 좋겠다 (maneumyeon joketda)",
+   "k": [
+    "ex",
+    1,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en020",
+   "voice": "en",
+   "scene": 3,
+   "t0": 92.82,
+   "dur": 7.28,
+   "text": "Rule three: the stem ends in ㄹ. Here, there's no 으. Just add 면.",
+   "sub": "Rule three: the stem ends in rieul (ㄹ). Here, there's no eu. Just add myeon.",
+   "k": [
+    "rule",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko021",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 100.5,
+   "dur": 1.03,
+   "text": "살면 좋겠다",
+   "sub": "살다 → 살면 좋겠다 (salmyeon joketda)",
+   "k": [
+    "ex",
+    2,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko022",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 102.03,
+   "dur": 1.1,
+   "text": "만들면 좋겠다",
+   "sub": "만들다 → 만들면 좋겠다 (mandeulmyeon joketda)",
+   "k": [
+    "ex",
+    2,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en023",
+   "voice": "en",
+   "scene": 3,
+   "t0": 104.03,
+   "dur": 8.24,
+   "text": "So: a vowel or ㄹ takes 면. Any other consonant takes 으면.",
+   "sub": "So: a vowel or rieul takes myeon. Any other consonant takes eumyeon.",
+   "k": "sumrule",
+   "lead": 0
+  },
+  {
+   "id": "en024",
+   "voice": "en",
+   "scene": 4,
+   "t0": 118.47,
+   "dur": 5.52,
+   "text": "좋겠다 is the plain form. You use it when you talk to yourself, or write in a diary.",
+   "sub": "Joketda is the plain form. You use it when you talk to yourself, or write in a diary.",
+   "k": [
+    "lvl",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en025",
+   "voice": "en",
+   "scene": 4,
+   "t0": 124.49,
+   "dur": 3.75,
+   "text": "To talk to people politely, change it to 좋겠어요.",
+   "sub": "To talk to people politely, change it to jokesseoyo.",
+   "k": [
+    "lvl",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko026",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 128.64,
+   "dur": 0.8,
+   "text": "좋겠어요",
+   "sub": "좋겠어요 (jokesseoyo) – polite",
+   "k": [
+    "lvlko",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en027",
+   "voice": "en",
+   "scene": 4,
+   "t0": 130.04,
+   "dur": 3.25,
+   "text": "With close friends, drop the 요: 좋겠어.",
+   "sub": "With close friends, drop the yo: jokesseo.",
+   "k": [
+    "lvl",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko028",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 133.69,
+   "dur": 0.6,
+   "text": "좋겠어",
+   "sub": "좋겠어 (jokesseo) – casual",
+   "k": [
+    "lvlko",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en029",
+   "voice": "en",
+   "scene": 4,
+   "t0": 134.89,
+   "dur": 5.84,
+   "text": "In this lesson, we'll practise the polite form, 좋겠어요. It's the one you'll use most.",
+   "sub": "In this lesson, we'll practise the polite form, jokesseoyo. It's the one you'll use most.",
+   "k": "usepolite",
+   "lead": 0
+  },
+  {
+   "id": "en030",
+   "voice": "en",
+   "scene": 5,
+   "t0": 146.73,
+   "dur": 4.0,
+   "text": "Now, everyday wishes. Listen to each sentence, then repeat it.",
+   "sub": "Now, everyday wishes. Listen to each sentence, then repeat it.",
+   "k": "ex5",
+   "lead": 0
+  },
+  {
+   "id": "ko031",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 151.63,
+   "dur": 1.77,
+   "text": "내일 날씨가 좋으면 좋겠어요.",
+   "sub": "내일 날씨가 좋으면 좋겠어요. (naeil nalssiga joeumyeon jokesseoyo)",
+   "k": [
+    "s5",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en032",
+   "voice": "en",
+   "scene": 5,
+   "t0": 153.8,
+   "dur": 2.56,
+   "text": "I hope the weather is nice tomorrow.",
+   "sub": "I hope the weather is nice tomorrow.",
+   "k": [
+    "s5m",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko033",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 159.76,
+   "dur": 1.21,
+   "text": "한국에 가면 좋겠어요.",
+   "sub": "한국에 가면 좋겠어요. (hanguge gamyeon jokesseoyo)",
+   "k": [
+    "s5",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en034",
+   "voice": "en",
+   "scene": 5,
+   "t0": 161.37,
+   "dur": 1.67,
+   "text": "I wish I could go to Korea.",
+   "sub": "I wish I could go to Korea.",
+   "k": [
+    "s5m",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko035",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 166.44,
+   "dur": 1.57,
+   "text": "주말에 푹 쉬면 좋겠어요.",
+   "sub": "주말에 푹 쉬면 좋겠어요. (jumare puk swimyeon jokesseoyo)",
+   "k": [
+    "s5",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en036",
+   "voice": "en",
+   "scene": 5,
+   "t0": 168.41,
+   "dur": 2.63,
+   "text": "I hope I can rest well this weekend.",
+   "sub": "I hope I can rest well this weekend.",
+   "k": [
+    "s5m",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko037",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 174.44,
+   "dur": 1.48,
+   "text": "내일 눈이 오면 좋겠어요.",
+   "sub": "내일 눈이 오면 좋겠어요. (naeil nuni omyeon jokesseoyo)",
+   "k": [
+    "s5",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en038",
+   "voice": "en",
+   "scene": 5,
+   "t0": 176.32,
+   "dur": 1.89,
+   "text": "I hope it snows tomorrow.",
+   "sub": "I hope it snows tomorrow.",
+   "k": [
+    "s5m",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko039",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 181.61,
+   "dur": 1.72,
+   "text": "친구랑 같이 살면 좋겠어요.",
+   "sub": "친구랑 같이 살면 좋겠어요. (chingurang gachi salmyeon jokesseoyo)",
+   "k": [
+    "s5",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en040",
+   "voice": "en",
+   "scene": 5,
+   "t0": 183.73,
+   "dur": 2.4,
+   "text": "I wish I could live with my friend.",
+   "sub": "I wish I could live with my friend.",
+   "k": [
+    "s5m",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en041",
+   "voice": "en",
+   "scene": 5,
+   "t0": 187.33,
+   "dur": 6.29,
+   "text": "One tip: some verbs change a little. 쉽다, 'to be easy', becomes 쉬우면.",
+   "sub": "One tip: some verbs change a little. Swipda, 'to be easy', becomes swiumyeon.",
+   "k": "tip",
+   "lead": 0
+  },
+  {
+   "id": "ko042",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 194.02,
+   "dur": 1.34,
+   "text": "시험이 쉬우면 좋겠어요.",
+   "sub": "시험이 쉬우면 좋겠어요. (siheomi swiumyeon jokesseoyo) – I hope the test is easy.",
+   "k": "tipko",
+   "lead": 0
+  },
+  {
+   "id": "en043",
+   "voice": "en",
+   "scene": 6,
+   "t0": 201.56,
+   "dur": 6.32,
+   "text": "Koreans often add the past tense inside: 았으면 or 었으면 좋겠어요.",
+   "sub": "Koreans often add the past tense inside: -asseumyeon or -eosseumyeon jokesseoyo.",
+   "k": "past",
+   "lead": 0
+  },
+  {
+   "id": "en044",
+   "voice": "en",
+   "scene": 6,
+   "t0": 208.38,
+   "dur": 4.88,
+   "text": "It sounds like a stronger, more heartfelt wish. 'I really hope.'",
+   "sub": "It sounds like a stronger, more heartfelt wish. 'I really hope.'",
+   "k": "strong",
+   "lead": 0
+  },
+  {
+   "id": "ko045",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 213.66,
+   "dur": 1.72,
+   "text": "시험에 합격했으면 좋겠어요.",
+   "sub": "시험에 합격했으면 좋겠어요. (siheome hapgyeokaesseumyeon jokesseoyo)",
+   "k": [
+    "pastko",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en046",
+   "voice": "en",
+   "scene": 6,
+   "t0": 215.78,
+   "dur": 2.07,
+   "text": "I really hope I pass the exam.",
+   "sub": "I really hope I pass the exam.",
+   "k": [
+    "pastm",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko047",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 218.75,
+   "dur": 1.72,
+   "text": "빨리 여름이 왔으면 좋겠어요.",
+   "sub": "빨리 여름이 왔으면 좋겠어요. (ppalli yeoreumi wasseumyeon jokesseoyo)",
+   "k": [
+    "pastko",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en048",
+   "voice": "en",
+   "scene": 6,
+   "t0": 220.87,
+   "dur": 2.08,
+   "text": "I wish summer would come soon.",
+   "sub": "I wish summer would come soon.",
+   "k": [
+    "pastm",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en049",
+   "voice": "en",
+   "scene": 7,
+   "t0": 229.15,
+   "dur": 3.56,
+   "text": "You may know 고 싶어요, 'I want to'. How is it different?",
+   "sub": "You may know -go sipeoyo, 'I want to'. How is it different?",
+   "k": "vs",
+   "lead": 0
+  },
+  {
+   "id": "en050",
+   "voice": "en",
+   "scene": 7,
+   "t0": 233.21,
+   "dur": 3.84,
+   "text": "고 싶어요 is about what you want to do yourself.",
+   "sub": "-go sipeoyo is about what you want to do yourself.",
+   "k": [
+    "vs",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko051",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 237.35,
+   "dur": 1.13,
+   "text": "한국에 가고 싶어요.",
+   "sub": "한국에 가고 싶어요. (hanguge gago sipeoyo) – I want to go to Korea.",
+   "k": [
+    "vsko",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en052",
+   "voice": "en",
+   "scene": 7,
+   "t0": 239.08,
+   "dur": 6.29,
+   "text": "으면 좋겠어요 is for things you can't fully control, like the weather, luck, or other people.",
+   "sub": "-(eu)myeon jokesseoyo is for things you can't fully control, like the weather, luck, or other people.",
+   "k": [
+    "vs",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko053",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 245.67,
+   "dur": 1.61,
+   "text": "당신이 행복하면 좋겠어요.",
+   "sub": "당신이 행복하면 좋겠어요. (dangsini haengbokamyeon jokesseoyo) – I hope you're happy.",
+   "k": [
+    "vsko",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en054",
+   "voice": "en",
+   "scene": 7,
+   "t0": 247.88,
+   "dur": 8.0,
+   "text": "And you can't say 'I want you to be happy' with 고 싶어요. For wishes about other people, use 으면 좋겠어요.",
+   "sub": "And you can't say 'I want you to be happy' with -go sipeoyo. For wishes about other people, use -(eu)myeon jokesseoyo.",
+   "k": "vs2",
+   "lead": 0
+  },
+  {
+   "id": "en055",
+   "voice": "en",
+   "scene": 8,
+   "t0": 262.08,
+   "dur": 8.16,
+   "text": "Your turn! When a verb appears, make the wish form yourself. Then listen and check.",
+   "sub": "Your turn! When a verb appears, make the wish form yourself. Then listen and check.",
+   "k": "rules",
+   "lead": 0
+  },
+  {
+   "id": "ko056",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 276.64,
+   "dur": 1.08,
+   "text": "오면 좋겠어요",
+   "sub": "오다 → 오면 좋겠어요 (omyeon jokesseoyo)",
+   "k": [
+    "pr",
+    0
+   ],
+   "lead": 3.4
+  },
+  {
+   "id": "ko057",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 283.52,
+   "dur": 1.16,
+   "text": "읽으면 좋겠어요",
+   "sub": "읽다 → 읽으면 좋겠어요 (ilgeumyeon jokesseoyo)",
+   "k": [
+    "pr",
+    1
+   ],
+   "lead": 3.4
+  },
+  {
+   "id": "ko058",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 290.48,
+   "dur": 1.12,
+   "text": "놀면 좋겠어요",
+   "sub": "놀다 → 놀면 좋겠어요 (nolmyeon jokesseoyo)",
+   "k": [
+    "pr",
+    2
+   ],
+   "lead": 3.4
+  },
+  {
+   "id": "ko059",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 297.4,
+   "dur": 1.12,
+   "text": "받으면 좋겠어요",
+   "sub": "받다 → 받으면 좋겠어요 (badeumyeon jokesseoyo)",
+   "k": [
+    "pr",
+    3
+   ],
+   "lead": 3.4
+  },
+  {
+   "id": "ko060",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 304.32,
+   "dur": 1.2,
+   "text": "만나면 좋겠어요",
+   "sub": "만나다 → 만나면 좋겠어요 (mannamyeon jokesseoyo)",
+   "k": [
+    "pr",
+    4
+   ],
+   "lead": 3.4
+  },
+  {
+   "id": "ko061",
+   "voice": "ko",
+   "scene": 8,
+   "t0": 311.32,
+   "dur": 1.1,
+   "text": "작으면 좋겠어요",
+   "sub": "작다 → 작으면 좋겠어요 (jageumyeon jokesseoyo)",
+   "k": [
+    "pr",
+    5
+   ],
+   "lead": 3.4
+  },
+  {
+   "id": "en062",
+   "voice": "en",
+   "scene": 8,
+   "t0": 313.62,
+   "dur": 3.76,
+   "text": "Well done! Pause the video and try them again if you need more time.",
+   "sub": "Well done! Pause the video and try them again if you need more time.",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en063",
+   "voice": "en",
+   "scene": 9,
+   "t0": 323.58,
+   "dur": 1.04,
+   "text": "Quiz time!",
+   "sub": "Quiz time!",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en064",
+   "voice": "en",
+   "scene": 9,
+   "t0": 325.42,
+   "dur": 3.44,
+   "text": "Question one: 먹다, to eat. Which is right?",
+   "sub": "Question one: meokda, to eat. Which is right?",
+   "k": [
+    "ask",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en065",
+   "voice": "en",
+   "scene": 9,
+   "t0": 333.36,
+   "dur": 7.41,
+   "text": "먹으면 좋겠어요! The stem ends in ㄱ, so we add 으.",
+   "sub": "Meogeumyeon jokesseoyo! The stem ends in giyeok, so we add eu.",
+   "k": [
+    "ans",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en066",
+   "voice": "en",
+   "scene": 9,
+   "t0": 341.77,
+   "dur": 3.66,
+   "text": "Question two: 살다, to live. Which is right?",
+   "sub": "Question two: salda, to live. Which is right?",
+   "k": [
+    "ask",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en067",
+   "voice": "en",
+   "scene": 9,
+   "t0": 349.93,
+   "dur": 3.6,
+   "text": "살면 좋겠어요! With ㄹ, there's no 으.",
+   "sub": "Salmyeon jokesseoyo! With rieul, there's no eu.",
+   "k": [
+    "ans",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en068",
+   "voice": "en",
+   "scene": 9,
+   "t0": 354.53,
+   "dur": 3.73,
+   "text": "Last one. How do you say: 'I hope it snows tomorrow'?",
+   "sub": "Last one. How do you say: 'I hope it snows tomorrow'?",
+   "k": [
+    "ask",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en069",
+   "voice": "en",
+   "scene": 9,
+   "t0": 363.76,
+   "dur": 0.58,
+   "text": "Like this:",
+   "sub": "Like this:",
+   "k": [
+    "ans",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko070",
+   "voice": "ko",
+   "scene": 9,
+   "t0": 364.54,
+   "dur": 1.662,
+   "text": "내일 눈이 오면 좋겠어요.",
+   "sub": "내일 눈이 오면 좋겠어요. (naeil nuni omyeon jokesseoyo)",
+   "k": [
+    "ansko",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en071",
+   "voice": "en",
+   "scene": 10,
+   "t0": 371.402,
+   "dur": 1.68,
+   "text": "Great job! Let's sum up.",
+   "sub": "Great job! Let's sum up.",
+   "k": "sum",
+   "lead": 0
+  },
+  {
+   "id": "en072",
+   "voice": "en",
+   "scene": 10,
+   "t0": 373.482,
+   "dur": 10.48,
+   "text": "Verb stem, plus 면 after a vowel or ㄹ, or 으면 after any other consonant, then 좋겠어요. That's 'I wish' or 'I hope'.",
+   "sub": "Verb stem, plus -myeon after a vowel or rieul, or -eumyeon after any other consonant, then jokesseoyo. That's 'I wish' or 'I hope'.",
+   "k": "sum2",
+   "lead": 0
+  },
+  {
+   "id": "en073",
+   "voice": "en",
+   "scene": 10,
+   "t0": 384.562,
+   "dur": 6.08,
+   "text": "Now it's your turn: write your own wish in the comments, with 으면 좋겠어요. I'll read them!",
+   "sub": "Now it's your turn: write your own wish in the comments, with -(eu)myeon jokesseoyo. I'll read them!",
+   "k": "comment",
+   "lead": 0
+  },
+  {
+   "id": "en074",
+   "voice": "en",
+   "scene": 10,
+   "t0": 391.242,
+   "dur": 3.75,
+   "text": "Don't forget to subscribe and like this video. See you in the next lesson!",
+   "sub": "Don't forget to subscribe and like this video. See you in the next lesson!",
+   "k": "bye",
+   "lead": 0
+  }
+ ],
+ "end": 396.792,
+ "dur": 408.792
+}

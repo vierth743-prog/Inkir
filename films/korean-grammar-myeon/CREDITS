@@ -1,0 +1,9 @@
+Korean Grammar: -(으)면 좋겠다 — credits
+
+Style: Lemo-Opuscar "Bauhaus Shapes" (github.com/lemomo-ai/lemo-opuscar); drawing kit shared with the course's Hangul lessons.
+Teacher voice and Korean models: ElevenLabs text-to-speech, voice Hessi (ID fO7cRyAPqxprQ3ZaVbnt), eleven_v3 and eleven_multilingual_v2
+(use is subject to the owner's ElevenLabs plan and terms).
+Music: original score (music/score.py) played with CC0 samples from the Lemo-Opuscar sampler library (VSCO 2 CE, VCSL, FreePats); see music/CREDITS.txt.
+Sound effects: synthesised in mix.py.
+Fonts: Jost (SIL OFL 1.1, fonts/OFL-jost.txt), Noto Sans KR (SIL OFL 1.1, fonts/OFL-notosanskr.txt).
+Topic: from the owner's study card ("-(으)면 좋겠다 · мечтательница"); the lesson, examples and characters are original.

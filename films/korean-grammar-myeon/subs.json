@@ -1,0 +1,377 @@
+[
+ {
+  "t0": 1.0,
+  "t1": 2.74,
+  "text": "Listen to this sentence."
+ },
+ {
+  "t0": 2.79,
+  "t1": 5.03,
+  "text": "일 안 해도 돈이 많으면 좋겠다."
+ },
+ {
+  "t0": 5.13,
+  "t1": 9.71,
+  "text": "It means: I wish I had lots of money, without working."
+ },
+ {
+  "t0": 9.81,
+  "t1": 17.17,
+  "text": "We all have dreams like that. Today you'll learn how to say 'I wish' and 'I hope' in Korean."
+ },
+ {
+  "t0": 17.27,
+  "t1": 20.33,
+  "text": "With one ending: -(eu)myeon joketda, -(으)면 좋겠다."
+ },
+ {
+  "t0": 20.43,
+  "t1": 26.13,
+  "text": "Meet the Dreamer. Every time she wishes for something, she uses this grammar."
+ },
+ {
+  "t0": 26.23,
+  "t1": 30.73,
+  "text": "By the end, you'll make your own wishes in Korean. Let's start!"
+ },
+ {
+  "t0": 36.43,
+  "t1": 38.86,
+  "text": "This ending has two parts."
+ },
+ {
+  "t0": 38.91,
+  "t1": 42.46,
+  "text": "The first part, -(eu)myeon, means 'if'."
+ },
+ {
+  "t0": 42.51,
+  "t1": 47.09,
+  "text": "The second part, joketda, means 'it would be good'."
+ },
+ {
+  "t0": 47.14,
+  "t1": 54.99,
+  "text": "Put them together: 'if this happens, it would be good.' And that is how Korean says: I wish, or I hope."
+ },
+ {
+  "t0": 55.19,
+  "t1": 61.62,
+  "text": "To use it, take a verb or an adjective, and drop the -da at the end. That's the stem."
+ },
+ {
+  "t0": 61.67,
+  "t1": 62.58,
+  "text": "가다 (gada) – to go → 가 (stem)"
+ },
+ {
+  "t0": 62.63,
+  "t1": 68.01,
+  "text": "Then look at the last letter of the stem. It tells you which ending to add."
+ },
+ {
+  "t0": 73.51,
+  "t1": 78.82,
+  "text": "Rule one: the stem ends in a vowel. Just add myeon joketda."
+ },
+ {
+  "t0": 78.87,
+  "t1": 80.21,
+  "text": "가다 → 가면 좋겠다 (gamyeon joketda)"
+ },
+ {
+  "t0": 80.26,
+  "t1": 82.06,
+  "text": "자다 → 자면 좋겠다 (jamyeon joketda)"
+ },
+ {
+  "t0": 82.13,
+  "t1": 89.36,
+  "text": "Rule two: the stem ends in a consonant, a batchim. Add eu first: eumyeon joketda."
+ },
+ {
+  "t0": 89.41,
+  "t1": 90.85,
+  "text": "먹다 → 먹으면 좋겠다 (meogeumyeon joketda)"
+ },
+ {
+  "t0": 90.9,
+  "t1": 92.7,
+  "text": "많다 → 많으면 좋겠다 (maneumyeon joketda)"
+ },
+ {
+  "t0": 92.82,
+  "t1": 100.45,
+  "text": "Rule three: the stem ends in rieul (ㄹ). Here, there's no eu. Just add myeon."
+ },
+ {
+  "t0": 100.5,
+  "t1": 101.98,
+  "text": "살다 → 살면 좋겠다 (salmyeon joketda)"
+ },
+ {
+  "t0": 102.03,
+  "t1": 103.83,
+  "text": "만들다 → 만들면 좋겠다 (mandeulmyeon joketda)"
+ },
+ {
+  "t0": 104.03,
+  "t1": 112.77,
+  "text": "So: a vowel or rieul takes myeon. Any other consonant takes eumyeon."
+ },
+ {
+  "t0": 118.47,
+  "t1": 124.44,
+  "text": "Joketda is the plain form. You use it when you talk to yourself, or write in a diary."
+ },
+ {
+  "t0": 124.49,
+  "t1": 128.59,
+  "text": "To talk to people politely, change it to jokesseoyo."
+ },
+ {
+  "t0": 128.64,
+  "t1": 129.99,
+  "text": "좋겠어요 (jokesseoyo) – polite"
+ },
+ {
+  "t0": 130.04,
+  "t1": 133.64,
+  "text": "With close friends, drop the yo: jokesseo."
+ },
+ {
+  "t0": 133.69,
+  "t1": 134.84,
+  "text": "좋겠어 (jokesseo) – casual"
+ },
+ {
+  "t0": 134.89,
+  "t1": 141.23,
+  "text": "In this lesson, we'll practise the polite form, jokesseoyo. It's the one you'll use most."
+ },
+ {
+  "t0": 146.73,
+  "t1": 151.23,
+  "text": "Now, everyday wishes. Listen to each sentence, then repeat it."
+ },
+ {
+  "t0": 151.63,
+  "t1": 153.75,
+  "text": "내일 날씨가 좋으면 좋겠어요. (naeil nalssiga joeumyeon jokesseoyo)"
+ },
+ {
+  "t0": 153.8,
+  "t1": 156.86,
+  "text": "I hope the weather is nice tomorrow."
+ },
+ {
+  "t0": 159.76,
+  "t1": 161.32,
+  "text": "한국에 가면 좋겠어요. (hanguge gamyeon jokesseoyo)"
+ },
+ {
+  "t0": 161.37,
+  "t1": 163.54,
+  "text": "I wish I could go to Korea."
+ },
+ {
+  "t0": 166.44,
+  "t1": 168.36,
+  "text": "주말에 푹 쉬면 좋겠어요. (jumare puk swimyeon jokesseoyo)"
+ },
+ {
+  "t0": 168.41,
+  "t1": 171.54,
+  "text": "I hope I can rest well this weekend."
+ },
+ {
+  "t0": 174.44,
+  "t1": 176.27,
+  "text": "내일 눈이 오면 좋겠어요. (naeil nuni omyeon jokesseoyo)"
+ },
+ {
+  "t0": 176.32,
+  "t1": 178.71,
+  "text": "I hope it snows tomorrow."
+ },
+ {
+  "t0": 181.61,
+  "t1": 183.68,
+  "text": "친구랑 같이 살면 좋겠어요. (chingurang gachi salmyeon jokesseoyo)"
+ },
+ {
+  "t0": 183.73,
+  "t1": 186.63,
+  "text": "I wish I could live with my friend."
+ },
+ {
+  "t0": 187.33,
+  "t1": 193.97,
+  "text": "One tip: some verbs change a little. Swipda, 'to be easy', becomes swiumyeon."
+ },
+ {
+  "t0": 194.02,
+  "t1": 195.86,
+  "text": "시험이 쉬우면 좋겠어요. (siheomi swiumyeon jokesseoyo) – I hope the test is easy."
+ },
+ {
+  "t0": 201.56,
+  "t1": 208.33,
+  "text": "Koreans often add the past tense inside: -asseumyeon or -eosseumyeon jokesseoyo."
+ },
+ {
+  "t0": 208.38,
+  "t1": 213.61,
+  "text": "It sounds like a stronger, more heartfelt wish. 'I really hope.'"
+ },
+ {
+  "t0": 213.66,
+  "t1": 215.73,
+  "text": "시험에 합격했으면 좋겠어요. (siheome hapgyeokaesseumyeon jokesseoyo)"
+ },
+ {
+  "t0": 215.78,
+  "t1": 218.35,
+  "text": "I really hope I pass the exam."
+ },
+ {
+  "t0": 218.75,
+  "t1": 220.82,
+  "text": "빨리 여름이 왔으면 좋겠어요. (ppalli yeoreumi wasseumyeon jokesseoyo)"
+ },
+ {
+  "t0": 220.87,
+  "t1": 223.45,
+  "text": "I wish summer would come soon."
+ },
+ {
+  "t0": 229.15,
+  "t1": 233.16,
+  "text": "You may know -go sipeoyo, 'I want to'. How is it different?"
+ },
+ {
+  "t0": 233.21,
+  "t1": 237.3,
+  "text": "-go sipeoyo is about what you want to do yourself."
+ },
+ {
+  "t0": 237.35,
+  "t1": 239.03,
+  "text": "한국에 가고 싶어요. (hanguge gago sipeoyo) – I want to go to Korea."
+ },
+ {
+  "t0": 239.08,
+  "t1": 245.62,
+  "text": "-(eu)myeon jokesseoyo is for things you can't fully control, like the weather, luck, or other people."
+ },
+ {
+  "t0": 245.67,
+  "t1": 247.78,
+  "text": "당신이 행복하면 좋겠어요. (dangsini haengbokamyeon jokesseoyo) – I hope you're happy."
+ },
+ {
+  "t0": 247.88,
+  "t1": 256.38,
+  "text": "And you can't say 'I want you to be happy' with -go sipeoyo. For wishes about other people, use -(eu)myeon jokesseoyo."
+ },
+ {
+  "t0": 262.08,
+  "t1": 270.74,
+  "text": "Your turn! When a verb appears, make the wish form yourself. Then listen and check."
+ },
+ {
+  "t0": 276.64,
+  "t1": 278.44,
+  "text": "오다 → 오면 좋겠어요 (omyeon jokesseoyo)"
+ },
+ {
+  "t0": 283.52,
+  "t1": 285.32,
+  "text": "읽다 → 읽으면 좋겠어요 (ilgeumyeon jokesseoyo)"
+ },
+ {
+  "t0": 290.48,
+  "t1": 292.28,
+  "text": "놀다 → 놀면 좋겠어요 (nolmyeon jokesseoyo)"
+ },
+ {
+  "t0": 297.4,
+  "t1": 299.2,
+  "text": "받다 → 받으면 좋겠어요 (badeumyeon jokesseoyo)"
+ },
+ {
+  "t0": 304.32,
+  "t1": 306.12,
+  "text": "만나다 → 만나면 좋겠어요 (mannamyeon jokesseoyo)"
+ },
+ {
+  "t0": 311.32,
+  "t1": 313.12,
+  "text": "작다 → 작으면 좋겠어요 (jageumyeon jokesseoyo)"
+ },
+ {
+  "t0": 313.62,
+  "t1": 317.88,
+  "text": "Well done! Pause the video and try them again if you need more time."
+ },
+ {
+  "t0": 323.58,
+  "t1": 325.37,
+  "text": "Quiz time!"
+ },
+ {
+  "t0": 325.42,
+  "t1": 329.36,
+  "text": "Question one: meokda, to eat. Which is right?"
+ },
+ {
+  "t0": 333.36,
+  "t1": 341.27,
+  "text": "Meogeumyeon jokesseoyo! The stem ends in giyeok, so we add eu."
+ },
+ {
+  "t0": 341.77,
+  "t1": 345.93,
+  "text": "Question two: salda, to live. Which is right?"
+ },
+ {
+  "t0": 349.93,
+  "t1": 354.03,
+  "text": "Salmyeon jokesseoyo! With rieul, there's no eu."
+ },
+ {
+  "t0": 354.53,
+  "t1": 358.76,
+  "text": "Last one. How do you say: 'I hope it snows tomorrow'?"
+ },
+ {
+  "t0": 363.76,
+  "t1": 364.49,
+  "text": "Like this:"
+ },
+ {
+  "t0": 364.54,
+  "t1": 366.702,
+  "text": "내일 눈이 오면 좋겠어요. (naeil nuni omyeon jokesseoyo)"
+ },
+ {
+  "t0": 371.402,
+  "t1": 373.432,
+  "text": "Great job! Let's sum up."
+ },
+ {
+  "t0": 373.482,
+  "t1": 384.462,
+  "text": "Verb stem, plus -myeon after a vowel or rieul, or -eumyeon after any other consonant, then jokesseoyo. That's 'I wish' or 'I hope'."
+ },
+ {
+  "t0": 384.562,
+  "t1": 391.142,
+  "text": "Now it's your turn: write your own wish in the comments, with -(eu)myeon jokesseoyo. I'll read them!"
+ },
+ {
+  "t0": 391.242,
+  "t1": 395.492,
+  "text": "Don't forget to subscribe and like this video. See you in the next lesson!"
+ }
+]
