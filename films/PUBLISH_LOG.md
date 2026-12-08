@@ -3,7 +3,7 @@
 Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go through vidIQ (free plan: 3 YouTube uploads per day, reset at midnight Pacific).
 
 ## Backlog (finished, not yet on YouTube) — publish one per day, oldest first, before the daily new video
-(empty)
+- films/nuraghi/nuraghi.mp4 — "7,000 Towers Left Behind #history #ancientcivilization" (Nuraghi of Sardinia, Risograph Print, 55 s). Uploaded to vidIQ (uploadId b7c48a89-3835-4140-949b-f0bf00aa5519); YouTube draft postId 002fb2f9-b39f-4783-9ae8-4e36e79ed09c was made for 2026-12-07 18:31 ET, but publishing was refused (permission denied), so nothing was scheduled. Update the draft's publishAt to a new time and publish.
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
@@ -19,4 +19,4 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - films/korean-lesson-1/korean-lesson-1.mp4 — Korean Lesson 1: made for the owner only. Never upload it.
 
 ## Topics and styles already used (do not repeat a topic; prefer a style not used recently)
-Mohenjo-daro (Blueprint) · Doggerland (3D Map Explainer) · Derinkuyu (Line-Art Cutaway) · Poverty Point (LiDAR Survey) · Çatalhöyük (Low-poly Isometric Island) · Korean lesson (Silkscreen Travel Poster) · Unfinished Obelisk, Aswan (Copperplate Engraving)
+Mohenjo-daro (Blueprint) · Doggerland (3D Map Explainer) · Derinkuyu (Line-Art Cutaway) · Poverty Point (LiDAR Survey) · Çatalhöyük (Low-poly Isometric Island) · Korean lesson (Silkscreen Travel Poster) · Unfinished Obelisk, Aswan (Copperplate Engraving) · Nuraghi, Sardinia (Risograph Print)
