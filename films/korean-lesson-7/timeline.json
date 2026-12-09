@@ -1,0 +1,1833 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "t0": 0.0,
+   "t1": 42.27,
+   "title": "WELCOME"
+  },
+  {
+   "n": 2,
+   "t0": 42.27,
+   "t1": 95.01,
+   "title": "THE EMPTY SEAT"
+  },
+  {
+   "n": 3,
+   "t0": 95.01,
+   "t1": 145.09,
+   "title": "THE HIDDEN SOUND COMES BACK"
+  },
+  {
+   "n": 4,
+   "t0": 145.09,
+   "t1": 186.172,
+   "title": "TWO EXCEPTIONS"
+  },
+  {
+   "n": 5,
+   "t0": 186.172,
+   "t1": 368.651,
+   "title": "30 REAL WORDS"
+  },
+  {
+   "n": 6,
+   "t0": 368.651,
+   "t1": 428.631,
+   "title": "PRONUNCIATION PRACTICE"
+  },
+  {
+   "n": 7,
+   "t0": 428.631,
+   "t1": 489.063,
+   "title": "MINI QUIZ"
+  },
+  {
+   "n": 8,
+   "t0": 489.063,
+   "t1": 522.533,
+   "title": "SEE YOU NEXT TIME"
+  }
+ ],
+ "lines": [
+  {
+   "id": "en000",
+   "voice": "en",
+   "scene": 1,
+   "t0": 1.0,
+   "dur": 2.63,
+   "text": "Here's a word you already know how to read.",
+   "sub": "Here's a word you already know how to read.",
+   "k": "look",
+   "lead": 0
+  },
+  {
+   "id": "en001",
+   "voice": "en",
+   "scene": 1,
+   "t0": 3.98,
+   "dur": 5.49,
+   "text": "음, 악. Two syllables, music. But listen to how a Korean says it.",
+   "sub": "Eum, ak. Two syllables, music. But listen to how a Korean says it.",
+   "k": "spell",
+   "lead": 0
+  },
+  {
+   "id": "ko002",
+   "voice": "ko",
+   "scene": 1,
+   "t0": 9.87,
+   "dur": 0.51,
+   "text": "음악",
+   "sub": "음악 – eumak (music)",
+   "k": "hko",
+   "lead": 0
+  },
+  {
+   "id": "en003",
+   "voice": "en",
+   "scene": 1,
+   "t0": 11.08,
+   "dur": 6.39,
+   "text": "Not 음-악. 으-막. The 미음 slid over into the next syllable.",
+   "sub": "Not eum-ak. Eu-mak. The m slid over into the next syllable.",
+   "k": "slide",
+   "lead": 0
+  },
+  {
+   "id": "en004",
+   "voice": "en",
+   "scene": 1,
+   "t0": 18.17,
+   "dur": 6.32,
+   "text": "Welcome back to our Korean course! You can now read every letter of Hangul, including the final consonants.",
+   "sub": "Welcome back to our Korean course! You can now read every letter of Hangul, including the final consonants.",
+   "k": "known",
+   "lead": 0
+  },
+  {
+   "id": "en005",
+   "voice": "en",
+   "scene": 1,
+   "t0": 25.09,
+   "dur": 7.52,
+   "text": "Today you'll learn the most important sound rule in Korean, called linking, and then read thirty real words.",
+   "sub": "Today you'll learn the most important sound rule in Korean, called linking, and then read thirty real words.",
+   "k": "goal",
+   "lead": 0
+  },
+  {
+   "id": "en006",
+   "voice": "en",
+   "scene": 1,
+   "t0": 33.21,
+   "dur": 5.28,
+   "text": "By the end, you'll read words like 한국어 and 일요일 the way Koreans say them.",
+   "sub": "By the end, you'll read words like hangugeo and iryoil the way Koreans say them.",
+   "k": "goal2",
+   "lead": 0
+  },
+  {
+   "id": "en007",
+   "voice": "en",
+   "scene": 1,
+   "t0": 39.19,
+   "dur": 0.88,
+   "text": "Let's start!",
+   "sub": "Let's start!",
+   "k": "go",
+   "lead": 0
+  },
+  {
+   "id": "en008",
+   "voice": "en",
+   "scene": 2,
+   "t0": 46.27,
+   "dur": 6.0,
+   "text": "Remember: at the start of a syllable, 이응 is silent. It just holds the seat.",
+   "sub": "Remember: at the start of a syllable, ㅇ is silent. It just holds the seat.",
+   "k": "seat",
+   "lead": 0
+  },
+  {
+   "id": "en009",
+   "voice": "en",
+   "scene": 2,
+   "t0": 52.87,
+   "dur": 9.36,
+   "text": "So when a syllable ends in a consonant, and the next one starts with that silent 이응, the consonant moves into the empty seat.",
+   "sub": "So when a syllable ends in a consonant, and the next one starts with that silent ㅇ, the consonant moves into the empty seat.",
+   "k": "rule",
+   "lead": 0
+  },
+  {
+   "id": "en010",
+   "voice": "en",
+   "scene": 2,
+   "t0": 62.93,
+   "dur": 4.79,
+   "text": "That's linking. You still write it the same way. You just say it smoothly.",
+   "sub": "That's linking. You still write it the same way. You just say it smoothly.",
+   "k": "write",
+   "lead": 0
+  },
+  {
+   "id": "en011",
+   "voice": "en",
+   "scene": 2,
+   "t0": 68.62,
+   "dur": 4.0,
+   "text": "음악: the 미음 moves over. 으막.",
+   "sub": "Eumak: the m moves over. Eu-mak.",
+   "k": [
+    "link",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko012",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 72.97,
+   "dur": 0.51,
+   "text": "음악",
+   "sub": "음악 [으막] – eumak (music)",
+   "k": [
+    "linkko",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en013",
+   "voice": "en",
+   "scene": 2,
+   "t0": 75.38,
+   "dur": 4.72,
+   "text": "한국어, Korean: the 기역 moves. 한구거.",
+   "sub": "Hangugeo, Korean: the k moves. Han-gu-geo.",
+   "k": [
+    "link",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko014",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 80.45,
+   "dur": 0.69,
+   "text": "한국어",
+   "sub": "한국어 [한구거] – hangugeo (the Korean language)",
+   "k": [
+    "linkko",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en015",
+   "voice": "en",
+   "scene": 2,
+   "t0": 83.04,
+   "dur": 2.72,
+   "text": "직업, a job: 지겁.",
+   "sub": "Jigeop, a job: ji-geop.",
+   "k": [
+    "link",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko016",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 86.11,
+   "dur": 0.46,
+   "text": "직업",
+   "sub": "직업 [지겁] – jigeop (job)",
+   "k": [
+    "linkko",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en017",
+   "voice": "en",
+   "scene": 2,
+   "t0": 88.47,
+   "dur": 2.96,
+   "text": "단어, a word: 다너.",
+   "sub": "Daneo, a word: da-neo.",
+   "k": [
+    "link",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko018",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 91.78,
+   "dur": 0.53,
+   "text": "단어",
+   "sub": "단어 [다너] – daneo (word)",
+   "k": [
+    "linkko",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en019",
+   "voice": "en",
+   "scene": 3,
+   "t0": 99.01,
+   "dur": 8.32,
+   "text": "Here's the best part. In the last lesson, 시옷 at the bottom sounded like 't'. 옷, clothes.",
+   "sub": "Here's the best part. In the last lesson, ㅅ at the bottom sounded like 't'. Ot, clothes.",
+   "k": "ot",
+   "lead": 0
+  },
+  {
+   "id": "ko020",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 107.68,
+   "dur": 0.36,
+   "text": "옷",
+   "sub": "옷 – ot (clothes)",
+   "k": "otko",
+   "lead": 0
+  },
+  {
+   "id": "en021",
+   "voice": "en",
+   "scene": 3,
+   "t0": 108.74,
+   "dur": 7.36,
+   "text": "But add a vowel after it, and the letter gets its real sound back. 옷이 becomes 오시.",
+   "sub": "But add a vowel after it, and the letter gets its real sound back. Os-i becomes o-si.",
+   "k": "osi",
+   "lead": 0
+  },
+  {
+   "id": "ko022",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 116.45,
+   "dur": 0.41,
+   "text": "옷이",
+   "sub": "옷이 [오시] – osi (the clothes)",
+   "k": "osiko",
+   "lead": 0
+  },
+  {
+   "id": "en023",
+   "voice": "en",
+   "scene": 3,
+   "t0": 118.06,
+   "dur": 7.44,
+   "text": "The same with 치읓. 꽃 is a flower. 꽃이 becomes 꼬치.",
+   "sub": "The same with ㅊ. Kkot is a flower. Kkot-i becomes kko-chi.",
+   "k": "kkot",
+   "lead": 0
+  },
+  {
+   "id": "ko024",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 125.85,
+   "dur": 0.29,
+   "text": "꽃",
+   "sub": "꽃 – kkot (flower)",
+   "k": "kkotko",
+   "lead": 0
+  },
+  {
+   "id": "ko025",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 126.74,
+   "dur": 0.61,
+   "text": "꽃이",
+   "sub": "꽃이 [꼬치] – kkochi (the flower)",
+   "k": "kkochiko",
+   "lead": 0
+  },
+  {
+   "id": "en026",
+   "voice": "en",
+   "scene": 3,
+   "t0": 128.55,
+   "dur": 6.0,
+   "text": "And a double letter moves as one. 있어요, 'there is', is said 이써요.",
+   "sub": "And a double letter moves as one. Isseoyo, 'there is', is said i-sseo-yo.",
+   "k": "iss",
+   "lead": 0
+  },
+  {
+   "id": "ko027",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 134.9,
+   "dur": 0.62,
+   "text": "있어요",
+   "sub": "있어요 [이써요] – isseoyo (there is)",
+   "k": "issko",
+   "lead": 0
+  },
+  {
+   "id": "en028",
+   "voice": "en",
+   "scene": 3,
+   "t0": 136.72,
+   "dur": 5.18,
+   "text": "You'll hear linking in almost every Korean sentence. 먹어요, 'I eat'.",
+   "sub": "You'll hear linking in almost every Korean sentence. Meogeoyo, 'I eat'.",
+   "k": "meog",
+   "lead": 0
+  },
+  {
+   "id": "ko029",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 142.25,
+   "dur": 0.64,
+   "text": "먹어요",
+   "sub": "먹어요 [머거요] – meogeoyo (I eat)",
+   "k": "meogko",
+   "lead": 0
+  },
+  {
+   "id": "en030",
+   "voice": "en",
+   "scene": 4,
+   "t0": 149.09,
+   "dur": 6.64,
+   "text": "Two letters don't follow the rule. Number one: 이응 at the bottom stays where it is.",
+   "sub": "Two letters don't follow the rule. Number one: ㅇ at the bottom stays where it is.",
+   "k": "ex1",
+   "lead": 0
+  },
+  {
+   "id": "en031",
+   "voice": "en",
+   "scene": 4,
+   "t0": 156.13,
+   "dur": 5.52,
+   "text": "고양이, a cat, is said 고-양-이. The 'ng' stays.",
+   "sub": "Goyangi, a cat, is said go-yang-i. The 'ng' stays.",
+   "k": "cat",
+   "lead": 0
+  },
+  {
+   "id": "ko032",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 162.0,
+   "dur": 0.882,
+   "text": "고양이",
+   "sub": "고양이 – goyangi (cat)",
+   "k": "catko",
+   "lead": 0
+  },
+  {
+   "id": "ko033",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 163.582,
+   "dur": 0.59,
+   "text": "영어",
+   "sub": "영어 – yeongeo (English)",
+   "k": "engko",
+   "lead": 0
+  },
+  {
+   "id": "en034",
+   "voice": "en",
+   "scene": 4,
+   "t0": 165.372,
+   "dur": 7.55,
+   "text": "Number two: 히읗 at the bottom goes silent before a vowel. It doesn't move. It just disappears.",
+   "sub": "Number two: ㅎ at the bottom goes silent before a vowel. It doesn't move. It just disappears.",
+   "k": "ex2",
+   "lead": 0
+  },
+  {
+   "id": "en035",
+   "voice": "en",
+   "scene": 4,
+   "t0": 173.322,
+   "dur": 3.52,
+   "text": "좋아요, 'it's good', is said 조아요.",
+   "sub": "Joayo, 'it's good', is said jo-a-yo.",
+   "k": "joa",
+   "lead": 0
+  },
+  {
+   "id": "ko036",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 177.192,
+   "dur": 0.61,
+   "text": "좋아요",
+   "sub": "좋아요 [조아요] – joayo (it's good)",
+   "k": "joako",
+   "lead": 0
+  },
+  {
+   "id": "en037",
+   "voice": "en",
+   "scene": 4,
+   "t0": 178.502,
+   "dur": 4.64,
+   "text": "And 많이, 'a lot': the 히읗 is silent, and the 니은 moves over.",
+   "sub": "And mani, 'a lot': the ㅎ is silent, and the n moves over.",
+   "k": "mani",
+   "lead": 0
+  },
+  {
+   "id": "ko038",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 183.492,
+   "dur": 0.48,
+   "text": "많이",
+   "sub": "많이 [마니] – mani (a lot)",
+   "k": "maniko",
+   "lead": 0
+  },
+  {
+   "id": "en039",
+   "voice": "en",
+   "scene": 5,
+   "t0": 190.172,
+   "dur": 6.48,
+   "text": "Now, thirty real words. Read each one out loud first. Then listen and check.",
+   "sub": "Now, thirty real words. Read each one out loud first. Then listen and check.",
+   "k": "words",
+   "lead": 0
+  },
+  {
+   "id": "en040",
+   "voice": "en",
+   "scene": 5,
+   "t0": 197.652,
+   "dur": 4.24,
+   "text": "Set one: ten words with no final consonant. Easy start.",
+   "sub": "Set one: ten words with no final consonant. Easy start.",
+   "k": [
+    "set",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko041",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 205.292,
+   "dur": 0.42,
+   "text": "우유",
+   "sub": "우유 (uyu) – milk",
+   "k": [
+    "w",
+    0,
+    0
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en042",
+   "voice": "en",
+   "scene": 5,
+   "t0": 206.012,
+   "dur": 0.64,
+   "text": "Milk.",
+   "sub": "Milk.",
+   "k": [
+    "wm",
+    0,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko043",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 210.152,
+   "dur": 0.47,
+   "text": "커피",
+   "sub": "커피 (keopi) – coffee",
+   "k": [
+    "w",
+    0,
+    1
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en044",
+   "voice": "en",
+   "scene": 5,
+   "t0": 210.922,
+   "dur": 0.71,
+   "text": "Coffee.",
+   "sub": "Coffee.",
+   "k": [
+    "wm",
+    0,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko045",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 215.132,
+   "dur": 0.58,
+   "text": "바나나",
+   "sub": "바나나 (banana) – banana",
+   "k": [
+    "w",
+    0,
+    2
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en046",
+   "voice": "en",
+   "scene": 5,
+   "t0": 216.012,
+   "dur": 0.67,
+   "text": "Banana.",
+   "sub": "Banana.",
+   "k": [
+    "wm",
+    0,
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko047",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 220.182,
+   "dur": 0.59,
+   "text": "사과",
+   "sub": "사과 (sagwa) – apple",
+   "k": [
+    "w",
+    0,
+    3
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en048",
+   "voice": "en",
+   "scene": 5,
+   "t0": 221.072,
+   "dur": 0.53,
+   "text": "Apple.",
+   "sub": "Apple.",
+   "k": [
+    "wm",
+    0,
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko049",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 225.102,
+   "dur": 0.48,
+   "text": "나무",
+   "sub": "나무 (namu) – tree",
+   "k": [
+    "w",
+    0,
+    4
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en050",
+   "voice": "en",
+   "scene": 5,
+   "t0": 225.882,
+   "dur": 0.56,
+   "text": "Tree.",
+   "sub": "Tree.",
+   "k": [
+    "wm",
+    0,
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko051",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 229.942,
+   "dur": 0.53,
+   "text": "바다",
+   "sub": "바다 (bada) – sea",
+   "k": [
+    "w",
+    0,
+    5
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en052",
+   "voice": "en",
+   "scene": 5,
+   "t0": 230.772,
+   "dur": 0.64,
+   "text": "Sea.",
+   "sub": "Sea.",
+   "k": [
+    "wm",
+    0,
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko053",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 234.912,
+   "dur": 0.849,
+   "text": "모자",
+   "sub": "모자 (moja) – hat",
+   "k": [
+    "w",
+    0,
+    6
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en054",
+   "voice": "en",
+   "scene": 5,
+   "t0": 236.061,
+   "dur": 0.48,
+   "text": "Hat.",
+   "sub": "Hat.",
+   "k": [
+    "wm",
+    0,
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko055",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 240.041,
+   "dur": 0.49,
+   "text": "노래",
+   "sub": "노래 (norae) – song",
+   "k": [
+    "w",
+    0,
+    7
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en056",
+   "voice": "en",
+   "scene": 5,
+   "t0": 240.831,
+   "dur": 1.28,
+   "text": "Song.",
+   "sub": "Song.",
+   "k": [
+    "wm",
+    0,
+    7
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko057",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 245.611,
+   "dur": 0.6,
+   "text": "머리",
+   "sub": "머리 (meori) – head",
+   "k": [
+    "w",
+    0,
+    8
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en058",
+   "voice": "en",
+   "scene": 5,
+   "t0": 246.511,
+   "dur": 0.64,
+   "text": "Head.",
+   "sub": "Head.",
+   "k": [
+    "wm",
+    0,
+    8
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko059",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 250.651,
+   "dur": 0.5,
+   "text": "지도",
+   "sub": "지도 (jido) – map",
+   "k": [
+    "w",
+    0,
+    9
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en060",
+   "voice": "en",
+   "scene": 5,
+   "t0": 251.451,
+   "dur": 1.04,
+   "text": "Map.",
+   "sub": "Map.",
+   "k": [
+    "wm",
+    0,
+    9
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en061",
+   "voice": "en",
+   "scene": 5,
+   "t0": 254.091,
+   "dur": 3.44,
+   "text": "Set two: ten words with final consonants.",
+   "sub": "Set two: ten words with final consonants.",
+   "k": [
+    "set",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko062",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 260.931,
+   "dur": 0.56,
+   "text": "사람",
+   "sub": "사람 (saram) – person",
+   "k": [
+    "w",
+    1,
+    0
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en063",
+   "voice": "en",
+   "scene": 5,
+   "t0": 261.791,
+   "dur": 0.64,
+   "text": "Person.",
+   "sub": "Person.",
+   "k": [
+    "wm",
+    1,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko064",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 265.931,
+   "dur": 0.45,
+   "text": "이름",
+   "sub": "이름 (ireum) – name",
+   "k": [
+    "w",
+    1,
+    1
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en065",
+   "voice": "en",
+   "scene": 5,
+   "t0": 266.681,
+   "dur": 0.96,
+   "text": "Name.",
+   "sub": "Name.",
+   "k": [
+    "wm",
+    1,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko066",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 271.141,
+   "dur": 0.47,
+   "text": "엄마",
+   "sub": "엄마 (eomma) – mom",
+   "k": [
+    "w",
+    1,
+    2
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en067",
+   "voice": "en",
+   "scene": 5,
+   "t0": 271.911,
+   "dur": 0.48,
+   "text": "Mom.",
+   "sub": "Mom.",
+   "k": [
+    "wm",
+    1,
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko068",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 275.891,
+   "dur": 0.61,
+   "text": "가방",
+   "sub": "가방 (gabang) – bag",
+   "k": [
+    "w",
+    1,
+    3
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en069",
+   "voice": "en",
+   "scene": 5,
+   "t0": 276.801,
+   "dur": 0.37,
+   "text": "Bag.",
+   "sub": "Bag.",
+   "k": [
+    "wm",
+    1,
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko070",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 280.671,
+   "dur": 0.62,
+   "text": "선물",
+   "sub": "선물 (seonmul) – gift",
+   "k": [
+    "w",
+    1,
+    4
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en071",
+   "voice": "en",
+   "scene": 5,
+   "t0": 281.591,
+   "dur": 0.56,
+   "text": "Gift.",
+   "sub": "Gift.",
+   "k": [
+    "wm",
+    1,
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko072",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 285.651,
+   "dur": 0.6,
+   "text": "서울",
+   "sub": "서울 (Seoul) – Seoul",
+   "k": [
+    "w",
+    1,
+    5
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en073",
+   "voice": "en",
+   "scene": 5,
+   "t0": 286.551,
+   "dur": 0.56,
+   "text": "Seoul.",
+   "sub": "Seoul.",
+   "k": [
+    "wm",
+    1,
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko074",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 290.611,
+   "dur": 0.62,
+   "text": "한글",
+   "sub": "한글 (Hangeul) – the Korean alphabet",
+   "k": [
+    "w",
+    1,
+    6
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en075",
+   "voice": "en",
+   "scene": 5,
+   "t0": 291.531,
+   "dur": 2.0,
+   "text": "The Korean alphabet.",
+   "sub": "The Korean alphabet.",
+   "k": [
+    "wm",
+    1,
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko076",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 297.031,
+   "dur": 0.61,
+   "text": "수박",
+   "sub": "수박 (subak) – watermelon",
+   "k": [
+    "w",
+    1,
+    7
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en077",
+   "voice": "en",
+   "scene": 5,
+   "t0": 297.941,
+   "dur": 0.87,
+   "text": "Watermelon.",
+   "sub": "Watermelon.",
+   "k": [
+    "wm",
+    1,
+    7
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko078",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 302.311,
+   "dur": 0.6,
+   "text": "편지",
+   "sub": "편지 (pyeonji) – letter",
+   "k": [
+    "w",
+    1,
+    8
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en079",
+   "voice": "en",
+   "scene": 5,
+   "t0": 303.211,
+   "dur": 0.54,
+   "text": "Letter.",
+   "sub": "Letter.",
+   "k": [
+    "wm",
+    1,
+    8
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko080",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 307.251,
+   "dur": 0.73,
+   "text": "냉장고",
+   "sub": "냉장고 (naengjanggo) – fridge",
+   "k": [
+    "w",
+    1,
+    9
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en081",
+   "voice": "en",
+   "scene": 5,
+   "t0": 308.281,
+   "dur": 0.64,
+   "text": "Fridge.",
+   "sub": "Fridge.",
+   "k": [
+    "wm",
+    1,
+    9
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en082",
+   "voice": "en",
+   "scene": 5,
+   "t0": 310.521,
+   "dur": 4.56,
+   "text": "Set three: ten words with linking. Remember to slide the consonant over!",
+   "sub": "Set three: ten words with linking. Remember to slide the consonant over!",
+   "k": [
+    "set",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko083",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 318.481,
+   "dur": 0.51,
+   "text": "음악",
+   "sub": "음악 [으막] (eumak) – music",
+   "k": [
+    "w",
+    2,
+    0
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en084",
+   "voice": "en",
+   "scene": 5,
+   "t0": 319.291,
+   "dur": 0.64,
+   "text": "Music.",
+   "sub": "Music.",
+   "k": [
+    "wm",
+    2,
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko085",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 323.431,
+   "dur": 0.69,
+   "text": "한국어",
+   "sub": "한국어 [한구거] (hangugeo) – Korean",
+   "k": [
+    "w",
+    2,
+    1
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en086",
+   "voice": "en",
+   "scene": 5,
+   "t0": 324.421,
+   "dur": 0.72,
+   "text": "Korean.",
+   "sub": "Korean.",
+   "k": [
+    "wm",
+    2,
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko087",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 328.641,
+   "dur": 0.46,
+   "text": "직업",
+   "sub": "직업 [지겁] (jigeop) – job",
+   "k": [
+    "w",
+    2,
+    2
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en088",
+   "voice": "en",
+   "scene": 5,
+   "t0": 329.401,
+   "dur": 0.55,
+   "text": "Job.",
+   "sub": "Job.",
+   "k": [
+    "wm",
+    2,
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko089",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 333.451,
+   "dur": 0.53,
+   "text": "단어",
+   "sub": "단어 [다너] (daneo) – word",
+   "k": [
+    "w",
+    2,
+    3
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en090",
+   "voice": "en",
+   "scene": 5,
+   "t0": 334.281,
+   "dur": 1.09,
+   "text": "Word.",
+   "sub": "Word.",
+   "k": [
+    "wm",
+    2,
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko091",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 338.871,
+   "dur": 0.61,
+   "text": "발음",
+   "sub": "발음 [바름] (bareum) – pronunciation",
+   "k": [
+    "w",
+    2,
+    4
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en092",
+   "voice": "en",
+   "scene": 5,
+   "t0": 339.781,
+   "dur": 1.07,
+   "text": "Pronunciation.",
+   "sub": "Pronunciation.",
+   "k": [
+    "wm",
+    2,
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko093",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 344.351,
+   "dur": 0.59,
+   "text": "일요일",
+   "sub": "일요일 [이료일] (iryoil) – Sunday",
+   "k": [
+    "w",
+    2,
+    5
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en094",
+   "voice": "en",
+   "scene": 5,
+   "t0": 345.241,
+   "dur": 0.58,
+   "text": "Sunday.",
+   "sub": "Sunday.",
+   "k": [
+    "wm",
+    2,
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko095",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 349.321,
+   "dur": 0.63,
+   "text": "금요일",
+   "sub": "금요일 [그묘일] (geumyoil) – Friday",
+   "k": [
+    "w",
+    2,
+    6
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en096",
+   "voice": "en",
+   "scene": 5,
+   "t0": 350.251,
+   "dur": 0.96,
+   "text": "Friday.",
+   "sub": "Friday.",
+   "k": [
+    "wm",
+    2,
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko097",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 354.711,
+   "dur": 0.56,
+   "text": "웃어요",
+   "sub": "웃어요 [우서요] (useoyo) – laugh",
+   "k": [
+    "w",
+    2,
+    7
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en098",
+   "voice": "en",
+   "scene": 5,
+   "t0": 355.571,
+   "dur": 0.56,
+   "text": "Laugh.",
+   "sub": "Laugh.",
+   "k": [
+    "wm",
+    2,
+    7
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko099",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 359.631,
+   "dur": 0.64,
+   "text": "먹어요",
+   "sub": "먹어요 [머거요] (meogeoyo) – eat",
+   "k": [
+    "w",
+    2,
+    8
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en100",
+   "voice": "en",
+   "scene": 5,
+   "t0": 360.571,
+   "dur": 0.62,
+   "text": "Eat.",
+   "sub": "Eat.",
+   "k": [
+    "wm",
+    2,
+    8
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko101",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 364.691,
+   "dur": 0.62,
+   "text": "있어요",
+   "sub": "있어요 [이써요] (isseoyo) – there is",
+   "k": [
+    "w",
+    2,
+    9
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en102",
+   "voice": "en",
+   "scene": 5,
+   "t0": 365.611,
+   "dur": 0.64,
+   "text": "There is.",
+   "sub": "There is.",
+   "k": [
+    "wm",
+    2,
+    9
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en103",
+   "voice": "en",
+   "scene": 6,
+   "t0": 372.651,
+   "dur": 5.99,
+   "text": "Your turn. Each word links into a little ending. Say it first, then listen and check.",
+   "sub": "Your turn. Each word links into a little ending. Say it first, then listen and check.",
+   "k": "rules",
+   "lead": 0
+  },
+  {
+   "id": "ko104",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 384.041,
+   "dur": 0.44,
+   "text": "집에",
+   "sub": "집에 [지베] – jibe (at home)",
+   "k": [
+    "quiz",
+    0
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "ko105",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 389.281,
+   "dur": 0.52,
+   "text": "밖에",
+   "sub": "밖에 [바께] – bakke (outside)",
+   "k": [
+    "quiz",
+    1
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "ko106",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 394.601,
+   "dur": 0.45,
+   "text": "앞에",
+   "sub": "앞에 [아페] – ape (in front)",
+   "k": [
+    "quiz",
+    2
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "ko107",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 399.851,
+   "dur": 0.53,
+   "text": "책을",
+   "sub": "책을 [채글] – chaegeul (the book)",
+   "k": [
+    "quiz",
+    3
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "ko108",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 405.181,
+   "dur": 0.43,
+   "text": "물이",
+   "sub": "물이 [무리] – muri (the water)",
+   "k": [
+    "quiz",
+    4
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "ko109",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 410.411,
+   "dur": 0.47,
+   "text": "손이",
+   "sub": "손이 [소니] – soni (the hand)",
+   "k": [
+    "quiz",
+    5
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "ko110",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 415.681,
+   "dur": 0.59,
+   "text": "밥을",
+   "sub": "밥을 [바블] – babeul (the rice)",
+   "k": [
+    "quiz",
+    6
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "ko111",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 421.071,
+   "dur": 0.75,
+   "text": "좋아해요",
+   "sub": "좋아해요 [조아해요] – joahaeyo (I like it)",
+   "k": [
+    "quiz",
+    7
+   ],
+   "lead": 2.4
+  },
+  {
+   "id": "en112",
+   "voice": "en",
+   "scene": 6,
+   "t0": 423.021,
+   "dur": 3.41,
+   "text": "Well done! Pause and try them again if you need more time.",
+   "sub": "Well done! Pause and try them again if you need more time.",
+   "k": "done",
+   "lead": 0
+  },
+  {
+   "id": "en113",
+   "voice": "en",
+   "scene": 7,
+   "t0": 432.631,
+   "dur": 1.66,
+   "text": "Let's test what you learned!",
+   "sub": "Let's test what you learned!",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en114",
+   "voice": "en",
+   "scene": 7,
+   "t0": 435.091,
+   "dur": 3.66,
+   "text": "Question one: how do Koreans say this word, 'music'?",
+   "sub": "Question one: how do Koreans say this word, 'music'?",
+   "k": [
+    "ask",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en115",
+   "voice": "en",
+   "scene": 7,
+   "t0": 443.751,
+   "dur": 2.08,
+   "text": "으막! The 미음 slides over.",
+   "sub": "Eu-mak! The m slides over.",
+   "k": [
+    "ans",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko116",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 446.031,
+   "dur": 0.51,
+   "text": "음악",
+   "sub": "음악 [으막] – eumak",
+   "k": [
+    "ans",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en117",
+   "voice": "en",
+   "scene": 7,
+   "t0": 447.841,
+   "dur": 3.12,
+   "text": "Question two: how do you say 'the clothes'?",
+   "sub": "Question two: how do you say 'the clothes'?",
+   "k": [
+    "ask",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en118",
+   "voice": "en",
+   "scene": 7,
+   "t0": 455.961,
+   "dur": 3.44,
+   "text": "오시! The 시옷 gets its real sound back.",
+   "sub": "O-si! The ㅅ gets its real sound back.",
+   "k": [
+    "ans",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko119",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 459.601,
+   "dur": 0.41,
+   "text": "옷이",
+   "sub": "옷이 [오시] – osi",
+   "k": [
+    "ans",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en120",
+   "voice": "en",
+   "scene": 7,
+   "t0": 461.311,
+   "dur": 3.92,
+   "text": "Question three: listen. Which word did you hear?",
+   "sub": "Question three: listen. Which word did you hear?",
+   "k": [
+    "ask",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko121",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 465.631,
+   "dur": 0.61,
+   "text": "좋아요",
+   "sub": "?",
+   "k": [
+    "play",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en122",
+   "voice": "en",
+   "scene": 7,
+   "t0": 470.741,
+   "dur": 2.39,
+   "text": "좋아요! The 히읗 is silent.",
+   "sub": "Joayo! The ㅎ is silent.",
+   "k": [
+    "ans",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko123",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 473.331,
+   "dur": 0.61,
+   "text": "좋아요",
+   "sub": "좋아요 [조아요] – joayo",
+   "k": [
+    "ans",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en124",
+   "voice": "en",
+   "scene": 7,
+   "t0": 475.241,
+   "dur": 2.76,
+   "text": "Last one. Which word means 'cat'?",
+   "sub": "Last one. Which word means 'cat'?",
+   "k": [
+    "ask",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en125",
+   "voice": "en",
+   "scene": 7,
+   "t0": 483.001,
+   "dur": 2.88,
+   "text": "고양이! And the 'ng' stays.",
+   "sub": "Goyangi! And the 'ng' stays.",
+   "k": [
+    "ans",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko126",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 486.081,
+   "dur": 0.882,
+   "text": "고양이",
+   "sub": "고양이 – goyangi",
+   "k": [
+    "ans",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en127",
+   "voice": "en",
+   "scene": 8,
+   "t0": 492.063,
+   "dur": 6.56,
+   "text": "Great job! One rule today: a final consonant slides into the empty 이응 seat.",
+   "sub": "Great job! One rule today: a final consonant slides into the empty ㅇ seat.",
+   "k": "sum",
+   "lead": 0
+  },
+  {
+   "id": "en128",
+   "voice": "en",
+   "scene": 8,
+   "t0": 499.223,
+   "dur": 8.48,
+   "text": "Except 이응, which stays, and 히읗, which goes silent. And you read thirty real words!",
+   "sub": "Except ㅇ, which stays, and ㅎ, which goes silent. And you read thirty real words!",
+   "k": "sum2",
+   "lead": 0
+  },
+  {
+   "id": "en129",
+   "voice": "en",
+   "scene": 8,
+   "t0": 508.403,
+   "dur": 5.73,
+   "text": "In our next lesson, you'll start speaking: 안녕하세요, 감사합니다, and how to say goodbye.",
+   "sub": "In our next lesson, you'll start speaking: annyeonghaseyo, gamsahamnida, and how to say goodbye.",
+   "k": "next",
+   "lead": 0
+  },
+  {
+   "id": "en130",
+   "voice": "en",
+   "scene": 8,
+   "t0": 514.733,
+   "dur": 6.0,
+   "text": "Don't forget to subscribe, like this video, and join us for Lesson Eight. See you next time!",
+   "sub": "Don't forget to subscribe, like this video, and join us for Lesson Eight. See you next time!",
+   "k": "bye",
+   "lead": 0
+  }
+ ],
+ "end": 522.533,
+ "dur": 536.533
+}

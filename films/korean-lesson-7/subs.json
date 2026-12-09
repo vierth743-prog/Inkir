@@ -1,0 +1,657 @@
+[
+ {
+  "t0": 1.0,
+  "t1": 4.13,
+  "text": "Here's a word you already know how to read."
+ },
+ {
+  "t0": 3.98,
+  "t1": 9.97,
+  "text": "Eum, ak. Two syllables, music. But listen to how a Korean says it."
+ },
+ {
+  "t0": 9.87,
+  "t1": 11.67,
+  "text": "음악 – eumak (music)"
+ },
+ {
+  "t0": 11.08,
+  "t1": 17.97,
+  "text": "Not eum-ak. Eu-mak. The m slid over into the next syllable."
+ },
+ {
+  "t0": 18.17,
+  "t1": 24.99,
+  "text": "Welcome back to our Korean course! You can now read every letter of Hangul, including the final consonants."
+ },
+ {
+  "t0": 25.09,
+  "t1": 33.11,
+  "text": "Today you'll learn the most important sound rule in Korean, called linking, and then read thirty real words."
+ },
+ {
+  "t0": 33.21,
+  "t1": 38.99,
+  "text": "By the end, you'll read words like hangugeo and iryoil the way Koreans say them."
+ },
+ {
+  "t0": 39.19,
+  "t1": 40.99,
+  "text": "Let's start!"
+ },
+ {
+  "t0": 46.27,
+  "t1": 52.77,
+  "text": "Remember: at the start of a syllable, ㅇ is silent. It just holds the seat."
+ },
+ {
+  "t0": 52.87,
+  "t1": 62.73,
+  "text": "So when a syllable ends in a consonant, and the next one starts with that silent ㅇ, the consonant moves into the empty seat."
+ },
+ {
+  "t0": 62.93,
+  "t1": 68.22,
+  "text": "That's linking. You still write it the same way. You just say it smoothly."
+ },
+ {
+  "t0": 68.62,
+  "t1": 73.12,
+  "text": "Eumak: the m moves over. Eu-mak."
+ },
+ {
+  "t0": 72.97,
+  "t1": 74.77,
+  "text": "음악 [으막] – eumak (music)"
+ },
+ {
+  "t0": 75.38,
+  "t1": 80.6,
+  "text": "Hangugeo, Korean: the k moves. Han-gu-geo."
+ },
+ {
+  "t0": 80.45,
+  "t1": 82.25,
+  "text": "한국어 [한구거] – hangugeo (the Korean language)"
+ },
+ {
+  "t0": 83.04,
+  "t1": 86.26,
+  "text": "Jigeop, a job: ji-geop."
+ },
+ {
+  "t0": 86.11,
+  "t1": 87.91,
+  "text": "직업 [지겁] – jigeop (job)"
+ },
+ {
+  "t0": 88.47,
+  "t1": 91.93,
+  "text": "Daneo, a word: da-neo."
+ },
+ {
+  "t0": 91.78,
+  "t1": 93.58,
+  "text": "단어 [다너] – daneo (word)"
+ },
+ {
+  "t0": 99.01,
+  "t1": 107.83,
+  "text": "Here's the best part. In the last lesson, ㅅ at the bottom sounded like 't'. Ot, clothes."
+ },
+ {
+  "t0": 107.68,
+  "t1": 109.48,
+  "text": "옷 – ot (clothes)"
+ },
+ {
+  "t0": 108.74,
+  "t1": 116.6,
+  "text": "But add a vowel after it, and the letter gets its real sound back. Os-i becomes o-si."
+ },
+ {
+  "t0": 116.45,
+  "t1": 118.25,
+  "text": "옷이 [오시] – osi (the clothes)"
+ },
+ {
+  "t0": 118.06,
+  "t1": 126.0,
+  "text": "The same with ㅊ. Kkot is a flower. Kkot-i becomes kko-chi."
+ },
+ {
+  "t0": 125.85,
+  "t1": 127.65,
+  "text": "꽃 – kkot (flower)"
+ },
+ {
+  "t0": 126.74,
+  "t1": 128.54,
+  "text": "꽃이 [꼬치] – kkochi (the flower)"
+ },
+ {
+  "t0": 128.55,
+  "t1": 135.05,
+  "text": "And a double letter moves as one. Isseoyo, 'there is', is said i-sseo-yo."
+ },
+ {
+  "t0": 134.9,
+  "t1": 136.7,
+  "text": "있어요 [이써요] – isseoyo (there is)"
+ },
+ {
+  "t0": 136.72,
+  "t1": 142.4,
+  "text": "You'll hear linking in almost every Korean sentence. Meogeoyo, 'I eat'."
+ },
+ {
+  "t0": 142.25,
+  "t1": 144.05,
+  "text": "먹어요 [머거요] – meogeoyo (I eat)"
+ },
+ {
+  "t0": 149.09,
+  "t1": 156.23,
+  "text": "Two letters don't follow the rule. Number one: ㅇ at the bottom stays where it is."
+ },
+ {
+  "t0": 156.13,
+  "t1": 162.15,
+  "text": "Goyangi, a cat, is said go-yang-i. The 'ng' stays."
+ },
+ {
+  "t0": 162.0,
+  "t1": 163.8,
+  "text": "고양이 – goyangi (cat)"
+ },
+ {
+  "t0": 163.582,
+  "t1": 165.382,
+  "text": "영어 – yeongeo (English)"
+ },
+ {
+  "t0": 165.372,
+  "t1": 173.422,
+  "text": "Number two: ㅎ at the bottom goes silent before a vowel. It doesn't move. It just disappears."
+ },
+ {
+  "t0": 173.322,
+  "t1": 177.342,
+  "text": "Joayo, 'it's good', is said jo-a-yo."
+ },
+ {
+  "t0": 177.192,
+  "t1": 178.992,
+  "text": "좋아요 [조아요] – joayo (it's good)"
+ },
+ {
+  "t0": 178.502,
+  "t1": 183.642,
+  "text": "And mani, 'a lot': the ㅎ is silent, and the n moves over."
+ },
+ {
+  "t0": 183.492,
+  "t1": 185.292,
+  "text": "많이 [마니] – mani (a lot)"
+ },
+ {
+  "t0": 190.172,
+  "t1": 197.152,
+  "text": "Now, thirty real words. Read each one out loud first. Then listen and check."
+ },
+ {
+  "t0": 197.652,
+  "t1": 202.392,
+  "text": "Set one: ten words with no final consonant. Easy start."
+ },
+ {
+  "t0": 205.292,
+  "t1": 207.092,
+  "text": "우유 (uyu) – milk"
+ },
+ {
+  "t0": 206.012,
+  "t1": 207.812,
+  "text": "Milk."
+ },
+ {
+  "t0": 210.152,
+  "t1": 211.952,
+  "text": "커피 (keopi) – coffee"
+ },
+ {
+  "t0": 210.922,
+  "t1": 212.722,
+  "text": "Coffee."
+ },
+ {
+  "t0": 215.132,
+  "t1": 216.932,
+  "text": "바나나 (banana) – banana"
+ },
+ {
+  "t0": 216.012,
+  "t1": 217.812,
+  "text": "Banana."
+ },
+ {
+  "t0": 220.182,
+  "t1": 221.982,
+  "text": "사과 (sagwa) – apple"
+ },
+ {
+  "t0": 221.072,
+  "t1": 222.872,
+  "text": "Apple."
+ },
+ {
+  "t0": 225.102,
+  "t1": 226.902,
+  "text": "나무 (namu) – tree"
+ },
+ {
+  "t0": 225.882,
+  "t1": 227.682,
+  "text": "Tree."
+ },
+ {
+  "t0": 229.942,
+  "t1": 231.742,
+  "text": "바다 (bada) – sea"
+ },
+ {
+  "t0": 230.772,
+  "t1": 232.572,
+  "text": "Sea."
+ },
+ {
+  "t0": 234.912,
+  "t1": 236.712,
+  "text": "모자 (moja) – hat"
+ },
+ {
+  "t0": 236.061,
+  "t1": 237.861,
+  "text": "Hat."
+ },
+ {
+  "t0": 240.041,
+  "t1": 241.841,
+  "text": "노래 (norae) – song"
+ },
+ {
+  "t0": 240.831,
+  "t1": 242.631,
+  "text": "Song."
+ },
+ {
+  "t0": 245.611,
+  "t1": 247.411,
+  "text": "머리 (meori) – head"
+ },
+ {
+  "t0": 246.511,
+  "t1": 248.311,
+  "text": "Head."
+ },
+ {
+  "t0": 250.651,
+  "t1": 252.451,
+  "text": "지도 (jido) – map"
+ },
+ {
+  "t0": 251.451,
+  "t1": 253.251,
+  "text": "Map."
+ },
+ {
+  "t0": 254.091,
+  "t1": 258.031,
+  "text": "Set two: ten words with final consonants."
+ },
+ {
+  "t0": 260.931,
+  "t1": 262.731,
+  "text": "사람 (saram) – person"
+ },
+ {
+  "t0": 261.791,
+  "t1": 263.591,
+  "text": "Person."
+ },
+ {
+  "t0": 265.931,
+  "t1": 267.731,
+  "text": "이름 (ireum) – name"
+ },
+ {
+  "t0": 266.681,
+  "t1": 268.481,
+  "text": "Name."
+ },
+ {
+  "t0": 271.141,
+  "t1": 272.941,
+  "text": "엄마 (eomma) – mom"
+ },
+ {
+  "t0": 271.911,
+  "t1": 273.711,
+  "text": "Mom."
+ },
+ {
+  "t0": 275.891,
+  "t1": 277.691,
+  "text": "가방 (gabang) – bag"
+ },
+ {
+  "t0": 276.801,
+  "t1": 278.601,
+  "text": "Bag."
+ },
+ {
+  "t0": 280.671,
+  "t1": 282.471,
+  "text": "선물 (seonmul) – gift"
+ },
+ {
+  "t0": 281.591,
+  "t1": 283.391,
+  "text": "Gift."
+ },
+ {
+  "t0": 285.651,
+  "t1": 287.451,
+  "text": "서울 (Seoul) – Seoul"
+ },
+ {
+  "t0": 286.551,
+  "t1": 288.351,
+  "text": "Seoul."
+ },
+ {
+  "t0": 290.611,
+  "t1": 292.411,
+  "text": "한글 (Hangeul) – the Korean alphabet"
+ },
+ {
+  "t0": 291.531,
+  "t1": 294.031,
+  "text": "The Korean alphabet."
+ },
+ {
+  "t0": 297.031,
+  "t1": 298.831,
+  "text": "수박 (subak) – watermelon"
+ },
+ {
+  "t0": 297.941,
+  "t1": 299.741,
+  "text": "Watermelon."
+ },
+ {
+  "t0": 302.311,
+  "t1": 304.111,
+  "text": "편지 (pyeonji) – letter"
+ },
+ {
+  "t0": 303.211,
+  "t1": 305.011,
+  "text": "Letter."
+ },
+ {
+  "t0": 307.251,
+  "t1": 309.051,
+  "text": "냉장고 (naengjanggo) – fridge"
+ },
+ {
+  "t0": 308.281,
+  "t1": 310.081,
+  "text": "Fridge."
+ },
+ {
+  "t0": 310.521,
+  "t1": 315.581,
+  "text": "Set three: ten words with linking. Remember to slide the consonant over!"
+ },
+ {
+  "t0": 318.481,
+  "t1": 320.281,
+  "text": "음악 [으막] (eumak) – music"
+ },
+ {
+  "t0": 319.291,
+  "t1": 321.091,
+  "text": "Music."
+ },
+ {
+  "t0": 323.431,
+  "t1": 325.231,
+  "text": "한국어 [한구거] (hangugeo) – Korean"
+ },
+ {
+  "t0": 324.421,
+  "t1": 326.221,
+  "text": "Korean."
+ },
+ {
+  "t0": 328.641,
+  "t1": 330.441,
+  "text": "직업 [지겁] (jigeop) – job"
+ },
+ {
+  "t0": 329.401,
+  "t1": 331.201,
+  "text": "Job."
+ },
+ {
+  "t0": 333.451,
+  "t1": 335.251,
+  "text": "단어 [다너] (daneo) – word"
+ },
+ {
+  "t0": 334.281,
+  "t1": 336.081,
+  "text": "Word."
+ },
+ {
+  "t0": 338.871,
+  "t1": 340.671,
+  "text": "발음 [바름] (bareum) – pronunciation"
+ },
+ {
+  "t0": 339.781,
+  "t1": 341.581,
+  "text": "Pronunciation."
+ },
+ {
+  "t0": 344.351,
+  "t1": 346.151,
+  "text": "일요일 [이료일] (iryoil) – Sunday"
+ },
+ {
+  "t0": 345.241,
+  "t1": 347.041,
+  "text": "Sunday."
+ },
+ {
+  "t0": 349.321,
+  "t1": 351.121,
+  "text": "금요일 [그묘일] (geumyoil) – Friday"
+ },
+ {
+  "t0": 350.251,
+  "t1": 352.051,
+  "text": "Friday."
+ },
+ {
+  "t0": 354.711,
+  "t1": 356.511,
+  "text": "웃어요 [우서요] (useoyo) – laugh"
+ },
+ {
+  "t0": 355.571,
+  "t1": 357.371,
+  "text": "Laugh."
+ },
+ {
+  "t0": 359.631,
+  "t1": 361.431,
+  "text": "먹어요 [머거요] (meogeoyo) – eat"
+ },
+ {
+  "t0": 360.571,
+  "t1": 362.371,
+  "text": "Eat."
+ },
+ {
+  "t0": 364.691,
+  "t1": 366.491,
+  "text": "있어요 [이써요] (isseoyo) – there is"
+ },
+ {
+  "t0": 365.611,
+  "t1": 367.411,
+  "text": "There is."
+ },
+ {
+  "t0": 372.651,
+  "t1": 379.141,
+  "text": "Your turn. Each word links into a little ending. Say it first, then listen and check."
+ },
+ {
+  "t0": 384.041,
+  "t1": 385.841,
+  "text": "집에 [지베] – jibe (at home)"
+ },
+ {
+  "t0": 389.281,
+  "t1": 391.081,
+  "text": "밖에 [바께] – bakke (outside)"
+ },
+ {
+  "t0": 394.601,
+  "t1": 396.401,
+  "text": "앞에 [아페] – ape (in front)"
+ },
+ {
+  "t0": 399.851,
+  "t1": 401.651,
+  "text": "책을 [채글] – chaegeul (the book)"
+ },
+ {
+  "t0": 405.181,
+  "t1": 406.981,
+  "text": "물이 [무리] – muri (the water)"
+ },
+ {
+  "t0": 410.411,
+  "t1": 412.211,
+  "text": "손이 [소니] – soni (the hand)"
+ },
+ {
+  "t0": 415.681,
+  "t1": 417.481,
+  "text": "밥을 [바블] – babeul (the rice)"
+ },
+ {
+  "t0": 421.071,
+  "t1": 422.871,
+  "text": "좋아해요 [조아해요] – joahaeyo (I like it)"
+ },
+ {
+  "t0": 423.021,
+  "t1": 426.931,
+  "text": "Well done! Pause and try them again if you need more time."
+ },
+ {
+  "t0": 432.631,
+  "t1": 434.791,
+  "text": "Let's test what you learned!"
+ },
+ {
+  "t0": 435.091,
+  "t1": 439.251,
+  "text": "Question one: how do Koreans say this word, 'music'?"
+ },
+ {
+  "t0": 443.751,
+  "t1": 446.331,
+  "text": "Eu-mak! The m slides over."
+ },
+ {
+  "t0": 446.031,
+  "t1": 447.831,
+  "text": "음악 [으막] – eumak"
+ },
+ {
+  "t0": 447.841,
+  "t1": 451.461,
+  "text": "Question two: how do you say 'the clothes'?"
+ },
+ {
+  "t0": 455.961,
+  "t1": 459.901,
+  "text": "O-si! The ㅅ gets its real sound back."
+ },
+ {
+  "t0": 459.601,
+  "t1": 461.401,
+  "text": "옷이 [오시] – osi"
+ },
+ {
+  "t0": 461.311,
+  "t1": 465.731,
+  "text": "Question three: listen. Which word did you hear?"
+ },
+ {
+  "t0": 465.631,
+  "t1": 467.431,
+  "text": "?"
+ },
+ {
+  "t0": 470.741,
+  "t1": 473.631,
+  "text": "Joayo! The ㅎ is silent."
+ },
+ {
+  "t0": 473.331,
+  "t1": 475.131,
+  "text": "좋아요 [조아요] – joayo"
+ },
+ {
+  "t0": 475.241,
+  "t1": 478.501,
+  "text": "Last one. Which word means 'cat'?"
+ },
+ {
+  "t0": 483.001,
+  "t1": 486.381,
+  "text": "Goyangi! And the 'ng' stays."
+ },
+ {
+  "t0": 486.081,
+  "t1": 487.881,
+  "text": "고양이 – goyangi"
+ },
+ {
+  "t0": 492.063,
+  "t1": 499.123,
+  "text": "Great job! One rule today: a final consonant slides into the empty ㅇ seat."
+ },
+ {
+  "t0": 499.223,
+  "t1": 508.203,
+  "text": "Except ㅇ, which stays, and ㅎ, which goes silent. And you read thirty real words!"
+ },
+ {
+  "t0": 508.403,
+  "t1": 514.633,
+  "text": "In our next lesson, you'll start speaking: annyeonghaseyo, gamsahamnida, and how to say goodbye."
+ },
+ {
+  "t0": 514.733,
+  "t1": 521.233,
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Eight. See you next time!"
+ }
+]
