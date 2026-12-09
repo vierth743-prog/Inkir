@@ -6,6 +6,8 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - films/nuraghi/nuraghi.mp4 — "7,000 Towers Left Behind #history #ancientcivilization" (Nuraghi of Sardinia, Risograph Print, 55 s). Uploaded to vidIQ (uploadId b7c48a89-3835-4140-949b-f0bf00aa5519); YouTube draft postId 002fb2f9-b39f-4783-9ae8-4e36e79ed09c was made for 2026-12-07 18:31 ET, but publishing was refused (permission denied), so nothing was scheduled. Update the draft's publishAt to a new time and publish.
   - 2026-12-08: skipped again by the daily task — the owner refused this publish and has not chosen a time yet.
 - films/lothal/lothal.mp4 — "They Built a Dockyard 4,000 Years Ago #history #ancientcivilization" (Lothal, Gujarat, Woodcut Print, 48 s). Uploaded to vidIQ (uploadId e1baf121-4a39-490f-8080-562913c289aa); YouTube draft postId 43bded41-a86e-4618-8d80-d3265098859b (public, planned 2026-12-08 18:31 ET), but publishing was refused (permission denied), so nothing is scheduled. Update publishAt and publish once the owner approves.
+  - 2026-12-09: skipped by the daily task — still waiting for the owner's approval and time (nuraghi too).
+- films/great-zimbabwe/great-zimbabwe.mp4 — "They Said Africans Couldn't Have Built This #history #africa" (Great Zimbabwe, Silhouette Rhythm, 47 s). Made 2026-12-09; not uploaded or published — waiting for the owner's approval. Metadata in films/great-zimbabwe/UPLOAD.md.
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
@@ -21,4 +23,4 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - films/korean-lesson-1/korean-lesson-1.mp4 — Korean Lesson 1: made for the owner only. Never upload it.
 
 ## Topics and styles already used (do not repeat a topic; prefer a style not used recently)
-Mohenjo-daro (Blueprint) · Doggerland (3D Map Explainer) · Derinkuyu (Line-Art Cutaway) · Poverty Point (LiDAR Survey) · Çatalhöyük (Low-poly Isometric Island) · Korean lesson (Silkscreen Travel Poster) · Unfinished Obelisk, Aswan (Copperplate Engraving) · Nuraghi, Sardinia (Risograph Print) · Lothal, Gujarat (Woodcut Print)
+Mohenjo-daro (Blueprint) · Doggerland (3D Map Explainer) · Derinkuyu (Line-Art Cutaway) · Poverty Point (LiDAR Survey) · Çatalhöyük (Low-poly Isometric Island) · Korean lesson (Silkscreen Travel Poster) · Unfinished Obelisk, Aswan (Copperplate Engraving) · Nuraghi, Sardinia (Risograph Print) · Lothal, Gujarat (Woodcut Print) · Great Zimbabwe (Silhouette Rhythm)

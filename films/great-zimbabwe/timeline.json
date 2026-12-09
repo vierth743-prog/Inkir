@@ -1,0 +1,486 @@
+{
+ "lines": [
+  {
+   "id": "L01",
+   "t0": 0.7,
+   "dur": 3.49,
+   "sub": "For decades, a government insisted Africans could not have built this.",
+   "words": [
+    [
+     "for",
+     0.67
+    ],
+    [
+     "decades",
+     0.891
+    ],
+    [
+     "a",
+     1.425
+    ],
+    [
+     "government",
+     1.518
+    ],
+    [
+     "insisted",
+     1.947
+    ],
+    [
+     "africans",
+     2.516
+    ],
+    [
+     "could",
+     3.073
+    ],
+    [
+     "not",
+     3.305
+    ],
+    [
+     "have",
+     3.491
+    ],
+    [
+     "built",
+     3.631
+    ],
+    [
+     "this",
+     3.874
+    ]
+   ]
+  },
+  {
+   "id": "L02",
+   "t0": 4.61,
+   "dur": 5.54,
+   "sub": "Great Zimbabwe. Granite walls 11 metres high, stacked without a drop of mortar.",
+   "words": [
+    [
+     "great",
+     4.58
+    ],
+    [
+     "zimbabwe",
+     4.986
+    ],
+    [
+     "granite",
+     6.356
+    ],
+    [
+     "walls",
+     6.739
+    ],
+    [
+     "eleven",
+     7.099
+    ],
+    [
+     "metres",
+     7.436
+    ],
+    [
+     "high",
+     7.784
+    ],
+    [
+     "stacked",
+     8.516
+    ],
+    [
+     "without",
+     8.922
+    ],
+    [
+     "a",
+     9.201
+    ],
+    [
+     "drop",
+     9.27
+    ],
+    [
+     "of",
+     9.572
+    ],
+    [
+     "mortar",
+     9.7
+    ]
+   ]
+  },
+  {
+   "id": "L03",
+   "t0": 10.57,
+   "dur": 4.08,
+   "sub": "Its builders were the ancestors of the Shona people, 700 years ago.",
+   "words": [
+    [
+     "its",
+     10.55
+    ],
+    [
+     "builders",
+     10.829
+    ],
+    [
+     "were",
+     11.281
+    ],
+    [
+     "the",
+     11.444
+    ],
+    [
+     "ancestors",
+     11.583
+    ],
+    [
+     "of",
+     12.222
+    ],
+    [
+     "the",
+     12.35
+    ],
+    [
+     "shona",
+     12.477
+    ],
+    [
+     "people",
+     12.826
+    ],
+    [
+     "seven",
+     13.429
+    ],
+    [
+     "hundred",
+     13.754
+    ],
+    [
+     "years",
+     14.033
+    ],
+    [
+     "ago",
+     14.277
+    ]
+   ]
+  },
+  {
+   "id": "L04",
+   "t0": 15.07,
+   "dur": 4.15,
+   "sub": "Their kings grew rich on gold, traded all the way to the Indian Ocean.",
+   "words": [
+    [
+     "their",
+     15.05
+    ],
+    [
+     "kings",
+     15.387
+    ],
+    [
+     "grew",
+     15.793
+    ],
+    [
+     "rich",
+     16.083
+    ],
+    [
+     "on",
+     16.374
+    ],
+    [
+     "gold",
+     16.536
+    ],
+    [
+     "traded",
+     17.14
+    ],
+    [
+     "all",
+     17.558
+    ],
+    [
+     "the",
+     17.813
+    ],
+    [
+     "way",
+     17.929
+    ],
+    [
+     "to",
+     18.115
+    ],
+    [
+     "the",
+     18.231
+    ],
+    [
+     "indian",
+     18.382
+    ],
+    [
+     "ocean",
+     18.777
+    ]
+   ]
+  },
+  {
+   "id": "L05",
+   "t0": 19.64,
+   "dur": 3.82,
+   "sub": "In the ruins: Chinese porcelain, Persian pottery, and glass beads.",
+   "words": [
+    [
+     "in",
+     19.58
+    ],
+    [
+     "the",
+     19.801
+    ],
+    [
+     "ruins",
+     19.917
+    ],
+    [
+     "chinese",
+     20.462
+    ],
+    [
+     "porcelain",
+     20.938
+    ],
+    [
+     "persian",
+     21.519
+    ],
+    [
+     "pottery",
+     21.925
+    ],
+    [
+     "and",
+     22.436
+    ],
+    [
+     "glass",
+     22.61
+    ],
+    [
+     "beads",
+     23.005
+    ]
+   ]
+  },
+  {
+   "id": "L06",
+   "t0": 23.88,
+   "dur": 2.906,
+   "sub": "By the 1450s, the city was empty.",
+   "words": [
+    [
+     "by",
+     23.86
+    ],
+    [
+     "the",
+     24.092
+    ],
+    [
+     "fourteen-fifties",
+     24.22
+    ],
+    [
+     "the",
+     25.184
+    ],
+    [
+     "city",
+     25.346
+    ],
+    [
+     "was",
+     25.648
+    ],
+    [
+     "empty",
+     25.822
+    ]
+   ]
+  },
+  {
+   "id": "L07",
+   "t0": 27.206,
+   "dur": 7.941,
+   "sub": "Centuries later, white-ruled Rhodesia pushed a myth: outsiders built it. Phoenicians. Arabs. Anyone else.",
+   "words": [
+    [
+     "centuries",
+     27.206
+    ],
+    [
+     "later",
+     27.81
+    ],
+    [
+     "white-ruled",
+     28.17
+    ],
+    [
+     "rhodesia",
+     28.797
+    ],
+    [
+     "pushed",
+     29.424
+    ],
+    [
+     "a",
+     29.725
+    ],
+    [
+     "myth",
+     29.83
+    ],
+    [
+     "outsiders",
+     30.724
+    ],
+    [
+     "built",
+     31.432
+    ],
+    [
+     "it",
+     31.722
+    ],
+    [
+     "phoenicians",
+     32.303
+    ],
+    [
+     "arabs",
+     33.208
+    ],
+    [
+     "anyone",
+     33.812
+    ],
+    [
+     "else",
+     34.23
+    ]
+   ]
+  },
+  {
+   "id": "L08",
+   "t0": 35.567,
+   "dur": 3.54,
+   "sub": "But archaeologists had proven otherwise back in 1905.",
+   "words": [
+    [
+     "but",
+     35.567
+    ],
+    [
+     "archaeologists",
+     35.834
+    ],
+    [
+     "had",
+     36.647
+    ],
+    [
+     "proven",
+     36.798
+    ],
+    [
+     "otherwise",
+     37.123
+    ],
+    [
+     "back",
+     37.68
+    ],
+    [
+     "in",
+     37.924
+    ],
+    [
+     "nineteen-oh-five",
+     38.04
+    ]
+   ]
+  },
+  {
+   "id": "L09",
+   "t0": 39.527,
+   "dur": 4.86,
+   "sub": "In 1980, a free nation took its name: Zimbabwe. Houses of stone.",
+   "words": [
+    [
+     "in",
+     39.487
+    ],
+    [
+     "nineteen-eighty",
+     39.731
+    ],
+    [
+     "a",
+     40.439
+    ],
+    [
+     "free",
+     40.555
+    ],
+    [
+     "nation",
+     40.845
+    ],
+    [
+     "took",
+     41.217
+    ],
+    [
+     "its",
+     41.414
+    ],
+    [
+     "name",
+     41.588
+    ],
+    [
+     "zimbabwe",
+     42.134
+    ],
+    [
+     "houses",
+     43.272
+    ],
+    [
+     "of",
+     43.759
+    ],
+    [
+     "stone",
+     43.876
+    ]
+   ]
+  }
+ ],
+ "end": 44.787,
+ "dur": 47.387
+}

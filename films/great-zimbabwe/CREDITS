@@ -1,0 +1,18 @@
+Great Zimbabwe — credits for third-party material
+
+Style and engine: Lemo-Opuscar "Silhouette Rhythm" style (github.com/lemomo-ai/lemo-opuscar, styles/silhouette-rhythm);
+sky.js (sunset / water / god-ray shader) and shapes.js are copies of the style's demo; the camera, ring and drop helpers in film.js
+follow the demo's film.js. tools/video_png.mjs and tools/mux.sh are copies of the library's render tools.
+
+Voice-over: ElevenLabs text-to-speech (eleven_multilingual_v2), voice ID CwhRBWXzGAHq8TQ4Fs17 (the user's chosen voice; use is
+subject to the user's ElevenLabs plan and terms).
+
+Script: written for the channel.
+
+Music: original score (music/score.py), performed with CC0 samples from the Lemo-Opuscar sampler library (VCSL, VSCO 2 CE, FreePats:
+mbira, marimba, glockenspiel, bowed vibraphone, cellos, contrabass, cello pizzicato, log drum, congas, shaker, claps, gran cassa, gong —
+CC0 1.0). See music/CREDITS.txt.
+Sound effects: synthesised in mix.py (water, wind, stone clacks, steps, whooshes).
+
+Fonts: Anton (Vernon Adams) and Barlow Condensed (Jeremy Tribby), SIL Open Font License 1.1 (fonts/OFL-*.txt).
+Facts: see FACTS.md. Silhouettes are illustrative.
