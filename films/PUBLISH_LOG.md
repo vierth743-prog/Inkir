@@ -8,6 +8,7 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - films/lothal/lothal.mp4 — "They Built a Dockyard 4,000 Years Ago #history #ancientcivilization" (Lothal, Gujarat, Woodcut Print, 48 s). Uploaded to vidIQ (uploadId e1baf121-4a39-490f-8080-562913c289aa); YouTube draft postId 43bded41-a86e-4618-8d80-d3265098859b (public, planned 2026-12-08 18:31 ET), but publishing was refused (permission denied), so nothing is scheduled. Update publishAt and publish once the owner approves.
   - 2026-12-09: skipped by the daily task — still waiting for the owner's approval and time (nuraghi too).
 - films/great-zimbabwe/great-zimbabwe.mp4 — "They Said Africans Couldn't Have Built This #history #africa" (Great Zimbabwe, Silhouette Rhythm, 47 s). Made 2026-12-09; not uploaded or published — waiting for the owner's approval. Metadata in films/great-zimbabwe/UPLOAD.md.
+- 2026-12-10: the daily task published nothing and made no new Short. The owner still has not approved publishing (nuraghi, Lothal and Great Zimbabwe are waiting). vidIQ has 0 credits until 2026-12-21, so the outliers and title tools the task needs cannot run.
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
