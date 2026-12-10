@@ -1,0 +1,14 @@
+Learn Korean Greetings | Lesson 8 – Korean Greetings — credits for third-party material
+
+Style: Lemo-Opuscar "Bauhaus Shapes" (github.com/lemomo-ai/lemo-opuscar). The paper finish follows the style demo's index.html (see the library's LICENSE).
+All layouts, letter construction and animation in film.js are original to this film.
+
+Voices (ElevenLabs text-to-speech, models eleven_v3 (teacher) and eleven_multilingual_v2 (Korean clips); use is subject to the user's ElevenLabs plan and terms):
+  - Teacher: "Hessi", voice ID fO7cRyAPqxprQ3ZaVbnt (ElevenLabs voice library)
+  - Korean model pronunciations: "Hessi", voice ID fO7cRyAPqxprQ3ZaVbnt (ElevenLabs voice library)
+
+Music: original score (music/score.py), performed with samples from VCSL (marimba, kalimba, harp, dan tranh, vibraphone, glockenspiel; CC0 1.0)
+and VSCO 2 Community Edition (violas, cellos, pizzicato cellos; CC0 1.0), as packaged by the Lemo-Opuscar sampler.
+
+Fonts (SIL Open Font License 1.1, fonts/OFL-*.txt): Jost, Noto Sans KR.
+Facts: see FACTS.md.

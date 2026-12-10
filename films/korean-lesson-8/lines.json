@@ -1,0 +1,1217 @@
+[
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "You're leaving a café in Seoul. The owner smiles and says this.",
+  "sub": "You're leaving a café in Seoul. The owner smiles and says this.",
+  "gap": 0.35,
+  "k": "cafe",
+  "lead": 0,
+  "id": "en000"
+ },
+ {
+  "scene": 1,
+  "voice": "ko",
+  "text": "안녕히 가세요",
+  "sub": "안녕히 가세요 – annyeonghi gaseyo (goodbye: go in peace)",
+  "gap": 0.6,
+  "k": "cafeko",
+  "lead": 0,
+  "id": "ko001"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "What do you say back? Not the same words! Korean has two goodbyes, and the right one depends on who is leaving.",
+  "sub": "What do you say back? Not the same words! Korean has two goodbyes, and the right one depends on who is leaving.",
+  "gap": 0.7,
+  "k": "two",
+  "lead": 0,
+  "id": "en002"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Welcome back to our Korean course! You can read Hangul now. Today, you'll start speaking.",
+  "sub": "Welcome back to our Korean course! You can read Hangul now. Today, you'll start speaking.",
+  "gap": 0.6,
+  "k": "known",
+  "lead": 0,
+  "id": "en003"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Four phrases you'll use every single day in Korea: hello, thank you, sorry, and goodbye. And you'll know exactly when to use each one.",
+  "sub": "Four phrases you'll use every single day in Korea: hello, thank you, sorry, and goodbye. And you'll know exactly when to use each one.",
+  "gap": 0.7,
+  "k": "goal",
+  "lead": 0,
+  "id": "en004"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Let's start!",
+  "sub": "Let's start!",
+  "gap": 1.4,
+  "k": "go",
+  "lead": 0,
+  "id": "en005"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "The first word every learner needs: 안녕하세요. Hello.",
+  "sub": "The first word every learner needs: annyeonghaseyo. Hello.",
+  "gap": 0.35,
+  "k": "hello",
+  "lead": 0,
+  "id": "en006"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "안녕하세요",
+  "sub": "안녕하세요 – annyeonghaseyo (hello)",
+  "gap": 0.7,
+  "k": "helloko",
+  "lead": 0,
+  "id": "ko007"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "안녕 means peace, or being well. So 안녕하세요 really asks: are you at peace?",
+  "sub": "Annyeong means peace, or being well. So annyeonghaseyo really asks: are you at peace?",
+  "gap": 0.6,
+  "k": "peace",
+  "lead": 0,
+  "id": "en008"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Let's build it in three parts. 안녕.",
+  "sub": "Let's build it in three parts. Annyeong.",
+  "gap": 0.3,
+  "k": [
+   "part",
+   0
+  ],
+  "lead": 0,
+  "id": "en009"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "안녕",
+  "sub": "안녕 – annyeong (peace, being well)",
+  "gap": 0.5,
+  "k": [
+   "partko",
+   0
+  ],
+  "lead": 0,
+  "id": "ko010"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "하.",
+  "sub": "Ha.",
+  "gap": 0.3,
+  "k": [
+   "part",
+   1
+  ],
+  "lead": 0,
+  "id": "en011"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "하",
+  "sub": "하 – ha",
+  "gap": 0.5,
+  "k": [
+   "partko",
+   1
+  ],
+  "lead": 0,
+  "id": "ko012"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "세요.",
+  "sub": "Seyo.",
+  "gap": 0.3,
+  "k": [
+   "part",
+   2
+  ],
+  "lead": 0,
+  "id": "en013"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "세요",
+  "sub": "세요 – seyo",
+  "gap": 0.6,
+  "k": [
+   "partko",
+   2
+  ],
+  "lead": 0,
+  "id": "ko014"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Now all together. Say it with me.",
+  "sub": "Now all together. Say it with me.",
+  "gap": 0.3,
+  "k": "together",
+  "lead": 0,
+  "id": "en015"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "안녕하세요",
+  "sub": "안녕하세요 – annyeonghaseyo",
+  "gap": 2.6,
+  "k": "helloko2",
+  "lead": 0,
+  "id": "ko016"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Koreans often bow a little when they say it. A small nod of the head is perfect.",
+  "sub": "Koreans often bow a little when they say it. A small nod of the head is perfect.",
+  "gap": 0.6,
+  "k": "bow",
+  "lead": 0,
+  "id": "en017"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "It works morning, afternoon and evening. One hello for the whole day.",
+  "sub": "It works morning, afternoon and evening. One hello for the whole day.",
+  "gap": 0.6,
+  "k": "allday",
+  "lead": 0,
+  "id": "en018"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "With close friends, keep only the first part: 안녕. Hi!",
+  "sub": "With close friends, keep only the first part: annyeong. Hi!",
+  "gap": 0.3,
+  "k": [
+   "lad",
+   0
+  ],
+  "lead": 0,
+  "id": "en019"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "안녕",
+  "sub": "안녕 – annyeong (hi, to friends)",
+  "gap": 0.6,
+  "k": [
+   "ladko",
+   0
+  ],
+  "lead": 0,
+  "id": "ko020"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "And on the news, or in a very formal speech, you'll hear 안녕하십니까.",
+  "sub": "And on the news, or in a very formal speech, you'll hear annyeonghasimnikka.",
+  "gap": 0.3,
+  "k": [
+   "lad",
+   2
+  ],
+  "lead": 0,
+  "id": "en021"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "안녕하십니까",
+  "sub": "안녕하십니까 – annyeonghasimnikka (very formal hello)",
+  "gap": 0.7,
+  "k": [
+   "ladko",
+   2
+  ],
+  "lead": 0,
+  "id": "ko022"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "But 안녕하세요, in the middle, is right with almost everyone. Use it.",
+  "sub": "But annyeonghaseyo, in the middle, is right with almost everyone. Use it.",
+  "gap": 1.0,
+  "k": [
+   "lad",
+   1
+  ],
+  "lead": 0,
+  "id": "en023"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Next: thank you. 감사합니다.",
+  "sub": "Next: thank you. Gamsahamnida.",
+  "gap": 0.35,
+  "k": "thanks",
+  "lead": 0,
+  "id": "en024"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "감사합니다",
+  "sub": "감사합니다 – gamsahamnida (thank you)",
+  "gap": 0.7,
+  "k": "thanksko",
+  "lead": 0,
+  "id": "ko025"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Look closely. It's written 합, with 비읍 at the bottom. But you hear 함.",
+  "sub": "Look closely. It's written hap, with ㅂ at the bottom. But you hear ham.",
+  "gap": 0.4,
+  "k": "hap",
+  "lead": 0,
+  "id": "en026"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Before 니은, the 비읍 turns into 미음. It's easier to say. 감사-함-니다.",
+  "sub": "Before ㄴ, the ㅂ turns into ㅁ. It's easier to say. Gamsa-ham-nida.",
+  "gap": 0.35,
+  "k": "nasal",
+  "lead": 0,
+  "id": "en027"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "감사합니다",
+  "sub": "감사합니다 [감사함니다] – gamsahamnida",
+  "gap": 2.6,
+  "k": "thanksko2",
+  "lead": 0,
+  "id": "ko028"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "You'll hear this in every '합니다' and '습니다' ending. Here's another way to say thank you: 고맙습니다.",
+  "sub": "You'll hear this in every 'hamnida' and 'seumnida' ending. Here's another way to say thank you: gomapseumnida.",
+  "gap": 0.35,
+  "k": "goma",
+  "lead": 0,
+  "id": "en029"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "고맙습니다",
+  "sub": "고맙습니다 [고맙씀니다] – gomapseumnida (thank you)",
+  "gap": 2.6,
+  "k": "gomako",
+  "lead": 0,
+  "id": "ko030"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Both are polite. 감사합니다 is a little more formal. 고맙습니다 sounds a little warmer.",
+  "sub": "Both are polite. Gamsahamnida is a little more formal. Gomapseumnida sounds a little warmer.",
+  "gap": 0.6,
+  "k": "both",
+  "lead": 0,
+  "id": "en031"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "When someone thanks you, smile and say 아니에요. It means 'no, not at all'.",
+  "sub": "When someone thanks you, smile and say anieyo. It means 'no, not at all'.",
+  "gap": 0.3,
+  "k": "anie",
+  "lead": 0,
+  "id": "en032"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "아니에요",
+  "sub": "아니에요 – anieyo (not at all)",
+  "gap": 2.6,
+  "k": "anieko",
+  "lead": 0,
+  "id": "ko033"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Bumped into someone? Late for class? You need: 죄송합니다. I'm sorry.",
+  "sub": "Bumped into someone? Late for class? You need: joesonghamnida. I'm sorry.",
+  "gap": 0.35,
+  "k": "sorry",
+  "lead": 0,
+  "id": "en034"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "죄송합니다",
+  "sub": "죄송합니다 [죄송함니다] – joesonghamnida (I'm sorry)",
+  "gap": 0.6,
+  "k": "sorryko",
+  "lead": 0,
+  "id": "ko035"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "The first syllable has the compound vowel 외. Round your lips, then open: 죄. And again, 함-니다.",
+  "sub": "The first syllable has the compound vowel ㅚ. Round your lips, then open: joe. And again, ham-nida.",
+  "gap": 0.35,
+  "k": "joe",
+  "lead": 0,
+  "id": "en036"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "죄송합니다",
+  "sub": "죄송합니다 – joesonghamnida",
+  "gap": 2.6,
+  "k": "sorryko2",
+  "lead": 0,
+  "id": "ko037"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "죄송합니다 is the very polite sorry: to a teacher, a boss, a stranger.",
+  "sub": "Joesonghamnida is the very polite sorry: to a teacher, a boss, a stranger.",
+  "gap": 0.4,
+  "k": [
+   "sor",
+   0
+  ],
+  "lead": 0,
+  "id": "en038"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "미안해요 is a softer, everyday sorry.",
+  "sub": "Mianhaeyo is a softer, everyday sorry.",
+  "gap": 0.3,
+  "k": [
+   "sor",
+   1
+  ],
+  "lead": 0,
+  "id": "en039"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "미안해요",
+  "sub": "미안해요 – mianhaeyo (sorry)",
+  "gap": 0.6,
+  "k": [
+   "sorko",
+   1
+  ],
+  "lead": 0,
+  "id": "ko040"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "And with friends: 미안해.",
+  "sub": "And with friends: mianhae.",
+  "gap": 0.3,
+  "k": [
+   "sor",
+   2
+  ],
+  "lead": 0,
+  "id": "en041"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "미안해",
+  "sub": "미안해 – mianhae (sorry, to friends)",
+  "gap": 0.8,
+  "k": [
+   "sorko",
+   2
+  ],
+  "lead": 0,
+  "id": "ko042"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "If someone says sorry to you, answer: 괜찮아요. It's okay.",
+  "sub": "If someone says sorry to you, answer: gwaenchanayo. It's okay.",
+  "gap": 0.3,
+  "k": "gwaen",
+  "lead": 0,
+  "id": "en043"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "괜찮아요",
+  "sub": "괜찮아요 [괜차나요] – gwaenchanayo (it's okay)",
+  "gap": 0.5,
+  "k": "gwaenko",
+  "lead": 0,
+  "id": "ko044"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Remember the last lesson? The 히읗 goes silent, and the 니은 slides over. 괜-차-나-요.",
+  "sub": "Remember the last lesson? The ㅎ goes silent, and the ㄴ slides over. Gwaen-cha-na-yo.",
+  "gap": 0.3,
+  "k": "gwaenrule",
+  "lead": 0,
+  "id": "en045"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "괜찮아요",
+  "sub": "괜찮아요 – gwaenchanayo",
+  "gap": 2.6,
+  "k": "gwaenko2",
+  "lead": 0,
+  "id": "ko046"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Now, the two goodbyes. Both start with 안녕히: in peace.",
+  "sub": "Now, the two goodbyes. Both start with annyeonghi: in peace.",
+  "gap": 0.4,
+  "k": "bye",
+  "lead": 0,
+  "id": "en047"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "To the person who is leaving, you say 안녕히 가세요. Go in peace.",
+  "sub": "To the person who is leaving, you say annyeonghi gaseyo. Go in peace.",
+  "gap": 0.3,
+  "k": "go1",
+  "lead": 0,
+  "id": "en048"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "안녕히 가세요",
+  "sub": "안녕히 가세요 – annyeonghi gaseyo (go in peace)",
+  "gap": 2.6,
+  "k": "go1ko",
+  "lead": 0,
+  "id": "ko049"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "To the person who is staying, you say 안녕히 계세요. Stay in peace.",
+  "sub": "To the person who is staying, you say annyeonghi gyeseyo. Stay in peace.",
+  "gap": 0.3,
+  "k": "stay1",
+  "lead": 0,
+  "id": "en050"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "안녕히 계세요",
+  "sub": "안녕히 계세요 – annyeonghi gyeseyo (stay in peace)",
+  "gap": 2.6,
+  "k": "stay1ko",
+  "lead": 0,
+  "id": "ko051"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Listen to the difference: 가세요, go.",
+  "sub": "Listen to the difference: gaseyo, go.",
+  "gap": 0.3,
+  "k": [
+   "diff",
+   0
+  ],
+  "lead": 0,
+  "id": "en052"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "가세요",
+  "sub": "가세요 – gaseyo (go)",
+  "gap": 0.5,
+  "k": [
+   "diffko",
+   0
+  ],
+  "lead": 0,
+  "id": "ko053"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "계세요, stay.",
+  "sub": "Gyeseyo, stay.",
+  "gap": 0.3,
+  "k": [
+   "diff",
+   1
+  ],
+  "lead": 0,
+  "id": "en054"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "계세요",
+  "sub": "계세요 – gyeseyo (stay)",
+  "gap": 0.9,
+  "k": [
+   "diffko",
+   1
+  ],
+  "lead": 0,
+  "id": "ko055"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "So, back to the café. You are leaving, and the owner stays. The owner says 안녕히 가세요 to you.",
+  "sub": "So, back to the café. You are leaving, and the owner stays. The owner says annyeonghi gaseyo to you.",
+  "gap": 0.4,
+  "k": "cafe2",
+  "lead": 0,
+  "id": "en056"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "And you say 안녕히 계세요 to the owner.",
+  "sub": "And you say annyeonghi gyeseyo to the owner.",
+  "gap": 0.3,
+  "k": "cafe3",
+  "lead": 0,
+  "id": "en057"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "안녕히 계세요",
+  "sub": "안녕히 계세요 – annyeonghi gyeseyo",
+  "gap": 1.0,
+  "k": "cafe3ko",
+  "lead": 0,
+  "id": "ko058"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "And if you both walk away, in the street, you both say 안녕히 가세요.",
+  "sub": "And if you both walk away, in the street, you both say annyeonghi gaseyo.",
+  "gap": 0.6,
+  "k": "street",
+  "lead": 0,
+  "id": "en059"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "With friends, it's easy: 안녕, again! Hello and goodbye are the same word.",
+  "sub": "With friends, it's easy: annyeong, again! Hello and goodbye are the same word.",
+  "gap": 1.0,
+  "k": "bye2",
+  "lead": 0,
+  "id": "en060"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Let's put it all together. A whole visit to a café, in eight lines. Listen and follow.",
+  "sub": "Let's put it all together. A whole visit to a café, in eight lines. Listen and follow.",
+  "gap": 0.8,
+  "k": "dia",
+  "lead": 0,
+  "id": "en061"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕하세요",
+  "sub": "YOU: 안녕하세요 – annyeonghaseyo",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   0
+  ],
+  "lead": 0.6,
+  "id": "ko062"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕하세요",
+  "sub": "OWNER: 안녕하세요 – annyeonghaseyo",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   1
+  ],
+  "lead": 0.6,
+  "id": "ko063"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "감사합니다",
+  "sub": "YOU: 감사합니다 – gamsahamnida",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   2
+  ],
+  "lead": 0.6,
+  "id": "ko064"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "아니에요",
+  "sub": "OWNER: 아니에요 – anieyo",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   3
+  ],
+  "lead": 0.6,
+  "id": "ko065"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "죄송합니다",
+  "sub": "YOU: 죄송합니다 – joesonghamnida",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   4
+  ],
+  "lead": 0.6,
+  "id": "ko066"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "괜찮아요",
+  "sub": "OWNER: 괜찮아요 – gwaenchanayo",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   5
+  ],
+  "lead": 0.6,
+  "id": "ko067"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕히 계세요",
+  "sub": "YOU: 안녕히 계세요 – annyeonghi gyeseyo",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   6
+  ],
+  "lead": 0.6,
+  "id": "ko068"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕히 가세요",
+  "sub": "OWNER: 안녕히 가세요 – annyeonghi gaseyo",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   7
+  ],
+  "lead": 0.6,
+  "id": "ko069"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Every phrase from today, in one short visit. Now you!",
+  "sub": "Every phrase from today, in one short visit. Now you!",
+  "gap": 1.0,
+  "k": "diadone",
+  "lead": 0,
+  "id": "en070"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Your turn. I'll give you a situation. Say the right phrase first, then listen and check.",
+  "sub": "Your turn. I'll give you a situation. Say the right phrase first, then listen and check.",
+  "gap": 1.4,
+  "k": "rules",
+  "lead": 0,
+  "id": "en071"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "You meet your teacher in the morning.",
+  "sub": "You meet your teacher in the morning.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   0
+  ],
+  "lead": 0,
+  "id": "en072"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕하세요",
+  "sub": "안녕하세요 – annyeonghaseyo",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   0
+  ],
+  "lead": 3.2,
+  "id": "ko073"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "A shop assistant gives you your change.",
+  "sub": "A shop assistant gives you your change.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   1
+  ],
+  "lead": 0,
+  "id": "en074"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "감사합니다",
+  "sub": "감사합니다 – gamsahamnida",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   1
+  ],
+  "lead": 3.2,
+  "id": "ko075"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "You step on someone's foot on the subway.",
+  "sub": "You step on someone's foot on the subway.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   2
+  ],
+  "lead": 0,
+  "id": "en076"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "죄송합니다",
+  "sub": "죄송합니다 – joesonghamnida",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   2
+  ],
+  "lead": 3.2,
+  "id": "ko077"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "A guest is leaving your home.",
+  "sub": "A guest is leaving your home.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   3
+  ],
+  "lead": 0,
+  "id": "en078"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕히 가세요",
+  "sub": "안녕히 가세요 – annyeonghi gaseyo",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   3
+  ],
+  "lead": 3.2,
+  "id": "ko079"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "You leave your friend's parents' home.",
+  "sub": "You leave your friend's parents' home.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   4
+  ],
+  "lead": 0,
+  "id": "en080"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕히 계세요",
+  "sub": "안녕히 계세요 – annyeonghi gyeseyo",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   4
+  ],
+  "lead": 3.2,
+  "id": "ko081"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Someone says sorry to you.",
+  "sub": "Someone says sorry to you.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   5
+  ],
+  "lead": 0,
+  "id": "en082"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "괜찮아요",
+  "sub": "괜찮아요 – gwaenchanayo",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   5
+  ],
+  "lead": 3.2,
+  "id": "ko083"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "You see your best friend at school.",
+  "sub": "You see your best friend at school.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   6
+  ],
+  "lead": 0,
+  "id": "en084"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "안녕",
+  "sub": "안녕 – annyeong",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   6
+  ],
+  "lead": 3.2,
+  "id": "ko085"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "A friend thanks you for your help.",
+  "sub": "A friend thanks you for your help.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   7
+  ],
+  "lead": 0,
+  "id": "en086"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "아니에요",
+  "sub": "아니에요 – anieyo",
+  "gap": 1.0,
+  "k": [
+   "sitko",
+   7
+  ],
+  "lead": 3.2,
+  "id": "ko087"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Great! Pause the video and practise them again if you like.",
+  "sub": "Great! Pause the video and practise them again if you like.",
+  "gap": 1.4,
+  "k": "done",
+  "lead": 0,
+  "id": "en088"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Let's test what you learned!",
+  "sub": "Let's test what you learned!",
+  "gap": 0.8,
+  "k": null,
+  "lead": 0,
+  "id": "en089"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Question one: what does 안녕 mean?",
+  "sub": "Question one: what does annyeong mean?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   0
+  ],
+  "lead": 0,
+  "id": "en090"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Peace, or being well! 안녕하세요 asks: are you at peace?",
+  "sub": "Peace, or being well! Annyeonghaseyo asks: are you at peace?",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   0
+  ],
+  "lead": 0,
+  "id": "en091"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Question two: how do Koreans say this word?",
+  "sub": "Question two: how do Koreans say this word?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   1
+  ],
+  "lead": 0,
+  "id": "en092"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "감사-함-니다! The 비읍 sounds like 미음.",
+  "sub": "Gamsa-ham-nida! The ㅂ sounds like ㅁ.",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   1
+  ],
+  "lead": 0,
+  "id": "en093"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "감사합니다",
+  "sub": "감사합니다 [감사함니다] – gamsahamnida",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   1
+  ],
+  "lead": 0,
+  "id": "ko094"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Question three: you're leaving a shop. What do you say to the shopkeeper?",
+  "sub": "Question three: you're leaving a shop. What do you say to the shopkeeper?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   2
+  ],
+  "lead": 0,
+  "id": "en095"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "안녕히 계세요! The shopkeeper is staying.",
+  "sub": "Annyeonghi gyeseyo! The shopkeeper is staying.",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   2
+  ],
+  "lead": 0,
+  "id": "en096"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "안녕히 계세요",
+  "sub": "안녕히 계세요 – annyeonghi gyeseyo",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   2
+  ],
+  "lead": 0,
+  "id": "ko097"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Last one. Listen. When do you say this?",
+  "sub": "Last one. Listen. When do you say this?",
+  "gap": 0.4,
+  "k": [
+   "ask",
+   3
+  ],
+  "lead": 0,
+  "id": "en098"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "괜찮아요",
+  "sub": "?",
+  "gap": 4.5,
+  "k": [
+   "play",
+   3
+  ],
+  "lead": 0,
+  "id": "ko099"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "When someone says sorry to you. 괜찮아요: it's okay.",
+  "sub": "When someone says sorry to you. Gwaenchanayo: it's okay.",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   3
+  ],
+  "lead": 0,
+  "id": "en100"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Great job! You can now say hello, thank you, and sorry, and you know which goodbye to use.",
+  "sub": "Great job! You can now say hello, thank you, and sorry, and you know which goodbye to use.",
+  "gap": 0.6,
+  "k": "sum",
+  "lead": 0,
+  "id": "en101"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Next time you leave a Korean café, you'll know: 안녕히 계세요.",
+  "sub": "Next time you leave a Korean café, you'll know: annyeonghi gyeseyo.",
+  "gap": 0.7,
+  "k": "sum2",
+  "lead": 0,
+  "id": "en102"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "In our next lesson, you'll introduce yourself: 저는, your name, 입니다. And where you're from.",
+  "sub": "In our next lesson, you'll introduce yourself: jeoneun, your name, imnida. And where you're from.",
+  "gap": 0.6,
+  "k": "next",
+  "lead": 0,
+  "id": "en103"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Nine. 안녕히 계세요!",
+  "sub": "Don't forget to subscribe, like this video, and join us for Lesson Nine. Annyeonghi gyeseyo!",
+  "gap": 1.0,
+  "k": "bye",
+  "lead": 0,
+  "id": "en104"
+ }
+]

@@ -1,0 +1,527 @@
+[
+ {
+  "t0": 1.0,
+  "t1": 6.14,
+  "text": "You're leaving a café in Seoul. The owner smiles and says this."
+ },
+ {
+  "t0": 5.99,
+  "t1": 7.79,
+  "text": "안녕히 가세요 – annyeonghi gaseyo (goodbye: go in peace)"
+ },
+ {
+  "t0": 7.64,
+  "t1": 16.83,
+  "text": "What do you say back? Not the same words! Korean has two goodbyes, and the right one depends on who is leaving."
+ },
+ {
+  "t0": 17.03,
+  "t1": 23.53,
+  "text": "Welcome back to our Korean course! You can read Hangul now. Today, you'll start speaking."
+ },
+ {
+  "t0": 23.63,
+  "t1": 32.85,
+  "text": "Four phrases you'll use every single day in Korea: hello, thank you, sorry, and goodbye. And you'll know exactly when to use each one."
+ },
+ {
+  "t0": 33.05,
+  "t1": 34.85,
+  "text": "Let's start!"
+ },
+ {
+  "t0": 40.19,
+  "t1": 45.71,
+  "text": "The first word every learner needs: annyeonghaseyo. Hello."
+ },
+ {
+  "t0": 45.56,
+  "t1": 47.36,
+  "text": "안녕하세요 – annyeonghaseyo (hello)"
+ },
+ {
+  "t0": 47.19,
+  "t1": 55.21,
+  "text": "Annyeong means peace, or being well. So annyeonghaseyo really asks: are you at peace?"
+ },
+ {
+  "t0": 55.31,
+  "t1": 58.77,
+  "text": "Let's build it in three parts. Annyeong."
+ },
+ {
+  "t0": 58.57,
+  "t1": 60.37,
+  "text": "안녕 – annyeong (peace, being well)"
+ },
+ {
+  "t0": 59.56,
+  "t1": 61.36,
+  "text": "Ha."
+ },
+ {
+  "t0": 60.34,
+  "t1": 62.14,
+  "text": "하 – ha"
+ },
+ {
+  "t0": 61.11,
+  "t1": 62.91,
+  "text": "Seyo."
+ },
+ {
+  "t0": 62.12,
+  "t1": 63.92,
+  "text": "세요 – seyo"
+ },
+ {
+  "t0": 63.35,
+  "t1": 66.25,
+  "text": "Now all together. Say it with me."
+ },
+ {
+  "t0": 66.05,
+  "t1": 67.85,
+  "text": "안녕하세요 – annyeonghaseyo"
+ },
+ {
+  "t0": 69.58,
+  "t1": 75.6,
+  "text": "Koreans often bow a little when they say it. A small nod of the head is perfect."
+ },
+ {
+  "t0": 75.7,
+  "t1": 80.83,
+  "text": "It works morning, afternoon and evening. One hello for the whole day."
+ },
+ {
+  "t0": 80.93,
+  "t1": 86.05,
+  "text": "With close friends, keep only the first part: annyeong. Hi!"
+ },
+ {
+  "t0": 85.85,
+  "t1": 87.65,
+  "text": "안녕 – annyeong (hi, to friends)"
+ },
+ {
+  "t0": 86.94,
+  "t1": 92.24,
+  "text": "And on the news, or in a very formal speech, you'll hear annyeonghasimnikka."
+ },
+ {
+  "t0": 92.04,
+  "t1": 93.84,
+  "text": "안녕하십니까 – annyeonghasimnikka (very formal hello)"
+ },
+ {
+  "t0": 93.74,
+  "t1": 99.36,
+  "text": "But annyeonghaseyo, in the middle, is right with almost everyone. Use it."
+ },
+ {
+  "t0": 104.66,
+  "t1": 108.34,
+  "text": "Next: thank you. Gamsahamnida."
+ },
+ {
+  "t0": 108.19,
+  "t1": 109.99,
+  "text": "감사합니다 – gamsahamnida (thank you)"
+ },
+ {
+  "t0": 109.66,
+  "t1": 116.48,
+  "text": "Look closely. It's written hap, with ㅂ at the bottom. But you hear ham."
+ },
+ {
+  "t0": 116.38,
+  "t1": 123.75,
+  "text": "Before ㄴ, the ㅂ turns into ㅁ. It's easier to say. Gamsa-ham-nida."
+ },
+ {
+  "t0": 123.6,
+  "t1": 125.4,
+  "text": "감사합니다 [감사함니다] – gamsahamnida"
+ },
+ {
+  "t0": 126.97,
+  "t1": 134.83,
+  "text": "You'll hear this in every 'hamnida' and 'seumnida' ending. Here's another way to say thank you: gomapseumnida."
+ },
+ {
+  "t0": 134.68,
+  "t1": 136.48,
+  "text": "고맙습니다 [고맙씀니다] – gomapseumnida (thank you)"
+ },
+ {
+  "t0": 138.17,
+  "t1": 145.07,
+  "text": "Both are polite. Gamsahamnida is a little more formal. Gomapseumnida sounds a little warmer."
+ },
+ {
+  "t0": 145.17,
+  "t1": 152.23,
+  "text": "When someone thanks you, smile and say anieyo. It means 'no, not at all'."
+ },
+ {
+  "t0": 152.03,
+  "t1": 153.83,
+  "text": "아니에요 – anieyo (not at all)"
+ },
+ {
+  "t0": 160.04,
+  "t1": 166.7,
+  "text": "Bumped into someone? Late for class? You need: joesonghamnida. I'm sorry."
+ },
+ {
+  "t0": 166.55,
+  "t1": 168.35,
+  "text": "죄송합니다 [죄송함니다] – joesonghamnida (I'm sorry)"
+ },
+ {
+  "t0": 168.03,
+  "t1": 179.25,
+  "text": "The first syllable has the compound vowel ㅚ. Round your lips, then open: joe. And again, ham-nida."
+ },
+ {
+  "t0": 179.1,
+  "t1": 180.9,
+  "text": "죄송합니다 – joesonghamnida"
+ },
+ {
+  "t0": 182.58,
+  "t1": 189.24,
+  "text": "Joesonghamnida is the very polite sorry: to a teacher, a boss, a stranger."
+ },
+ {
+  "t0": 189.14,
+  "t1": 192.76,
+  "text": "Mianhaeyo is a softer, everyday sorry."
+ },
+ {
+  "t0": 192.56,
+  "t1": 194.36,
+  "text": "미안해요 – mianhaeyo (sorry)"
+ },
+ {
+  "t0": 193.89,
+  "t1": 196.71,
+  "text": "And with friends: mianhae."
+ },
+ {
+  "t0": 196.51,
+  "t1": 198.31,
+  "text": "미안해 – mianhae (sorry, to friends)"
+ },
+ {
+  "t0": 197.84,
+  "t1": 202.74,
+  "text": "If someone says sorry to you, answer: gwaenchanayo. It's okay."
+ },
+ {
+  "t0": 202.54,
+  "t1": 204.34,
+  "text": "괜찮아요 [괜차나요] – gwaenchanayo (it's okay)"
+ },
+ {
+  "t0": 203.92,
+  "t1": 212.7,
+  "text": "Remember the last lesson? The ㅎ goes silent, and the ㄴ slides over. Gwaen-cha-na-yo."
+ },
+ {
+  "t0": 212.5,
+  "t1": 214.3,
+  "text": "괜찮아요 – gwaenchanayo"
+ },
+ {
+  "t0": 220.78,
+  "t1": 225.68,
+  "text": "Now, the two goodbyes. Both start with annyeonghi: in peace."
+ },
+ {
+  "t0": 225.58,
+  "t1": 231.35,
+  "text": "To the person who is leaving, you say annyeonghi gaseyo. Go in peace."
+ },
+ {
+  "t0": 231.15,
+  "t1": 232.95,
+  "text": "안녕히 가세요 – annyeonghi gaseyo (go in peace)"
+ },
+ {
+  "t0": 234.8,
+  "t1": 239.94,
+  "text": "To the person who is staying, you say annyeonghi gyeseyo. Stay in peace."
+ },
+ {
+  "t0": 239.74,
+  "t1": 241.54,
+  "text": "안녕히 계세요 – annyeonghi gyeseyo (stay in peace)"
+ },
+ {
+  "t0": 243.4,
+  "t1": 246.28,
+  "text": "Listen to the difference: gaseyo, go."
+ },
+ {
+  "t0": 246.08,
+  "t1": 247.88,
+  "text": "가세요 – gaseyo (go)"
+ },
+ {
+  "t0": 247.15,
+  "t1": 249.42,
+  "text": "Gyeseyo, stay."
+ },
+ {
+  "t0": 249.22,
+  "t1": 251.02,
+  "text": "계세요 – gyeseyo (stay)"
+ },
+ {
+  "t0": 250.75,
+  "t1": 258.53,
+  "text": "So, back to the café. You are leaving, and the owner stays. The owner says annyeonghi gaseyo to you."
+ },
+ {
+  "t0": 258.43,
+  "t1": 261.73,
+  "text": "And you say annyeonghi gyeseyo to the owner."
+ },
+ {
+  "t0": 261.53,
+  "t1": 263.33,
+  "text": "안녕히 계세요 – annyeonghi gyeseyo"
+ },
+ {
+  "t0": 263.59,
+  "t1": 269.85,
+  "text": "And if you both walk away, in the street, you both say annyeonghi gaseyo."
+ },
+ {
+  "t0": 269.95,
+  "t1": 276.44,
+  "text": "With friends, it's easy: annyeong, again! Hello and goodbye are the same word."
+ },
+ {
+  "t0": 281.74,
+  "t1": 288.88,
+  "text": "Let's put it all together. A whole visit to a café, in eight lines. Listen and follow."
+ },
+ {
+  "t0": 289.78,
+  "t1": 291.58,
+  "text": "YOU: 안녕하세요 – annyeonghaseyo"
+ },
+ {
+  "t0": 292.21,
+  "t1": 294.01,
+  "text": "OWNER: 안녕하세요 – annyeonghaseyo"
+ },
+ {
+  "t0": 294.64,
+  "t1": 296.44,
+  "text": "YOU: 감사합니다 – gamsahamnida"
+ },
+ {
+  "t0": 296.91,
+  "t1": 298.71,
+  "text": "OWNER: 아니에요 – anieyo"
+ },
+ {
+  "t0": 299.02,
+  "t1": 300.82,
+  "text": "YOU: 죄송합니다 – joesonghamnida"
+ },
+ {
+  "t0": 301.4,
+  "t1": 303.2,
+  "text": "OWNER: 괜찮아요 – gwaenchanayo"
+ },
+ {
+  "t0": 303.78,
+  "t1": 305.58,
+  "text": "YOU: 안녕히 계세요 – annyeonghi gyeseyo"
+ },
+ {
+  "t0": 306.34,
+  "t1": 308.14,
+  "text": "OWNER: 안녕히 가세요 – annyeonghi gaseyo"
+ },
+ {
+  "t0": 308.29,
+  "t1": 312.55,
+  "text": "Every phrase from today, in one short visit. Now you!"
+ },
+ {
+  "t0": 313.05,
+  "t1": 318.91,
+  "text": "Your turn. I'll give you a situation. Say the right phrase first, then listen and check."
+ },
+ {
+  "t0": 319.81,
+  "t1": 322.3,
+  "text": "You meet your teacher in the morning."
+ },
+ {
+  "t0": 325.2,
+  "t1": 327.0,
+  "text": "안녕하세요 – annyeonghaseyo"
+ },
+ {
+  "t0": 327.53,
+  "t1": 330.11,
+  "text": "A shop assistant gives you your change."
+ },
+ {
+  "t0": 333.01,
+  "t1": 334.81,
+  "text": "감사합니다 – gamsahamnida"
+ },
+ {
+  "t0": 335.18,
+  "t1": 338.72,
+  "text": "You step on someone's foot on the subway."
+ },
+ {
+  "t0": 341.62,
+  "t1": 343.42,
+  "text": "죄송합니다 – joesonghamnida"
+ },
+ {
+  "t0": 343.9,
+  "t1": 346.15,
+  "text": "A guest is leaving your home."
+ },
+ {
+  "t0": 349.05,
+  "t1": 350.85,
+  "text": "안녕히 가세요 – annyeonghi gaseyo"
+ },
+ {
+  "t0": 351.5,
+  "t1": 354.05,
+  "text": "You leave your friend's parents' home."
+ },
+ {
+  "t0": 356.95,
+  "t1": 358.75,
+  "text": "안녕히 계세요 – annyeonghi gyeseyo"
+ },
+ {
+  "t0": 359.41,
+  "t1": 362.07,
+  "text": "Someone says sorry to you."
+ },
+ {
+  "t0": 364.97,
+  "t1": 366.77,
+  "text": "괜찮아요 – gwaenchanayo"
+ },
+ {
+  "t0": 367.25,
+  "t1": 369.83,
+  "text": "You see your best friend at school."
+ },
+ {
+  "t0": 372.73,
+  "t1": 374.53,
+  "text": "안녕 – annyeong"
+ },
+ {
+  "t0": 374.62,
+  "t1": 377.44,
+  "text": "A friend thanks you for your help."
+ },
+ {
+  "t0": 380.34,
+  "t1": 382.14,
+  "text": "아니에요 – anieyo"
+ },
+ {
+  "t0": 381.95,
+  "t1": 385.89,
+  "text": "Great! Pause the video and practise them again if you like."
+ },
+ {
+  "t0": 391.59,
+  "t1": 393.51,
+  "text": "Let's test what you learned!"
+ },
+ {
+  "t0": 393.81,
+  "t1": 397.14,
+  "text": "Question one: what does annyeong mean?"
+ },
+ {
+  "t0": 401.64,
+  "t1": 407.34,
+  "text": "Peace, or being well! Annyeonghaseyo asks: are you at peace?"
+ },
+ {
+  "t0": 408.14,
+  "t1": 411.18,
+  "text": "Question two: how do Koreans say this word?"
+ },
+ {
+  "t0": 415.68,
+  "t1": 421.21,
+  "text": "Gamsa-ham-nida! The ㅂ sounds like ㅁ."
+ },
+ {
+  "t0": 420.91,
+  "t1": 422.71,
+  "text": "감사합니다 [감사함니다] – gamsahamnida"
+ },
+ {
+  "t0": 422.98,
+  "t1": 427.56,
+  "text": "Question three: you're leaving a shop. What do you say to the shopkeeper?"
+ },
+ {
+  "t0": 432.06,
+  "t1": 436.16,
+  "text": "Annyeonghi gyeseyo! The shopkeeper is staying."
+ },
+ {
+  "t0": 435.86,
+  "t1": 437.66,
+  "text": "안녕히 계세요 – annyeonghi gyeseyo"
+ },
+ {
+  "t0": 438.22,
+  "t1": 441.36,
+  "text": "Last one. Listen. When do you say this?"
+ },
+ {
+  "t0": 441.26,
+  "t1": 443.06,
+  "text": "?"
+ },
+ {
+  "t0": 446.64,
+  "t1": 451.46,
+  "text": "When someone says sorry to you. Gwaenchanayo: it's okay."
+ },
+ {
+  "t0": 456.06,
+  "t1": 461.52,
+  "text": "Great job! You can now say hello, thank you, and sorry, and you know which goodbye to use."
+ },
+ {
+  "t0": 461.62,
+  "t1": 466.25,
+  "text": "Next time you leave a Korean café, you'll know: annyeonghi gyeseyo."
+ },
+ {
+  "t0": 466.45,
+  "t1": 473.72,
+  "text": "In our next lesson, you'll introduce yourself: jeoneun, your name, imnida. And where you're from."
+ },
+ {
+  "t0": 473.82,
+  "t1": 480.4,
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Nine. Annyeonghi gyeseyo!"
+ }
+]
