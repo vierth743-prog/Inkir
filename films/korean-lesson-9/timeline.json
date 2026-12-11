@@ -1,0 +1,1413 @@
+{
+ "scenes": [
+  {
+   "n": 1,
+   "t0": 0.0,
+   "t1": 35.206,
+   "title": "WELCOME"
+  },
+  {
+   "n": 2,
+   "t0": 35.206,
+   "t1": 102.496,
+   "title": "NICE TO MEET YOU"
+  },
+  {
+   "n": 3,
+   "t0": 102.496,
+   "t1": 193.159,
+   "title": "I AM …"
+  },
+  {
+   "n": 4,
+   "t0": 193.159,
+   "t1": 254.519,
+   "title": "WHERE ARE YOU FROM?"
+  },
+  {
+   "n": 5,
+   "t0": 254.519,
+   "t1": 321.351,
+   "title": "WHAT DO YOU DO?"
+  },
+  {
+   "n": 6,
+   "t0": 321.351,
+   "t1": 422.451,
+   "title": "PRACTICE"
+  },
+  {
+   "n": 7,
+   "t0": 422.451,
+   "t1": 486.738,
+   "title": "MINI QUIZ"
+  },
+  {
+   "n": 8,
+   "t0": 486.738,
+   "t1": 516.078,
+   "title": "SEE YOU NEXT TIME"
+  }
+ ],
+ "lines": [
+  {
+   "id": "en000",
+   "voice": "en",
+   "scene": 1,
+   "t0": 1.0,
+   "dur": 6.39,
+   "text": "You're at a party in Seoul. A young man walks up to you, bows a little, and says this.",
+   "sub": "You're at a party in Seoul. A young man walks up to you, bows a little, and says this.",
+   "k": "party",
+   "lead": 0
+  },
+  {
+   "id": "ko001",
+   "voice": "ko",
+   "scene": 1,
+   "t0": 7.74,
+   "dur": 2.126,
+   "text": "안녕하세요. 저는 민준입니다.",
+   "sub": "안녕하세요. 저는 민준입니다. – annyeonghaseyo. jeoneun minjun-imnida.",
+   "k": "partyko",
+   "lead": 0
+  },
+  {
+   "id": "en002",
+   "voice": "en",
+   "scene": 1,
+   "t0": 10.466,
+   "dur": 3.27,
+   "text": "Hello, I'm Minjun. Now he's waiting for you. What do you say?",
+   "sub": "Hello, I'm Minjun. Now he's waiting for you. What do you say?",
+   "k": "wait",
+   "lead": 0
+  },
+  {
+   "id": "en003",
+   "voice": "en",
+   "scene": 1,
+   "t0": 14.536,
+   "dur": 7.04,
+   "text": "Welcome back to our Korean course! Last time you learned hello, thank you and goodbye. Today, you'll introduce yourself.",
+   "sub": "Welcome back to our Korean course! Last time you learned hello, thank you and goodbye. Today, you'll introduce yourself.",
+   "k": "known",
+   "lead": 0
+  },
+  {
+   "id": "en004",
+   "voice": "en",
+   "scene": 1,
+   "t0": 22.176,
+   "dur": 9.5,
+   "text": "Your name, your country, and what you do. And the words Koreans always say when they meet someone new.",
+   "sub": "Your name, your country, and what you do. And the words Koreans always say when they meet someone new.",
+   "k": "goal",
+   "lead": 0
+  },
+  {
+   "id": "en005",
+   "voice": "en",
+   "scene": 1,
+   "t0": 32.376,
+   "dur": 0.63,
+   "text": "Let's start!",
+   "sub": "Let's start!",
+   "k": "go",
+   "lead": 0
+  },
+  {
+   "id": "en006",
+   "voice": "en",
+   "scene": 2,
+   "t0": 39.206,
+   "dur": 5.9,
+   "text": "When you meet someone for the first time, say: 만나서 반갑습니다. Nice to meet you.",
+   "sub": "When you meet someone for the first time, say: mannaseo bangapseumnida. Nice to meet you.",
+   "k": "nice",
+   "lead": 0
+  },
+  {
+   "id": "ko007",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 45.456,
+   "dur": 1.18,
+   "text": "만나서 반갑습니다",
+   "sub": "만나서 반갑습니다 – mannaseo bangapseumnida (nice to meet you)",
+   "k": "niceko",
+   "lead": 0
+  },
+  {
+   "id": "en008",
+   "voice": "en",
+   "scene": 2,
+   "t0": 47.336,
+   "dur": 7.28,
+   "text": "만나서 means: because we met. 반갑습니다 means: I'm glad. Because we met, I'm glad!",
+   "sub": "Mannaseo means: because we met. Bangapseumnida means: I'm glad. Because we met, I'm glad!",
+   "k": "parts",
+   "lead": 0
+  },
+  {
+   "id": "en009",
+   "voice": "en",
+   "scene": 2,
+   "t0": 55.216,
+   "dur": 7.04,
+   "text": "Listen to the end. It's written 반갑-습-니다, but you hear 반갑-씀-니다.",
+   "sub": "Listen to the end. It's written bangap-seup-nida, but you hear bangap-sseum-nida.",
+   "k": "said",
+   "lead": 0
+  },
+  {
+   "id": "en010",
+   "voice": "en",
+   "scene": 2,
+   "t0": 62.556,
+   "dur": 8.77,
+   "text": "The 비읍 makes the next 시옷 sound hard, and the second 비읍 turns into 미음 before 니은, just like in 감사합니다.",
+   "sub": "The ㅂ makes the next ㅅ sound hard, and the second ㅂ turns into ㅁ before ㄴ, just like in gamsahamnida.",
+   "k": "rule",
+   "lead": 0
+  },
+  {
+   "id": "ko011",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 71.626,
+   "dur": 0.91,
+   "text": "반갑습니다",
+   "sub": "반갑습니다 [반갑씀니다] – bangapseumnida",
+   "k": "saidko",
+   "lead": 0
+  },
+  {
+   "id": "en012",
+   "voice": "en",
+   "scene": 2,
+   "t0": 75.136,
+   "dur": 1.84,
+   "text": "All together now. Say it with me.",
+   "sub": "All together now. Say it with me.",
+   "k": "together",
+   "lead": 0
+  },
+  {
+   "id": "ko013",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 77.276,
+   "dur": 1.18,
+   "text": "만나서 반갑습니다",
+   "sub": "만나서 반갑습니다 – mannaseo bangapseumnida",
+   "k": "niceko2",
+   "lead": 0
+  },
+  {
+   "id": "en014",
+   "voice": "en",
+   "scene": 2,
+   "t0": 81.056,
+   "dur": 4.16,
+   "text": "With friends your own age, it's softer: 반가워요.",
+   "sub": "With friends your own age, it's softer: bangawoyo.",
+   "k": [
+    "lad",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko015",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 85.516,
+   "dur": 0.69,
+   "text": "반가워요",
+   "sub": "반가워요 – bangawoyo (nice to meet you, softer)",
+   "k": [
+    "ladko",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en016",
+   "voice": "en",
+   "scene": 2,
+   "t0": 86.806,
+   "dur": 8.16,
+   "text": "And at a very polite first meeting, Koreans say 처음 뵙겠습니다. Literally: I see you for the first time.",
+   "sub": "And at a very polite first meeting, Koreans say cheoeum boepgetseumnida. Literally: I see you for the first time.",
+   "k": [
+    "lad",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko017",
+   "voice": "ko",
+   "scene": 2,
+   "t0": 95.266,
+   "dur": 1.06,
+   "text": "처음 뵙겠습니다",
+   "sub": "처음 뵙겠습니다 – cheoeum boepgetseumnida (how do you do)",
+   "k": [
+    "ladko",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en018",
+   "voice": "en",
+   "scene": 2,
+   "t0": 97.026,
+   "dur": 3.67,
+   "text": "Both come with a small bow, like 안녕하세요.",
+   "sub": "Both come with a small bow, like annyeonghaseyo.",
+   "k": "bow",
+   "lead": 0
+  },
+  {
+   "id": "en019",
+   "voice": "en",
+   "scene": 3,
+   "t0": 106.496,
+   "dur": 7.44,
+   "text": "Now the most useful sentence in this lesson: 저는, your name, 입니다. I am...",
+   "sub": "Now the most useful sentence in this lesson: jeoneun, your name, imnida. I am...",
+   "k": "pat",
+   "lead": 0
+  },
+  {
+   "id": "en020",
+   "voice": "en",
+   "scene": 3,
+   "t0": 114.536,
+   "dur": 5.11,
+   "text": "저 means I. It's the polite, humble word for I.",
+   "sub": "Jeo means I. It's the polite, humble word for I.",
+   "k": "jeo",
+   "lead": 0
+  },
+  {
+   "id": "ko021",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 119.946,
+   "dur": 0.43,
+   "text": "저",
+   "sub": "저 – jeo (I, polite)",
+   "k": "jeoko",
+   "lead": 0
+  },
+  {
+   "id": "en022",
+   "voice": "en",
+   "scene": 3,
+   "t0": 120.976,
+   "dur": 4.16,
+   "text": "는 marks the topic. 저는: as for me.",
+   "sub": "Neun marks the topic. Jeoneun: as for me.",
+   "k": "neun",
+   "lead": 0
+  },
+  {
+   "id": "ko023",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 125.436,
+   "dur": 0.743,
+   "text": "저는",
+   "sub": "저는 – jeoneun (as for me)",
+   "k": "neunko",
+   "lead": 0
+  },
+  {
+   "id": "en024",
+   "voice": "en",
+   "scene": 3,
+   "t0": 126.779,
+   "dur": 10.56,
+   "text": "입니다 means am, or is. Look closely: it's written 입, but you say 임. The 비읍 before 니은 becomes 미음, again!",
+   "sub": "Imnida means am, or is. Look closely: it's written ip, but you say im. The ㅂ before ㄴ becomes ㅁ, again!",
+   "k": "imnida",
+   "lead": 0
+  },
+  {
+   "id": "ko025",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 137.639,
+   "dur": 0.55,
+   "text": "입니다",
+   "sub": "입니다 [임니다] – imnida (am, is)",
+   "k": "imko",
+   "lead": 0
+  },
+  {
+   "id": "en026",
+   "voice": "en",
+   "scene": 3,
+   "t0": 140.789,
+   "dur": 3.04,
+   "text": "So Minjun says: 저는 민준입니다.",
+   "sub": "So Minjun says: jeoneun Minjun-imnida.",
+   "k": "ex",
+   "lead": 0
+  },
+  {
+   "id": "ko027",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 144.129,
+   "dur": 1.21,
+   "text": "저는 민준입니다",
+   "sub": "저는 민준입니다 – jeoneun minjun-imnida (I'm Minjun)",
+   "k": "exko",
+   "lead": 0
+  },
+  {
+   "id": "en028",
+   "voice": "en",
+   "scene": 3,
+   "t0": 145.939,
+   "dur": 2.56,
+   "text": "And Sarah says: 저는 사라입니다.",
+   "sub": "And Sarah says: jeoneun Sara-imnida.",
+   "k": "ex2",
+   "lead": 0
+  },
+  {
+   "id": "ko029",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 148.799,
+   "dur": 1.12,
+   "text": "저는 사라입니다",
+   "sub": "저는 사라입니다 – jeoneun sara-imnida (I'm Sarah)",
+   "k": "ex2ko",
+   "lead": 0
+  },
+  {
+   "id": "en030",
+   "voice": "en",
+   "scene": 3,
+   "t0": 150.519,
+   "dur": 4.23,
+   "text": "In Hangul, 입니다 is joined to the name. No space.",
+   "sub": "In Hangul, imnida is joined to the name. No space.",
+   "k": "glue",
+   "lead": 0
+  },
+  {
+   "id": "en031",
+   "voice": "en",
+   "scene": 3,
+   "t0": 155.249,
+   "dur": 4.88,
+   "text": "Now you. Say 저는, your own name, 입니다.",
+   "sub": "Now you. Say jeoneun, your own name, imnida.",
+   "k": "you",
+   "lead": 0
+  },
+  {
+   "id": "en032",
+   "voice": "en",
+   "scene": 3,
+   "t0": 164.329,
+   "dur": 5.52,
+   "text": "You can also say: 제 이름은, your name, 입니다. My name is...",
+   "sub": "You can also say: je ireumeun, your name, imnida. My name is...",
+   "k": "name",
+   "lead": 0
+  },
+  {
+   "id": "ko033",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 170.149,
+   "dur": 1.44,
+   "text": "제 이름은 사라입니다",
+   "sub": "제 이름은 사라입니다 – je ireumeun sara-imnida (my name is Sarah)",
+   "k": "nameko",
+   "lead": 0
+  },
+  {
+   "id": "en034",
+   "voice": "en",
+   "scene": 3,
+   "t0": 172.189,
+   "dur": 8.4,
+   "text": "Hear the linking from Lesson Seven? 이름은 is said 이-르-믄. The 미음 slides into the empty seat.",
+   "sub": "Hear the linking from Lesson Seven? Ireumeun is said i-reu-meun. The ㅁ slides into the empty seat.",
+   "k": "link",
+   "lead": 0
+  },
+  {
+   "id": "ko035",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 180.889,
+   "dur": 0.61,
+   "text": "이름은",
+   "sub": "이름은 [이르믄] – ireumeun",
+   "k": "linkko",
+   "lead": 0
+  },
+  {
+   "id": "en036",
+   "voice": "en",
+   "scene": 3,
+   "t0": 184.099,
+   "dur": 4.32,
+   "text": "And to ask someone's name: 이름이 뭐예요? What's your name?",
+   "sub": "And to ask someone's name: ireumi mwoyeyo? What's your name?",
+   "k": "ask",
+   "lead": 0
+  },
+  {
+   "id": "ko037",
+   "voice": "ko",
+   "scene": 3,
+   "t0": 188.719,
+   "dur": 1.04,
+   "text": "이름이 뭐예요?",
+   "sub": "이름이 뭐예요? – ireumi mwoyeyo? (what's your name?)",
+   "k": "askko",
+   "lead": 0
+  },
+  {
+   "id": "en038",
+   "voice": "en",
+   "scene": 4,
+   "t0": 197.159,
+   "dur": 7.28,
+   "text": "Next, your country. In Korean this is easy: the country, plus 사람. Person.",
+   "sub": "Next, your country. In Korean this is easy: the country, plus saram. Person.",
+   "k": "country",
+   "lead": 0
+  },
+  {
+   "id": "ko039",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 204.739,
+   "dur": 0.51,
+   "text": "사람",
+   "sub": "사람 – saram (person)",
+   "k": "saramko",
+   "lead": 0
+  },
+  {
+   "id": "en040",
+   "voice": "en",
+   "scene": 4,
+   "t0": 205.849,
+   "dur": 3.67,
+   "text": "미국 is America. 미국 사람: an American.",
+   "sub": "Miguk is America. Miguk saram: an American.",
+   "k": "eq",
+   "lead": 0
+  },
+  {
+   "id": "ko041",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 209.819,
+   "dur": 0.74,
+   "text": "미국 사람",
+   "sub": "미국 사람 – miguk saram (American)",
+   "k": "eqko",
+   "lead": 0
+  },
+  {
+   "id": "en042",
+   "voice": "en",
+   "scene": 4,
+   "t0": 211.259,
+   "dur": 1.82,
+   "text": "Listen and repeat after each one.",
+   "sub": "Listen and repeat after each one.",
+   "k": "list",
+   "lead": 0
+  },
+  {
+   "id": "ko043",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 213.579,
+   "dur": 0.89,
+   "text": "영국 사람",
+   "sub": "영국 사람 – yeongguk saram (British)",
+   "k": [
+    "c",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko044",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 217.069,
+   "dur": 0.95,
+   "text": "캐나다 사람",
+   "sub": "캐나다 사람 – kaenada saram (Canadian)",
+   "k": [
+    "c",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko045",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 220.619,
+   "dur": 0.67,
+   "text": "호주 사람",
+   "sub": "호주 사람 – hoju saram (Australian)",
+   "k": [
+    "c",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko046",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 223.889,
+   "dur": 0.7,
+   "text": "인도 사람",
+   "sub": "인도 사람 – indo saram (Indian)",
+   "k": [
+    "c",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko047",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 227.189,
+   "dur": 0.81,
+   "text": "한국 사람",
+   "sub": "한국 사람 – hanguk saram (Korean)",
+   "k": [
+    "c",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en048",
+   "voice": "en",
+   "scene": 4,
+   "t0": 230.599,
+   "dur": 4.84,
+   "text": "Now in the sentence: 저는 미국 사람입니다. I'm American.",
+   "sub": "Now in the sentence: jeoneun miguk saram-imnida. I'm American.",
+   "k": "sent",
+   "lead": 0
+  },
+  {
+   "id": "ko049",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 235.739,
+   "dur": 1.29,
+   "text": "저는 미국 사람입니다",
+   "sub": "저는 미국 사람입니다 – jeoneun miguk saram-imnida (I'm American)",
+   "k": "sentko",
+   "lead": 0
+  },
+  {
+   "id": "en050",
+   "voice": "en",
+   "scene": 4,
+   "t0": 239.629,
+   "dur": 4.96,
+   "text": "Koreans will often ask you: 어느 나라 사람이에요? Which country are you from?",
+   "sub": "Koreans will often ask you: eoneu nara saramieyo? Which country are you from?",
+   "k": "from",
+   "lead": 0
+  },
+  {
+   "id": "ko051",
+   "voice": "ko",
+   "scene": 4,
+   "t0": 244.889,
+   "dur": 1.16,
+   "text": "어느 나라 사람이에요?",
+   "sub": "어느 나라 사람이에요? – eoneu nara saramieyo? (which country are you from?)",
+   "k": "fromko",
+   "lead": 0
+  },
+  {
+   "id": "en052",
+   "voice": "en",
+   "scene": 4,
+   "t0": 246.649,
+   "dur": 2.87,
+   "text": "Answer with your own country. Your turn!",
+   "sub": "Answer with your own country. Your turn!",
+   "k": "yours",
+   "lead": 0
+  },
+  {
+   "id": "en053",
+   "voice": "en",
+   "scene": 5,
+   "t0": 258.519,
+   "dur": 4.88,
+   "text": "Last: what you do. Same sentence, new word. Here are four jobs.",
+   "sub": "Last: what you do. Same sentence, new word. Here are four jobs.",
+   "k": "job",
+   "lead": 0
+  },
+  {
+   "id": "en054",
+   "voice": "en",
+   "scene": 5,
+   "t0": 263.899,
+   "dur": 2.13,
+   "text": "A student: 학생.",
+   "sub": "A student: haksaeng.",
+   "k": [
+    "j",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko055",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 266.329,
+   "dur": 0.952,
+   "text": "학생",
+   "sub": "학생 – haksaeng (student)",
+   "k": [
+    "jko",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en056",
+   "voice": "en",
+   "scene": 5,
+   "t0": 269.481,
+   "dur": 2.4,
+   "text": "An office worker: 회사원.",
+   "sub": "An office worker: hoesawon.",
+   "k": [
+    "j",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko057",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 272.181,
+   "dur": 0.69,
+   "text": "회사원",
+   "sub": "회사원 – hoesawon (office worker)",
+   "k": [
+    "jko",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en058",
+   "voice": "en",
+   "scene": 5,
+   "t0": 275.071,
+   "dur": 1.52,
+   "text": "A doctor: 의사.",
+   "sub": "A doctor: uisa.",
+   "k": [
+    "j",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko059",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 276.891,
+   "dur": 0.47,
+   "text": "의사",
+   "sub": "의사 – uisa (doctor)",
+   "k": [
+    "jko",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en060",
+   "voice": "en",
+   "scene": 5,
+   "t0": 279.561,
+   "dur": 1.59,
+   "text": "A teacher: 교사.",
+   "sub": "A teacher: gyosa.",
+   "k": [
+    "j",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko061",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 281.451,
+   "dur": 0.55,
+   "text": "교사",
+   "sub": "교사 – gyosa (teacher)",
+   "k": [
+    "jko",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en062",
+   "voice": "en",
+   "scene": 5,
+   "t0": 284.201,
+   "dur": 10.16,
+   "text": "Careful! 선생님 also means teacher, but 님 is a title of respect. Use it for your teacher, never for yourself.",
+   "sub": "Careful! Seonsaengnim also means teacher, but nim is a title of respect. Use it for your teacher, never for yourself.",
+   "k": "trap",
+   "lead": 0
+  },
+  {
+   "id": "en063",
+   "voice": "en",
+   "scene": 5,
+   "t0": 295.061,
+   "dur": 5.2,
+   "text": "So a student says: 저는 학생입니다. I'm a student.",
+   "sub": "So a student says: jeoneun haksaeng-imnida. I'm a student.",
+   "k": "jsent",
+   "lead": 0
+  },
+  {
+   "id": "ko064",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 300.561,
+   "dur": 1.21,
+   "text": "저는 학생입니다",
+   "sub": "저는 학생입니다 – jeoneun haksaeng-imnida (I'm a student)",
+   "k": "jsentko",
+   "lead": 0
+  },
+  {
+   "id": "en065",
+   "voice": "en",
+   "scene": 5,
+   "t0": 304.371,
+   "dur": 4.16,
+   "text": "Finish your introduction like Koreans do: 잘 부탁드립니다.",
+   "sub": "Finish your introduction like Koreans do: jal butakdeurimnida.",
+   "k": "end",
+   "lead": 0
+  },
+  {
+   "id": "ko066",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 308.831,
+   "dur": 1.04,
+   "text": "잘 부탁드립니다",
+   "sub": "잘 부탁드립니다 – jal butakdeurimnida (I look forward to knowing you)",
+   "k": "endko",
+   "lead": 0
+  },
+  {
+   "id": "en067",
+   "voice": "en",
+   "scene": 5,
+   "t0": 310.471,
+   "dur": 6.14,
+   "text": "Word for word: please treat me well. It means: I look forward to knowing you. Say it with me.",
+   "sub": "Word for word: please treat me well. It means: I look forward to knowing you. Say it with me.",
+   "k": "endmean",
+   "lead": 0
+  },
+  {
+   "id": "ko068",
+   "voice": "ko",
+   "scene": 5,
+   "t0": 316.911,
+   "dur": 1.04,
+   "text": "잘 부탁드립니다",
+   "sub": "잘 부탁드립니다 – jal butakdeurimnida",
+   "k": "endko2",
+   "lead": 0
+  },
+  {
+   "id": "en069",
+   "voice": "en",
+   "scene": 6,
+   "t0": 325.351,
+   "dur": 5.51,
+   "text": "Let's hear a whole introduction. Sarah meets Minjun. Listen and follow.",
+   "sub": "Let's hear a whole introduction. Sarah meets Minjun. Listen and follow.",
+   "k": "dia",
+   "lead": 0
+  },
+  {
+   "id": "ko070",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 332.261,
+   "dur": 1.06,
+   "text": "처음 뵙겠습니다",
+   "sub": "MINJUN: 처음 뵙겠습니다 – cheoeum boepgetseumnida",
+   "k": [
+    "dia",
+    0
+   ],
+   "lead": 0.6
+  },
+  {
+   "id": "ko071",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 334.821,
+   "dur": 1.12,
+   "text": "저는 사라입니다",
+   "sub": "SARAH: 저는 사라입니다 – jeoneun sara-imnida",
+   "k": [
+    "dia",
+    1
+   ],
+   "lead": 0.6
+  },
+  {
+   "id": "ko072",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 337.441,
+   "dur": 1.21,
+   "text": "저는 민준입니다",
+   "sub": "MINJUN: 저는 민준입니다 – jeoneun minjun-imnida",
+   "k": [
+    "dia",
+    2
+   ],
+   "lead": 0.6
+  },
+  {
+   "id": "ko073",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 340.151,
+   "dur": 1.16,
+   "text": "어느 나라 사람이에요?",
+   "sub": "MINJUN: 어느 나라 사람이에요? – eoneu nara saramieyo?",
+   "k": [
+    "dia",
+    3
+   ],
+   "lead": 0.6
+  },
+  {
+   "id": "ko074",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 342.811,
+   "dur": 1.09,
+   "text": "캐나다 사람입니다",
+   "sub": "SARAH: 캐나다 사람입니다 – kaenada saram-imnida",
+   "k": [
+    "dia",
+    4
+   ],
+   "lead": 0.6
+  },
+  {
+   "id": "ko075",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 345.401,
+   "dur": 1.18,
+   "text": "만나서 반갑습니다",
+   "sub": "MINJUN: 만나서 반갑습니다 – mannaseo bangapseumnida",
+   "k": [
+    "dia",
+    5
+   ],
+   "lead": 0.6
+  },
+  {
+   "id": "ko076",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 348.081,
+   "dur": 1.04,
+   "text": "잘 부탁드립니다",
+   "sub": "SARAH: 잘 부탁드립니다 – jal butakdeurimnida",
+   "k": [
+    "dia",
+    6
+   ],
+   "lead": 0.6
+  },
+  {
+   "id": "en077",
+   "voice": "en",
+   "scene": 6,
+   "t0": 350.021,
+   "dur": 2.4,
+   "text": "Short and polite. Now you!",
+   "sub": "Short and polite. Now you!",
+   "k": "diadone",
+   "lead": 0
+  },
+  {
+   "id": "en078",
+   "voice": "en",
+   "scene": 6,
+   "t0": 353.421,
+   "dur": 4.24,
+   "text": "Your turn. Read the task, say it first, then listen and check.",
+   "sub": "Your turn. Read the task, say it first, then listen and check.",
+   "k": "rules",
+   "lead": 0
+  },
+  {
+   "id": "en079",
+   "voice": "en",
+   "scene": 6,
+   "t0": 359.061,
+   "dur": 1.76,
+   "text": "Say: nice to meet you.",
+   "sub": "Say: nice to meet you.",
+   "k": [
+    "sit",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko080",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 364.621,
+   "dur": 1.18,
+   "text": "만나서 반갑습니다",
+   "sub": "만나서 반갑습니다 – mannaseo bangapseumnida",
+   "k": [
+    "sitko",
+    0
+   ],
+   "lead": 3.6
+  },
+  {
+   "id": "en081",
+   "voice": "en",
+   "scene": 6,
+   "t0": 367.201,
+   "dur": 1.84,
+   "text": "Say: I'm a student.",
+   "sub": "Say: I'm a student.",
+   "k": [
+    "sit",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko082",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 372.841,
+   "dur": 1.21,
+   "text": "저는 학생입니다",
+   "sub": "저는 학생입니다 – jeoneun haksaeng-imnida",
+   "k": [
+    "sitko",
+    1
+   ],
+   "lead": 3.6
+  },
+  {
+   "id": "en083",
+   "voice": "en",
+   "scene": 6,
+   "t0": 375.451,
+   "dur": 1.68,
+   "text": "Ask: what's your name?",
+   "sub": "Ask: what's your name?",
+   "k": [
+    "sit",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko084",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 380.931,
+   "dur": 1.04,
+   "text": "이름이 뭐예요?",
+   "sub": "이름이 뭐예요? – ireumi mwoyeyo?",
+   "k": [
+    "sitko",
+    2
+   ],
+   "lead": 3.6
+  },
+  {
+   "id": "en085",
+   "voice": "en",
+   "scene": 6,
+   "t0": 383.371,
+   "dur": 1.6,
+   "text": "Say: I'm Korean.",
+   "sub": "Say: I'm Korean.",
+   "k": [
+    "sit",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko086",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 388.771,
+   "dur": 1.33,
+   "text": "저는 한국 사람입니다",
+   "sub": "저는 한국 사람입니다 – jeoneun hanguk saram-imnida",
+   "k": [
+    "sitko",
+    3
+   ],
+   "lead": 3.6
+  },
+  {
+   "id": "en087",
+   "voice": "en",
+   "scene": 6,
+   "t0": 391.501,
+   "dur": 2.64,
+   "text": "Say: my name is Sarah.",
+   "sub": "Say: my name is Sarah.",
+   "k": [
+    "sit",
+    4
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko088",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 397.941,
+   "dur": 1.44,
+   "text": "제 이름은 사라입니다",
+   "sub": "제 이름은 사라입니다 – je ireumeun sara-imnida",
+   "k": [
+    "sitko",
+    4
+   ],
+   "lead": 3.6
+  },
+  {
+   "id": "en089",
+   "voice": "en",
+   "scene": 6,
+   "t0": 400.781,
+   "dur": 2.16,
+   "text": "Say: I'm an office worker.",
+   "sub": "Say: I'm an office worker.",
+   "k": [
+    "sit",
+    5
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko090",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 406.741,
+   "dur": 1.15,
+   "text": "저는 회사원입니다",
+   "sub": "저는 회사원입니다 – jeoneun hoesawon-imnida",
+   "k": [
+    "sitko",
+    5
+   ],
+   "lead": 3.6
+  },
+  {
+   "id": "en091",
+   "voice": "en",
+   "scene": 6,
+   "t0": 409.291,
+   "dur": 2.16,
+   "text": "End your introduction politely.",
+   "sub": "End your introduction politely.",
+   "k": [
+    "sit",
+    6
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko092",
+   "voice": "ko",
+   "scene": 6,
+   "t0": 415.251,
+   "dur": 1.04,
+   "text": "잘 부탁드립니다",
+   "sub": "잘 부탁드립니다 – jal butakdeurimnida",
+   "k": [
+    "sitko",
+    6
+   ],
+   "lead": 3.6
+  },
+  {
+   "id": "en093",
+   "voice": "en",
+   "scene": 6,
+   "t0": 417.291,
+   "dur": 2.96,
+   "text": "Great! Pause the video and try your own introduction.",
+   "sub": "Great! Pause the video and try your own introduction.",
+   "k": "done",
+   "lead": 0
+  },
+  {
+   "id": "en094",
+   "voice": "en",
+   "scene": 7,
+   "t0": 426.451,
+   "dur": 1.26,
+   "text": "Let's test what you learned!",
+   "sub": "Let's test what you learned!",
+   "k": null,
+   "lead": 0
+  },
+  {
+   "id": "en095",
+   "voice": "en",
+   "scene": 7,
+   "t0": 428.511,
+   "dur": 3.04,
+   "text": "Question one: what does 저 mean?",
+   "sub": "Question one: what does jeo mean?",
+   "k": [
+    "ask",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en096",
+   "voice": "en",
+   "scene": 7,
+   "t0": 436.551,
+   "dur": 2.4,
+   "text": "I! The polite word for I.",
+   "sub": "I! The polite word for I.",
+   "k": [
+    "ans",
+    0
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en097",
+   "voice": "en",
+   "scene": 7,
+   "t0": 440.251,
+   "dur": 3.52,
+   "text": "Question two: how do Koreans say this word?",
+   "sub": "Question two: how do Koreans say this word?",
+   "k": [
+    "ask",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en098",
+   "voice": "en",
+   "scene": 7,
+   "t0": 448.771,
+   "dur": 4.32,
+   "text": "임-니다! The 비읍 sounds like 미음.",
+   "sub": "Im-nida! The ㅂ sounds like ㅁ.",
+   "k": [
+    "ans",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko099",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 453.291,
+   "dur": 0.55,
+   "text": "입니다",
+   "sub": "입니다 [임니다] – imnida",
+   "k": [
+    "ans",
+    1
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en100",
+   "voice": "en",
+   "scene": 7,
+   "t0": 455.141,
+   "dur": 4.16,
+   "text": "Question three: you're a teacher. How do you introduce yourself?",
+   "sub": "Question three: you're a teacher. How do you introduce yourself?",
+   "k": [
+    "ask",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en101",
+   "voice": "en",
+   "scene": 7,
+   "t0": 464.301,
+   "dur": 3.76,
+   "text": "저는 교사입니다! Never 선생님 for yourself.",
+   "sub": "Jeoneun gyosa-imnida! Never seonsaengnim for yourself.",
+   "k": [
+    "ans",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko102",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 468.261,
+   "dur": 1.347,
+   "text": "저는 교사입니다",
+   "sub": "저는 교사입니다 – jeoneun gyosa-imnida",
+   "k": [
+    "ans",
+    2
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en103",
+   "voice": "en",
+   "scene": 7,
+   "t0": 470.908,
+   "dur": 2.67,
+   "text": "Last one. Listen. What is she asking?",
+   "sub": "Last one. Listen. What is she asking?",
+   "k": [
+    "ask",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "ko104",
+   "voice": "ko",
+   "scene": 7,
+   "t0": 473.978,
+   "dur": 1.16,
+   "text": "어느 나라 사람이에요?",
+   "sub": "?",
+   "k": [
+    "play",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en105",
+   "voice": "en",
+   "scene": 7,
+   "t0": 479.638,
+   "dur": 5.0,
+   "text": "Your country! 어느 나라 사람이에요: which country are you from?",
+   "sub": "Your country! Eoneu nara saramieyo: which country are you from?",
+   "k": [
+    "ans",
+    3
+   ],
+   "lead": 0
+  },
+  {
+   "id": "en106",
+   "voice": "en",
+   "scene": 8,
+   "t0": 489.738,
+   "dur": 5.2,
+   "text": "Great job! Now you can say who you are, where you're from and what you do.",
+   "sub": "Great job! Now you can say who you are, where you're from and what you do.",
+   "k": "sum",
+   "lead": 0
+  },
+  {
+   "id": "en107",
+   "voice": "en",
+   "scene": 8,
+   "t0": 495.538,
+   "dur": 5.04,
+   "text": "So next time someone says 저는 민준입니다, you'll know exactly what to answer.",
+   "sub": "So next time someone says jeoneun Minjun-imnida, you'll know exactly what to answer.",
+   "k": "sum2",
+   "lead": 0
+  },
+  {
+   "id": "en108",
+   "voice": "en",
+   "scene": 8,
+   "t0": 501.278,
+   "dur": 6.56,
+   "text": "In our next lesson: numbers! 일, 이, 삼. And how to say prices and phone numbers.",
+   "sub": "In our next lesson: numbers! Il, i, sam. And how to say prices and phone numbers.",
+   "k": "next",
+   "lead": 0
+  },
+  {
+   "id": "en109",
+   "voice": "en",
+   "scene": 8,
+   "t0": 508.438,
+   "dur": 5.84,
+   "text": "Don't forget to subscribe, like this video, and join us for Lesson Ten. 잘 부탁드립니다!",
+   "sub": "Don't forget to subscribe, like this video, and join us for Lesson Ten. Jal butakdeurimnida!",
+   "k": "bye",
+   "lead": 0
+  }
+ ],
+ "end": 516.078,
+ "dur": 530.078
+}

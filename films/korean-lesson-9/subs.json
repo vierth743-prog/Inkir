@@ -1,0 +1,552 @@
+[
+ {
+  "t0": 1.0,
+  "t1": 7.89,
+  "text": "You're at a party in Seoul. A young man walks up to you, bows a little, and says this."
+ },
+ {
+  "t0": 7.74,
+  "t1": 10.366,
+  "text": "안녕하세요. 저는 민준입니다. – annyeonghaseyo. jeoneun minjun-imnida."
+ },
+ {
+  "t0": 10.466,
+  "t1": 14.236,
+  "text": "Hello, I'm Minjun. Now he's waiting for you. What do you say?"
+ },
+ {
+  "t0": 14.536,
+  "t1": 22.076,
+  "text": "Welcome back to our Korean course! Last time you learned hello, thank you and goodbye. Today, you'll introduce yourself."
+ },
+ {
+  "t0": 22.176,
+  "t1": 32.176,
+  "text": "Your name, your country, and what you do. And the words Koreans always say when they meet someone new."
+ },
+ {
+  "t0": 32.376,
+  "t1": 34.176,
+  "text": "Let's start!"
+ },
+ {
+  "t0": 39.206,
+  "t1": 45.606,
+  "text": "When you meet someone for the first time, say: mannaseo bangapseumnida. Nice to meet you."
+ },
+ {
+  "t0": 45.456,
+  "t1": 47.256,
+  "text": "만나서 반갑습니다 – mannaseo bangapseumnida (nice to meet you)"
+ },
+ {
+  "t0": 47.336,
+  "t1": 55.116,
+  "text": "Mannaseo means: because we met. Bangapseumnida means: I'm glad. Because we met, I'm glad!"
+ },
+ {
+  "t0": 55.216,
+  "t1": 62.756,
+  "text": "Listen to the end. It's written bangap-seup-nida, but you hear bangap-sseum-nida."
+ },
+ {
+  "t0": 62.556,
+  "t1": 71.826,
+  "text": "The ㅂ makes the next ㅅ sound hard, and the second ㅂ turns into ㅁ before ㄴ, just like in gamsahamnida."
+ },
+ {
+  "t0": 71.626,
+  "t1": 73.426,
+  "text": "반갑습니다 [반갑씀니다] – bangapseumnida"
+ },
+ {
+  "t0": 75.136,
+  "t1": 77.476,
+  "text": "All together now. Say it with me."
+ },
+ {
+  "t0": 77.276,
+  "t1": 79.076,
+  "text": "만나서 반갑습니다 – mannaseo bangapseumnida"
+ },
+ {
+  "t0": 81.056,
+  "t1": 85.716,
+  "text": "With friends your own age, it's softer: bangawoyo."
+ },
+ {
+  "t0": 85.516,
+  "t1": 87.316,
+  "text": "반가워요 – bangawoyo (nice to meet you, softer)"
+ },
+ {
+  "t0": 86.806,
+  "t1": 95.466,
+  "text": "And at a very polite first meeting, Koreans say cheoeum boepgetseumnida. Literally: I see you for the first time."
+ },
+ {
+  "t0": 95.266,
+  "t1": 97.066,
+  "text": "처음 뵙겠습니다 – cheoeum boepgetseumnida (how do you do)"
+ },
+ {
+  "t0": 97.026,
+  "t1": 101.196,
+  "text": "Both come with a small bow, like annyeonghaseyo."
+ },
+ {
+  "t0": 106.496,
+  "t1": 114.436,
+  "text": "Now the most useful sentence in this lesson: jeoneun, your name, imnida. I am..."
+ },
+ {
+  "t0": 114.536,
+  "t1": 120.146,
+  "text": "Jeo means I. It's the polite, humble word for I."
+ },
+ {
+  "t0": 119.946,
+  "t1": 121.746,
+  "text": "저 – jeo (I, polite)"
+ },
+ {
+  "t0": 120.976,
+  "t1": 125.636,
+  "text": "Neun marks the topic. Jeoneun: as for me."
+ },
+ {
+  "t0": 125.436,
+  "t1": 127.236,
+  "text": "저는 – jeoneun (as for me)"
+ },
+ {
+  "t0": 126.779,
+  "t1": 137.839,
+  "text": "Imnida means am, or is. Look closely: it's written ip, but you say im. The ㅂ before ㄴ becomes ㅁ, again!"
+ },
+ {
+  "t0": 137.639,
+  "t1": 139.439,
+  "text": "입니다 [임니다] – imnida (am, is)"
+ },
+ {
+  "t0": 140.789,
+  "t1": 144.329,
+  "text": "So Minjun says: jeoneun Minjun-imnida."
+ },
+ {
+  "t0": 144.129,
+  "t1": 145.929,
+  "text": "저는 민준입니다 – jeoneun minjun-imnida (I'm Minjun)"
+ },
+ {
+  "t0": 145.939,
+  "t1": 148.999,
+  "text": "And Sarah says: jeoneun Sara-imnida."
+ },
+ {
+  "t0": 148.799,
+  "t1": 150.599,
+  "text": "저는 사라입니다 – jeoneun sara-imnida (I'm Sarah)"
+ },
+ {
+  "t0": 150.519,
+  "t1": 155.249,
+  "text": "In Hangul, imnida is joined to the name. No space."
+ },
+ {
+  "t0": 155.249,
+  "t1": 160.629,
+  "text": "Now you. Say jeoneun, your own name, imnida."
+ },
+ {
+  "t0": 164.329,
+  "t1": 170.349,
+  "text": "You can also say: je ireumeun, your name, imnida. My name is..."
+ },
+ {
+  "t0": 170.149,
+  "t1": 172.089,
+  "text": "제 이름은 사라입니다 – je ireumeun sara-imnida (my name is Sarah)"
+ },
+ {
+  "t0": 172.189,
+  "t1": 181.089,
+  "text": "Hear the linking from Lesson Seven? Ireumeun is said i-reu-meun. The ㅁ slides into the empty seat."
+ },
+ {
+  "t0": 180.889,
+  "t1": 182.689,
+  "text": "이름은 [이르믄] – ireumeun"
+ },
+ {
+  "t0": 184.099,
+  "t1": 188.919,
+  "text": "And to ask someone's name: ireumi mwoyeyo? What's your name?"
+ },
+ {
+  "t0": 188.719,
+  "t1": 190.519,
+  "text": "이름이 뭐예요? – ireumi mwoyeyo? (what's your name?)"
+ },
+ {
+  "t0": 197.159,
+  "t1": 204.939,
+  "text": "Next, your country. In Korean this is easy: the country, plus saram. Person."
+ },
+ {
+  "t0": 204.739,
+  "t1": 206.539,
+  "text": "사람 – saram (person)"
+ },
+ {
+  "t0": 205.849,
+  "t1": 210.019,
+  "text": "Miguk is America. Miguk saram: an American."
+ },
+ {
+  "t0": 209.819,
+  "t1": 211.619,
+  "text": "미국 사람 – miguk saram (American)"
+ },
+ {
+  "t0": 211.259,
+  "t1": 213.579,
+  "text": "Listen and repeat after each one."
+ },
+ {
+  "t0": 213.579,
+  "t1": 215.379,
+  "text": "영국 사람 – yeongguk saram (British)"
+ },
+ {
+  "t0": 217.069,
+  "t1": 218.869,
+  "text": "캐나다 사람 – kaenada saram (Canadian)"
+ },
+ {
+  "t0": 220.619,
+  "t1": 222.419,
+  "text": "호주 사람 – hoju saram (Australian)"
+ },
+ {
+  "t0": 223.889,
+  "t1": 225.689,
+  "text": "인도 사람 – indo saram (Indian)"
+ },
+ {
+  "t0": 227.189,
+  "t1": 228.989,
+  "text": "한국 사람 – hanguk saram (Korean)"
+ },
+ {
+  "t0": 230.599,
+  "t1": 235.939,
+  "text": "Now in the sentence: jeoneun miguk saram-imnida. I'm American."
+ },
+ {
+  "t0": 235.739,
+  "t1": 237.539,
+  "text": "저는 미국 사람입니다 – jeoneun miguk saram-imnida (I'm American)"
+ },
+ {
+  "t0": 239.629,
+  "t1": 245.089,
+  "text": "Koreans will often ask you: eoneu nara saramieyo? Which country are you from?"
+ },
+ {
+  "t0": 244.889,
+  "t1": 246.689,
+  "text": "어느 나라 사람이에요? – eoneu nara saramieyo? (which country are you from?)"
+ },
+ {
+  "t0": 246.649,
+  "t1": 250.019,
+  "text": "Answer with your own country. Your turn!"
+ },
+ {
+  "t0": 258.519,
+  "t1": 263.899,
+  "text": "Last: what you do. Same sentence, new word. Here are four jobs."
+ },
+ {
+  "t0": 263.899,
+  "t1": 266.529,
+  "text": "A student: haksaeng."
+ },
+ {
+  "t0": 266.329,
+  "t1": 268.129,
+  "text": "학생 – haksaeng (student)"
+ },
+ {
+  "t0": 269.481,
+  "t1": 272.381,
+  "text": "An office worker: hoesawon."
+ },
+ {
+  "t0": 272.181,
+  "t1": 273.981,
+  "text": "회사원 – hoesawon (office worker)"
+ },
+ {
+  "t0": 275.071,
+  "t1": 277.091,
+  "text": "A doctor: uisa."
+ },
+ {
+  "t0": 276.891,
+  "t1": 278.691,
+  "text": "의사 – uisa (doctor)"
+ },
+ {
+  "t0": 279.561,
+  "t1": 281.651,
+  "text": "A teacher: gyosa."
+ },
+ {
+  "t0": 281.451,
+  "t1": 283.251,
+  "text": "교사 – gyosa (teacher)"
+ },
+ {
+  "t0": 284.201,
+  "t1": 294.861,
+  "text": "Careful! Seonsaengnim also means teacher, but nim is a title of respect. Use it for your teacher, never for yourself."
+ },
+ {
+  "t0": 295.061,
+  "t1": 300.761,
+  "text": "So a student says: jeoneun haksaeng-imnida. I'm a student."
+ },
+ {
+  "t0": 300.561,
+  "t1": 302.361,
+  "text": "저는 학생입니다 – jeoneun haksaeng-imnida (I'm a student)"
+ },
+ {
+  "t0": 304.371,
+  "t1": 309.031,
+  "text": "Finish your introduction like Koreans do: jal butakdeurimnida."
+ },
+ {
+  "t0": 308.831,
+  "t1": 310.631,
+  "text": "잘 부탁드립니다 – jal butakdeurimnida (I look forward to knowing you)"
+ },
+ {
+  "t0": 310.471,
+  "t1": 317.111,
+  "text": "Word for word: please treat me well. It means: I look forward to knowing you. Say it with me."
+ },
+ {
+  "t0": 316.911,
+  "t1": 318.711,
+  "text": "잘 부탁드립니다 – jal butakdeurimnida"
+ },
+ {
+  "t0": 325.351,
+  "t1": 331.361,
+  "text": "Let's hear a whole introduction. Sarah meets Minjun. Listen and follow."
+ },
+ {
+  "t0": 332.261,
+  "t1": 334.061,
+  "text": "MINJUN: 처음 뵙겠습니다 – cheoeum boepgetseumnida"
+ },
+ {
+  "t0": 334.821,
+  "t1": 336.621,
+  "text": "SARAH: 저는 사라입니다 – jeoneun sara-imnida"
+ },
+ {
+  "t0": 337.441,
+  "t1": 339.241,
+  "text": "MINJUN: 저는 민준입니다 – jeoneun minjun-imnida"
+ },
+ {
+  "t0": 340.151,
+  "t1": 341.951,
+  "text": "MINJUN: 어느 나라 사람이에요? – eoneu nara saramieyo?"
+ },
+ {
+  "t0": 342.811,
+  "t1": 344.611,
+  "text": "SARAH: 캐나다 사람입니다 – kaenada saram-imnida"
+ },
+ {
+  "t0": 345.401,
+  "t1": 347.201,
+  "text": "MINJUN: 만나서 반갑습니다 – mannaseo bangapseumnida"
+ },
+ {
+  "t0": 348.081,
+  "t1": 349.881,
+  "text": "SARAH: 잘 부탁드립니다 – jal butakdeurimnida"
+ },
+ {
+  "t0": 350.021,
+  "t1": 352.921,
+  "text": "Short and polite. Now you!"
+ },
+ {
+  "t0": 353.421,
+  "t1": 358.161,
+  "text": "Your turn. Read the task, say it first, then listen and check."
+ },
+ {
+  "t0": 359.061,
+  "t1": 361.321,
+  "text": "Say: nice to meet you."
+ },
+ {
+  "t0": 364.621,
+  "t1": 366.421,
+  "text": "만나서 반갑습니다 – mannaseo bangapseumnida"
+ },
+ {
+  "t0": 367.201,
+  "t1": 369.541,
+  "text": "Say: I'm a student."
+ },
+ {
+  "t0": 372.841,
+  "t1": 374.641,
+  "text": "저는 학생입니다 – jeoneun haksaeng-imnida"
+ },
+ {
+  "t0": 375.451,
+  "t1": 377.631,
+  "text": "Ask: what's your name?"
+ },
+ {
+  "t0": 380.931,
+  "t1": 382.731,
+  "text": "이름이 뭐예요? – ireumi mwoyeyo?"
+ },
+ {
+  "t0": 383.371,
+  "t1": 385.471,
+  "text": "Say: I'm Korean."
+ },
+ {
+  "t0": 388.771,
+  "t1": 390.601,
+  "text": "저는 한국 사람입니다 – jeoneun hanguk saram-imnida"
+ },
+ {
+  "t0": 391.501,
+  "t1": 394.641,
+  "text": "Say: my name is Sarah."
+ },
+ {
+  "t0": 397.941,
+  "t1": 399.881,
+  "text": "제 이름은 사라입니다 – je ireumeun sara-imnida"
+ },
+ {
+  "t0": 400.781,
+  "t1": 403.441,
+  "text": "Say: I'm an office worker."
+ },
+ {
+  "t0": 406.741,
+  "t1": 408.541,
+  "text": "저는 회사원입니다 – jeoneun hoesawon-imnida"
+ },
+ {
+  "t0": 409.291,
+  "t1": 411.951,
+  "text": "End your introduction politely."
+ },
+ {
+  "t0": 415.251,
+  "t1": 417.051,
+  "text": "잘 부탁드립니다 – jal butakdeurimnida"
+ },
+ {
+  "t0": 417.291,
+  "t1": 420.751,
+  "text": "Great! Pause the video and try your own introduction."
+ },
+ {
+  "t0": 426.451,
+  "t1": 428.251,
+  "text": "Let's test what you learned!"
+ },
+ {
+  "t0": 428.511,
+  "t1": 432.051,
+  "text": "Question one: what does jeo mean?"
+ },
+ {
+  "t0": 436.551,
+  "t1": 439.451,
+  "text": "I! The polite word for I."
+ },
+ {
+  "t0": 440.251,
+  "t1": 444.271,
+  "text": "Question two: how do Koreans say this word?"
+ },
+ {
+  "t0": 448.771,
+  "t1": 453.591,
+  "text": "Im-nida! The ㅂ sounds like ㅁ."
+ },
+ {
+  "t0": 453.291,
+  "t1": 455.091,
+  "text": "입니다 [임니다] – imnida"
+ },
+ {
+  "t0": 455.141,
+  "t1": 459.801,
+  "text": "Question three: you're a teacher. How do you introduce yourself?"
+ },
+ {
+  "t0": 464.301,
+  "t1": 468.561,
+  "text": "Jeoneun gyosa-imnida! Never seonsaengnim for yourself."
+ },
+ {
+  "t0": 468.261,
+  "t1": 470.108,
+  "text": "저는 교사입니다 – jeoneun gyosa-imnida"
+ },
+ {
+  "t0": 470.908,
+  "t1": 474.078,
+  "text": "Last one. Listen. What is she asking?"
+ },
+ {
+  "t0": 473.978,
+  "t1": 475.778,
+  "text": "?"
+ },
+ {
+  "t0": 479.638,
+  "t1": 485.138,
+  "text": "Your country! Eoneu nara saramieyo: which country are you from?"
+ },
+ {
+  "t0": 489.738,
+  "t1": 495.438,
+  "text": "Great job! Now you can say who you are, where you're from and what you do."
+ },
+ {
+  "t0": 495.538,
+  "t1": 501.078,
+  "text": "So next time someone says jeoneun Minjun-imnida, you'll know exactly what to answer."
+ },
+ {
+  "t0": 501.278,
+  "t1": 508.338,
+  "text": "In our next lesson: numbers! Il, i, sam. And how to say prices and phone numbers."
+ },
+ {
+  "t0": 508.438,
+  "t1": 514.778,
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Ten. Jal butakdeurimnida!"
+ }
+]
