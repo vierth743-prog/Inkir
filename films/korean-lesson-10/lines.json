@@ -1,0 +1,1354 @@
+[
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "You're at a market in Seoul. You point at a warm scarf and ask: 얼마예요? How much is it?",
+  "sub": "You're at a market in Seoul. You point at a warm scarf and ask: eolmayeyo? How much is it?",
+  "gap": 0.3,
+  "k": "market",
+  "lead": 0,
+  "id": "en000"
+ },
+ {
+  "scene": 1,
+  "voice": "ko",
+  "text": "얼마예요?",
+  "sub": "얼마예요? – eolmayeyo? (how much is it?)",
+  "gap": 0.5,
+  "k": "mko",
+  "lead": 0,
+  "id": "ko001"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "And the seller answers.",
+  "sub": "And the seller answers.",
+  "gap": 0.3,
+  "k": "sell",
+  "lead": 0,
+  "id": "en002"
+ },
+ {
+  "scene": 1,
+  "voice": "ko",
+  "text": "만 오천 원이에요.",
+  "sub": "만 오천 원이에요. – man ocheon won-ieyo.",
+  "gap": 0.6,
+  "k": "sellko",
+  "lead": 0,
+  "id": "ko003"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "So, how much do you pay? By the end of this lesson, you'll know.",
+  "sub": "So, how much do you pay? By the end of this lesson, you'll know.",
+  "gap": 0.8,
+  "k": "wait",
+  "lead": 0,
+  "id": "en004"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Welcome back to our Korean course! Last time you introduced yourself. Today: numbers.",
+  "sub": "Welcome back to our Korean course! Last time you introduced yourself. Today: numbers.",
+  "gap": 0.6,
+  "k": "known",
+  "lead": 0,
+  "id": "en005"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Korean has two sets of numbers. Today you learn the first set, the Sino-Korean numbers, which came from Chinese.",
+  "sub": "Korean has two sets of numbers. Today you learn the first set, the Sino-Korean numbers, which came from Chinese.",
+  "gap": 0.4,
+  "k": "two",
+  "lead": 0,
+  "id": "en006"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "You use them for prices, phone numbers and dates.",
+  "sub": "You use them for prices, phone numbers and dates.",
+  "gap": 0.7,
+  "k": "goal",
+  "lead": 0,
+  "id": "en007"
+ },
+ {
+  "scene": 1,
+  "voice": "en",
+  "text": "Let's start!",
+  "sub": "Let's start!",
+  "gap": 1.4,
+  "k": "go",
+  "lead": 0,
+  "id": "en008"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Here are one to ten. Listen and repeat after each number.",
+  "sub": "Here are one to ten. Listen and repeat after each number.",
+  "gap": 0.6,
+  "k": "ten",
+  "lead": 0,
+  "id": "en009"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "일",
+  "sub": "일 – il (1)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   0
+  ],
+  "lead": 0,
+  "id": "ko010"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "이",
+  "sub": "이 – i (2)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   1
+  ],
+  "lead": 0,
+  "id": "ko011"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "삼",
+  "sub": "삼 – sam (3)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   2
+  ],
+  "lead": 0,
+  "id": "ko012"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "사",
+  "sub": "사 – sa (4)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   3
+  ],
+  "lead": 0,
+  "id": "ko013"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "오",
+  "sub": "오 – o (5)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   4
+  ],
+  "lead": 0,
+  "id": "ko014"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "육",
+  "sub": "육 – yuk (6)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   5
+  ],
+  "lead": 0,
+  "id": "ko015"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "칠",
+  "sub": "칠 – chil (7)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   6
+  ],
+  "lead": 0,
+  "id": "ko016"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "팔",
+  "sub": "팔 – pal (8)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   7
+  ],
+  "lead": 0,
+  "id": "ko017"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "구",
+  "sub": "구 – gu (9)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   8
+  ],
+  "lead": 0,
+  "id": "ko018"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "십",
+  "sub": "십 – sip (10)",
+  "gap": 2.1,
+  "k": [
+   "n",
+   9
+  ],
+  "lead": 0,
+  "id": "ko019"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Careful with one and two. 일 ends with an l sound. 이 is just the vowel.",
+  "sub": "Careful with one and two. Il ends with an l sound. I is just the vowel.",
+  "gap": 0.3,
+  "k": "il",
+  "lead": 0,
+  "id": "en020"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "일, 이",
+  "sub": "일, 이 – il, i (1, 2)",
+  "gap": 2.6,
+  "k": "ilko",
+  "lead": 0,
+  "id": "ko021"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "And four, 사, sounds just like the Sino-Korean word for death. That's why many Korean lifts show F instead of four!",
+  "sub": "And four, sa, sounds just like the Sino-Korean word for death. That's why many Korean lifts show F instead of four!",
+  "gap": 0.8,
+  "k": "four",
+  "lead": 0,
+  "id": "en022"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Now all ten in a row. Say them with me.",
+  "sub": "Now all ten in a row. Say them with me.",
+  "gap": 0.4,
+  "k": "all",
+  "lead": 0,
+  "id": "en023"
+ },
+ {
+  "scene": 2,
+  "voice": "ko",
+  "text": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십",
+  "sub": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 – il, i, sam, sa, o, yuk, chil, pal, gu, sip",
+  "gap": 0.8,
+  "k": "allko",
+  "lead": 0,
+  "id": "ko024"
+ },
+ {
+  "scene": 2,
+  "voice": "en",
+  "text": "Your turn. Count from one to ten on your own!",
+  "sub": "Your turn. Count from one to ten on your own!",
+  "gap": 6.5,
+  "k": "you",
+  "lead": 0,
+  "id": "en025"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Here's the good news: bigger numbers are just building blocks.",
+  "sub": "Here's the good news: bigger numbers are just building blocks.",
+  "gap": 0.5,
+  "k": "blocks",
+  "lead": 0,
+  "id": "en026"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Eleven is ten plus one: 십, 일. 십일.",
+  "sub": "Eleven is ten plus one: sip, il. Sibil.",
+  "gap": 0.3,
+  "k": "eleven",
+  "lead": 0,
+  "id": "en027"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Hear it? The 비읍 slides into the empty seat, just like in Lesson Seven. 시-빌.",
+  "sub": "Hear it? The ㅂ slides into the empty seat, just like in Lesson Seven. Si-bil.",
+  "gap": 0.3,
+  "k": "link",
+  "lead": 0,
+  "id": "en028"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "십일",
+  "sub": "십일 [시빌] – sibil (11)",
+  "gap": 2.6,
+  "k": "linkko",
+  "lead": 0,
+  "id": "ko029"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Twenty is two tens: 이, 십. 이십.",
+  "sub": "Twenty is two tens: i, sip. Isip.",
+  "gap": 0.3,
+  "k": "twenty",
+  "lead": 0,
+  "id": "en030"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "이십",
+  "sub": "이십 – isip (20)",
+  "gap": 0.6,
+  "k": "twko",
+  "lead": 0,
+  "id": "ko031"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "And twenty-five is two tens and a five: 이십오.",
+  "sub": "And twenty-five is two tens and a five: isibo.",
+  "gap": 0.3,
+  "k": "tf",
+  "lead": 0,
+  "id": "en032"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "이십오",
+  "sub": "이십오 [이시보] – isibo (25)",
+  "gap": 2.6,
+  "k": "tfko",
+  "lead": 0,
+  "id": "ko033"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "One rule: ten alone is just 십. Never 일십.",
+  "sub": "One rule: ten alone is just sip. Never il-sip.",
+  "gap": 0.6,
+  "k": "notil",
+  "lead": 0,
+  "id": "en034"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Listen and repeat.",
+  "sub": "Listen and repeat.",
+  "gap": 0.4,
+  "k": "list",
+  "lead": 0,
+  "id": "en035"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "삼십",
+  "sub": "삼십 – samsip (30)",
+  "gap": 2.6,
+  "k": [
+   "x",
+   0
+  ],
+  "lead": 0,
+  "id": "ko036"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "사십칠",
+  "sub": "사십칠 – sasipchil (47)",
+  "gap": 2.6,
+  "k": [
+   "x",
+   1
+  ],
+  "lead": 0,
+  "id": "ko037"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "육십",
+  "sub": "육십 – yuksip (60)",
+  "gap": 2.6,
+  "k": [
+   "x",
+   2
+  ],
+  "lead": 0,
+  "id": "ko038"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "구십구",
+  "sub": "구십구 – gusipgu (99)",
+  "gap": 2.6,
+  "k": [
+   "x",
+   3
+  ],
+  "lead": 0,
+  "id": "ko039"
+ },
+ {
+  "scene": 3,
+  "voice": "en",
+  "text": "Now you. How do you say thirty-three? Say it first, then listen.",
+  "sub": "Now you. How do you say thirty-three? Say it first, then listen.",
+  "gap": 0.2,
+  "k": "q33",
+  "lead": 0,
+  "id": "en040"
+ },
+ {
+  "scene": 3,
+  "voice": "ko",
+  "text": "삼십삼",
+  "sub": "삼십삼 – samsipsam (33)",
+  "gap": 1.0,
+  "k": "q33ko",
+  "lead": 3.6,
+  "id": "ko041"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Now the big ones. One hundred is 백.",
+  "sub": "Now the big ones. One hundred is baek.",
+  "gap": 0.3,
+  "k": [
+   "big",
+   0
+  ],
+  "lead": 0,
+  "id": "en042"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "백",
+  "sub": "백 – baek (100)",
+  "gap": 0.8,
+  "k": [
+   "bko",
+   0
+  ],
+  "lead": 0,
+  "id": "ko043"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "One thousand is 천.",
+  "sub": "One thousand is cheon.",
+  "gap": 0.3,
+  "k": [
+   "big",
+   1
+  ],
+  "lead": 0,
+  "id": "en044"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "천",
+  "sub": "천 – cheon (1,000)",
+  "gap": 0.8,
+  "k": [
+   "bko",
+   1
+  ],
+  "lead": 0,
+  "id": "ko045"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "And ten thousand has its own word: 만.",
+  "sub": "And ten thousand has its own word: man.",
+  "gap": 0.3,
+  "k": [
+   "big",
+   2
+  ],
+  "lead": 0,
+  "id": "en046"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "만",
+  "sub": "만 – man (10,000)",
+  "gap": 0.8,
+  "k": [
+   "bko",
+   2
+  ],
+  "lead": 0,
+  "id": "ko047"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "This is the big surprise. English counts big numbers in thousands. Korean counts them in ten-thousands.",
+  "sub": "This is the big surprise. English counts big numbers in thousands. Korean counts them in ten-thousands.",
+  "gap": 0.4,
+  "k": "group",
+  "lead": 0,
+  "id": "en048"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "So fifty thousand is not fifty 천. It's five 만: 오만.",
+  "sub": "So fifty thousand is not fifty cheon. It's five man: oman.",
+  "gap": 0.3,
+  "k": "oman",
+  "lead": 0,
+  "id": "en049"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "오만",
+  "sub": "오만 – oman (50,000)",
+  "gap": 2.6,
+  "k": "omanko",
+  "lead": 0,
+  "id": "ko050"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "And just like ten, there's no 일 in front. A hundred is just 백. A thousand is just 천.",
+  "sub": "And just like ten, there's no il in front. A hundred is just baek. A thousand is just cheon.",
+  "gap": 0.6,
+  "k": "noil",
+  "lead": 0,
+  "id": "en051"
+ },
+ {
+  "scene": 4,
+  "voice": "en",
+  "text": "Listen and repeat.",
+  "sub": "Listen and repeat.",
+  "gap": 0.4,
+  "k": "list2",
+  "lead": 0,
+  "id": "en052"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "이백",
+  "sub": "이백 – ibaek (200)",
+  "gap": 2.6,
+  "k": [
+   "b",
+   0
+  ],
+  "lead": 0,
+  "id": "ko053"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "삼천",
+  "sub": "삼천 – samcheon (3,000)",
+  "gap": 2.6,
+  "k": [
+   "b",
+   1
+  ],
+  "lead": 0,
+  "id": "ko054"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "이만",
+  "sub": "이만 – iman (20,000)",
+  "gap": 2.6,
+  "k": [
+   "b",
+   2
+  ],
+  "lead": 0,
+  "id": "ko055"
+ },
+ {
+  "scene": 4,
+  "voice": "ko",
+  "text": "만 오천",
+  "sub": "만 오천 – man ocheon (15,000)",
+  "gap": 2.6,
+  "k": [
+   "b",
+   3
+  ],
+  "lead": 0,
+  "id": "ko056"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Korean money is the 원. Just say the number, then 원.",
+  "sub": "Korean money is the won. Just say the number, then won.",
+  "gap": 0.3,
+  "k": "won",
+  "lead": 0,
+  "id": "en057"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "원",
+  "sub": "원 – won (Korean money)",
+  "gap": 0.7,
+  "k": "wonko",
+  "lead": 0,
+  "id": "ko058"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Here are the notes you'll use: 천 원, 오천 원, 만 원 and 오만 원.",
+  "sub": "Here are the notes you'll use: cheon won, ocheon won, man won and oman won.",
+  "gap": 0.6,
+  "k": "bills",
+  "lead": 0,
+  "id": "en059"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Listen to 만 원. The 니은 slides across into 원: 마-눤.",
+  "sub": "Listen to man won. The ㄴ slides across into won: ma-nwon.",
+  "gap": 0.3,
+  "k": "mw",
+  "lead": 0,
+  "id": "en060"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "만 원",
+  "sub": "만 원 [마눤] – man won (10,000 won)",
+  "gap": 2.6,
+  "k": "mwko",
+  "lead": 0,
+  "id": "ko061"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "To ask the price, point and say: 이거 얼마예요? How much is this?",
+  "sub": "To ask the price, point and say: igeo eolmayeyo? How much is this?",
+  "gap": 0.3,
+  "k": "ask",
+  "lead": 0,
+  "id": "en062"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "이거 얼마예요?",
+  "sub": "이거 얼마예요? – igeo eolmayeyo? (how much is this?)",
+  "gap": 2.6,
+  "k": "askko",
+  "lead": 0,
+  "id": "ko063"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "The answer ends with 이에요. It is.",
+  "sub": "The answer ends with ieyo. It is.",
+  "gap": 0.3,
+  "k": "ieyo",
+  "lead": 0,
+  "id": "en064"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "삼천 원이에요",
+  "sub": "삼천 원이에요 – samcheon won-ieyo (it's 3,000 won)",
+  "gap": 2.6,
+  "k": "ieko",
+  "lead": 0,
+  "id": "ko065"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "Now back to the market. The seller said: 만 오천 원이에요.",
+  "sub": "Now back to the market. The seller said: man ocheon won-ieyo.",
+  "gap": 0.3,
+  "k": "hook",
+  "lead": 0,
+  "id": "en066"
+ },
+ {
+  "scene": 5,
+  "voice": "en",
+  "text": "만 is ten thousand. 오천 is five thousand. Fifteen thousand won!",
+  "sub": "Man is ten thousand. Ocheon is five thousand. Fifteen thousand won!",
+  "gap": 0.3,
+  "k": "hook2",
+  "lead": 0,
+  "id": "en067"
+ },
+ {
+  "scene": 5,
+  "voice": "ko",
+  "text": "만 오천 원이에요",
+  "sub": "만 오천 원이에요 – man ocheon won-ieyo (it's 15,000 won)",
+  "gap": 2.6,
+  "k": "hookko",
+  "lead": 0,
+  "id": "ko068"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Phone numbers are read one digit at a time, with these same numbers.",
+  "sub": "Phone numbers are read one digit at a time, with these same numbers.",
+  "gap": 0.4,
+  "k": "phone",
+  "lead": 0,
+  "id": "en069"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Zero in a phone number is 공.",
+  "sub": "Zero in a phone number is gong.",
+  "gap": 0.3,
+  "k": "gong",
+  "lead": 0,
+  "id": "en070"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "공",
+  "sub": "공 – gong (0 in phone numbers)",
+  "gap": 0.6,
+  "k": "gongko",
+  "lead": 0,
+  "id": "ko071"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "In maths, zero is 영. But for phones, say 공.",
+  "sub": "In maths, zero is yeong. But for phones, say gong.",
+  "gap": 0.6,
+  "k": "yeong",
+  "lead": 0,
+  "id": "en072"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Korean mobile numbers start with 공일공.",
+  "sub": "Korean mobile numbers start with gong il gong.",
+  "gap": 0.3,
+  "k": "010",
+  "lead": 0,
+  "id": "en073"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "공일공",
+  "sub": "공일공 – gong-il-gong (010)",
+  "gap": 2.6,
+  "k": "010ko",
+  "lead": 0,
+  "id": "ko074"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Here's a whole number. Many Koreans say 에 for the dash.",
+  "sub": "Here's a whole number. Many Koreans say e for the dash.",
+  "gap": 0.3,
+  "k": "full",
+  "lead": 0,
+  "id": "en075"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "공일공에 이삼사오에 육칠팔구",
+  "sub": "공일공에 이삼사오에 육칠팔구 – gong-il-gong-e i-sam-sa-o-e yuk-chil-pal-gu",
+  "gap": 1.0,
+  "k": "fullko",
+  "lead": 0,
+  "id": "ko076"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Once more. This time, say it along with me.",
+  "sub": "Once more. This time, say it along with me.",
+  "gap": 0.3,
+  "k": "again",
+  "lead": 0,
+  "id": "en077"
+ },
+ {
+  "scene": 6,
+  "voice": "ko",
+  "text": "공일공에 이삼사오에 육칠팔구",
+  "sub": "공일공에 이삼사오에 육칠팔구 – 010-2345-6789",
+  "gap": 4.1,
+  "k": "fullko2",
+  "lead": 0,
+  "id": "ko078"
+ },
+ {
+  "scene": 6,
+  "voice": "en",
+  "text": "Now you. Say your own phone number in Korean!",
+  "sub": "Now you. Say your own phone number in Korean!",
+  "gap": 6.7,
+  "k": "yours",
+  "lead": 0,
+  "id": "en079"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Let's go shopping! You're back at the market. Listen and follow.",
+  "sub": "Let's go shopping! You're back at the market. Listen and follow.",
+  "gap": 0.8,
+  "k": "dia",
+  "lead": 0,
+  "id": "en080"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "이거 얼마예요?",
+  "sub": "YOU: 이거 얼마예요? – igeo eolmayeyo?",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   0
+  ],
+  "lead": 0.6,
+  "id": "ko081"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "만 오천 원이에요",
+  "sub": "SELLER: 만 오천 원이에요 – man ocheon won-ieyo",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   1
+  ],
+  "lead": 0.6,
+  "id": "ko082"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "이거는요?",
+  "sub": "YOU: 이거는요? – igeoneunyo?",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   2
+  ],
+  "lead": 0.6,
+  "id": "ko083"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "오천 원이에요",
+  "sub": "SELLER: 오천 원이에요 – ocheon won-ieyo",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   3
+  ],
+  "lead": 0.6,
+  "id": "ko084"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "이거 주세요",
+  "sub": "YOU: 이거 주세요 – igeo juseyo",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   4
+  ],
+  "lead": 0.6,
+  "id": "ko085"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "감사합니다",
+  "sub": "SELLER: 감사합니다 – gamsahamnida",
+  "gap": 0.9,
+  "k": [
+   "dia",
+   5
+  ],
+  "lead": 0.6,
+  "id": "ko086"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Two prices, and you bought the cheaper one. Now you!",
+  "sub": "Two prices, and you bought the cheaper one. Now you!",
+  "gap": 1.0,
+  "k": "diadone",
+  "lead": 0,
+  "id": "en087"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Your turn. Read the task, say it first, then listen and check.",
+  "sub": "Your turn. Read the task, say it first, then listen and check.",
+  "gap": 1.4,
+  "k": "rules",
+  "lead": 0,
+  "id": "en088"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Say: seven.",
+  "sub": "Say: seven.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   0
+  ],
+  "lead": 0,
+  "id": "en089"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "칠",
+  "sub": "칠 – chil",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   0
+  ],
+  "lead": 3.4,
+  "id": "ko090"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Say: eleven.",
+  "sub": "Say: eleven.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   1
+  ],
+  "lead": 0,
+  "id": "en091"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "십일",
+  "sub": "십일 – sibil",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   1
+  ],
+  "lead": 3.4,
+  "id": "ko092"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Say: forty-seven.",
+  "sub": "Say: forty-seven.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   2
+  ],
+  "lead": 0,
+  "id": "en093"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "사십칠",
+  "sub": "사십칠 – sasipchil",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   2
+  ],
+  "lead": 3.4,
+  "id": "ko094"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Say: one hundred.",
+  "sub": "Say: one hundred.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   3
+  ],
+  "lead": 0,
+  "id": "en095"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "백",
+  "sub": "백 – baek",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   3
+  ],
+  "lead": 3.4,
+  "id": "ko096"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Say: twenty thousand.",
+  "sub": "Say: twenty thousand.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   4
+  ],
+  "lead": 0,
+  "id": "en097"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "이만",
+  "sub": "이만 – iman",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   4
+  ],
+  "lead": 3.4,
+  "id": "ko098"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Ask: how much is this?",
+  "sub": "Ask: how much is this?",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   5
+  ],
+  "lead": 0,
+  "id": "en099"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "이거 얼마예요?",
+  "sub": "이거 얼마예요? – igeo eolmayeyo?",
+  "gap": 1.4,
+  "k": [
+   "sitko",
+   5
+  ],
+  "lead": 3.4,
+  "id": "ko100"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Read the start of a phone number: 010.",
+  "sub": "Read the start of a phone number: 010.",
+  "gap": 0.2,
+  "k": [
+   "sit",
+   6
+  ],
+  "lead": 0,
+  "id": "en101"
+ },
+ {
+  "scene": 7,
+  "voice": "ko",
+  "text": "공일공",
+  "sub": "공일공 – gong-il-gong",
+  "gap": 1.0,
+  "k": [
+   "sitko",
+   6
+  ],
+  "lead": 3.4,
+  "id": "ko102"
+ },
+ {
+  "scene": 7,
+  "voice": "en",
+  "text": "Great! Today, try counting everything you see in Korean.",
+  "sub": "Great! Today, try counting everything you see in Korean.",
+  "gap": 1.4,
+  "k": "done",
+  "lead": 0,
+  "id": "en103"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Let's test what you learned!",
+  "sub": "Let's test what you learned!",
+  "gap": 0.8,
+  "k": null,
+  "lead": 0,
+  "id": "en104"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Question one: what number is 팔?",
+  "sub": "Question one: what number is pal?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   0
+  ],
+  "lead": 0,
+  "id": "en105"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Eight! 팔 is eight.",
+  "sub": "Eight! Pal is eight.",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   0
+  ],
+  "lead": 0,
+  "id": "en106"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Question two: how do you say ten thousand?",
+  "sub": "Question two: how do you say ten thousand?",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   1
+  ],
+  "lead": 0,
+  "id": "en107"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "만! Korean counts big numbers in ten-thousands.",
+  "sub": "Man! Korean counts big numbers in ten-thousands.",
+  "gap": 0.2,
+  "k": [
+   "ans",
+   1
+  ],
+  "lead": 0,
+  "id": "en108"
+ },
+ {
+  "scene": 8,
+  "voice": "ko",
+  "text": "만",
+  "sub": "만 – man (10,000)",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   1
+  ],
+  "lead": 0,
+  "id": "ko109"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Question three. Listen. What's the price?",
+  "sub": "Question three. Listen. What's the price?",
+  "gap": 0.4,
+  "k": [
+   "ask",
+   2
+  ],
+  "lead": 0,
+  "id": "en110"
+ },
+ {
+  "scene": 8,
+  "voice": "ko",
+  "text": "삼천 원이에요",
+  "sub": "?",
+  "gap": 4.5,
+  "k": [
+   "play",
+   2
+  ],
+  "lead": 0,
+  "id": "ko111"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Three thousand won! 삼천 원.",
+  "sub": "Three thousand won! Samcheon won.",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   2
+  ],
+  "lead": 0,
+  "id": "en112"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "Last one. In a phone number, zero is...",
+  "sub": "Last one. In a phone number, zero is...",
+  "gap": 5.0,
+  "k": [
+   "ask",
+   3
+  ],
+  "lead": 0,
+  "id": "en113"
+ },
+ {
+  "scene": 8,
+  "voice": "en",
+  "text": "공! 공일공.",
+  "sub": "Gong! Gong il gong.",
+  "gap": 1.3,
+  "k": [
+   "ans",
+   3
+  ],
+  "lead": 0,
+  "id": "en114"
+ },
+ {
+  "scene": 9,
+  "voice": "en",
+  "text": "Great job! Now you can count to ninety-nine, say big numbers, prices and phone numbers.",
+  "sub": "Great job! Now you can count to ninety-nine, say big numbers, prices and phone numbers.",
+  "gap": 0.6,
+  "k": "sum",
+  "lead": 0,
+  "id": "en115"
+ },
+ {
+  "scene": 9,
+  "voice": "en",
+  "text": "So next time a seller says 만 오천 원이에요, you'll know: fifteen thousand won.",
+  "sub": "So next time a seller says man ocheon won-ieyo, you'll know: fifteen thousand won.",
+  "gap": 0.7,
+  "k": "sum2",
+  "lead": 0,
+  "id": "en116"
+ },
+ {
+  "scene": 9,
+  "voice": "en",
+  "text": "In our next lesson: the second set of numbers, native Korean! 하나, 둘, 셋. For counting things and saying your age.",
+  "sub": "In our next lesson: the second set of numbers, native Korean! Hana, dul, set. For counting things and saying your age.",
+  "gap": 0.6,
+  "k": "next",
+  "lead": 0,
+  "id": "en117"
+ },
+ {
+  "scene": 9,
+  "voice": "en",
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Eleven. 감사합니다!",
+  "sub": "Don't forget to subscribe, like this video, and join us for Lesson Eleven. Gamsahamnida!",
+  "gap": 1.0,
+  "k": "bye",
+  "lead": 0,
+  "id": "en118"
+ }
+]
