@@ -10,6 +10,7 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - films/great-zimbabwe/great-zimbabwe.mp4 — "They Said Africans Couldn't Have Built This #history #africa" (Great Zimbabwe, Silhouette Rhythm, 47 s). Made 2026-12-09; not uploaded or published — waiting for the owner's approval. Metadata in films/great-zimbabwe/UPLOAD.md.
 - 2026-12-10: the daily task published nothing and made no new Short. The owner still has not approved publishing (nuraghi, Lothal and Great Zimbabwe are waiting). vidIQ has 0 credits until 2026-12-21, so the outliers and title tools the task needs cannot run.
 - 2026-12-11: same as 2026-12-10, so the daily task again published nothing and made no new Short. Publishing is still not approved by the owner, and vidIQ still has 0 credits.
+- 2026-12-12: skipped again. Publishing is still not approved, vidIQ has 0 credits, and ElevenLabs is out of credits (24 of 40,000 left), so no new Short could be voiced.
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
