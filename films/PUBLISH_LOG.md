@@ -11,6 +11,7 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - 2026-12-10: the daily task published nothing and made no new Short. The owner still has not approved publishing (nuraghi, Lothal and Great Zimbabwe are waiting). vidIQ has 0 credits until 2026-12-21, so the outliers and title tools the task needs cannot run.
 - 2026-12-11: same as 2026-12-10, so the daily task again published nothing and made no new Short. Publishing is still not approved by the owner, and vidIQ still has 0 credits.
 - 2026-12-12: skipped again. Publishing is still not approved, vidIQ has 0 credits, and ElevenLabs is out of credits (24 of 40,000 left), so no new Short could be voiced.
+- 2026-12-13: skipped for the same three reasons as 2026-12-12 (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left).
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
