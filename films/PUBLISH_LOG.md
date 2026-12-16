@@ -14,6 +14,7 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - 2026-12-13: skipped for the same three reasons as 2026-12-12 (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left).
 - 2026-12-14: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left).
 - 2026-12-15: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left).
+- 2026-12-16: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left).
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
