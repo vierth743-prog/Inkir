@@ -12,7 +12,7 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - 2026-12-16: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left).
 - 2026-12-17: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left).
 - 2026-12-18: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left).
-- 2026-12-19: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left). Later that day the owner said "publish now": nuraghi and Lothal turned out to be already on YouTube (vidIQ drafts completed); Great Zimbabwe was uploaded and published public. Backlog is now empty.
+- 2026-12-19: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left). Later that day the owner said "publish now": nuraghi and Lothal turned out to be already on YouTube (vidIQ drafts completed); Great Zimbabwe was uploaded and published public — but it turned out to be a DUPLICATE: it was already published on 2026-12-16 (https://www.youtube.com/watch?v=nV83-AAfiQg). The owner asked to delete the duplicate (wi-tRrUOpmc); vidIQ cannot delete videos (and has 0 credits for privacy changes), so the owner must delete it in YouTube Studio. Backlog is now empty.
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
@@ -25,7 +25,8 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 | 2026-12-07 | Why They Stopped Building This Giant Monument (Unfinished Obelisk, scheduled 2026-12-07 15:31 ET) | Copperplate Engraving | https://www.youtube.com/watch?v=Oa5cSWIeSe4 |
 | (found 2026-12-19) | 7,000 Towers Left Behind (Nuraghi) | Risograph Print | https://www.youtube.com/watch?v=w-xRWZHqDd4 |
 | (found 2026-12-19) | They Built a Dockyard 4,000 Years Ago (Lothal) | Woodcut Print | https://www.youtube.com/watch?v=9fCGuVrZt50 |
-| 2026-12-19 | They Said Africans Couldn't Have Built This (Great Zimbabwe, public now) | Silhouette Rhythm | https://www.youtube.com/watch?v=wi-tRrUOpmc |
+| 2026-12-16 | They Said Africans Couldn't Have Built This (Great Zimbabwe) | Silhouette Rhythm | https://www.youtube.com/watch?v=nV83-AAfiQg |
+| 2026-12-19 | DUPLICATE of Great Zimbabwe — to be deleted by the owner | Silhouette Rhythm | https://www.youtube.com/watch?v=wi-tRrUOpmc |
 
 ## Not for YouTube (owner's decision)
 - films/korean-lesson-1/korean-lesson-1.mp4 — Korean Lesson 1: made for the owner only. Never upload it.
