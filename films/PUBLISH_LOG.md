@@ -14,6 +14,7 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - 2026-12-18: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left).
 - 2026-12-19: skipped for the same three reasons (no publish approval, vidIQ 0 credits, ElevenLabs 19 credits left). Later that day the owner said "publish now": nuraghi and Lothal turned out to be already on YouTube (vidIQ drafts completed); Great Zimbabwe was uploaded and published public — but it turned out to be a DUPLICATE: it was already published on 2026-12-16 (https://www.youtube.com/watch?v=nV83-AAfiQg). The owner asked to delete the duplicate (wi-tRrUOpmc); vidIQ cannot delete videos (and has 0 credits for privacy changes), so the owner must delete it in YouTube Studio. Backlog is now empty.
 - 2026-12-20: no backlog left; no new Short made (ElevenLabs still 19 credits, vidIQ 0 credits). Waiting for the owner: top up ElevenLabs, or make a Short without narration.
+- 2026-12-21: no backlog; no new Short (ElevenLabs still 19 credits). vidIQ now has 20 add-on credits, renewable 150 from 2026-12-21 16:21 UTC.
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
