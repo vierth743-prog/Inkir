@@ -18,6 +18,7 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - 2026-12-22: no backlog; no new Short (ElevenLabs still 19 credits).
 - 2026-12-23: no backlog; no new Short (ElevenLabs still 19 credits).
 - 2026-12-24: no backlog; no new Short (ElevenLabs still 19 credits).
+- 2026-12-25: no backlog; no new Short (ElevenLabs still 19 credits).
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
