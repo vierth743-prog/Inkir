@@ -1,6 +1,6 @@
 // =====================================================================================
-// Lesson 9 · introducing yourself (built on the Lesson 8 engine). Key pictures: phrases built in syllable cells; people as Bauhaus figures who bow, walk and stay;
-// speech bubbles; name tags; a formality ladder; written vs said rows for 반갑습니다 [반갑씀니다] and 입니다 [임니다]; the 이름은 [이르믄] link.
+// Lesson 10 · Sino-Korean numbers (built on the Lesson 9 engine). Key pictures: number cells with digits; equations of blocks (이 × 십 = 이십);
+// the 십일 [시빌] and 만 원 [마눤] links; 50,000 grouped in ten-thousands; a market stall; bank notes; a phone that lights each digit.
 // =====================================================================================
 const SEVEN = ['ㅇ', 'ㅁ', 'ㄱ', 'ㅅ', 'ㄴ', 'ㅎ', 'ㅂ'];
 function chapter(t, n) {
@@ -14,7 +14,7 @@ function chapter(t, n) {
   rise(String(n).padStart(2, '0'), 160, 600, { size: 360, weight: 800, col: P.blue, track: -8 }, seg(t, a + .1, a + .7), seg(t, b, b + .5));
   rise(s.title, 168, 760, { size: 70, weight: 300, track: 12, fam: MIX }, seg(t, a + .35, a + .95), seg(t, b + .05, b + .55));
   if (KO_TITLE[n]) rise(KO_TITLE[n], 172, 850, { size: 50, weight: 700, fam: KR, track: 4, col: P.red }, seg(t, a + .55, a + 1.15), seg(t, b + .1, b + .6));
-  rise('LESSON 9 · ABOUT YOU', 1504, 670, { size: 24, weight: 700, track: 5 }, seg(t, a + .6, a + 1.1), seg(t, b, b + .4));
+  rise('LESSON 10 · NUMBERS', 1504, 670, { size: 24, weight: 700, track: 5 }, seg(t, a + .6, a + 1.1), seg(t, b, b + .4));
 }
 function progress(t, cur, a) {
   const p = seg(t, a, a + .5); if (p <= 0) return;
@@ -215,289 +215,401 @@ function changePanel(t, w, said, j, a, b, tm, lk, o = {}) {
 }
 
 // =====================================================================================
-// Lesson 9 pictures
 // =====================================================================================
-// a name tag on a person's chest
 function nameTag(x, y, name, p) { if (p <= 0) return; const w = measure(name, 24, 800, SANS, 3) + 30; rect(x - w / 2, y, w * eo(p), 40, P.paper); if (p > .7) text(name, x, y + 29, { size: 24, weight: 800, track: 3, align: 'center' }); }
-// the pattern 저는 [NAME] 입니다 with labels; o.slot: the text in the empty box
-function pattern(t, x, y, S, a, o = {}) {
-  phraseCells(t, '저는', x, y, S, a, { step: .1 });
-  const bx = x + 2 * (S + 10) + 40, bw = o.bw || 400, p = back(seg(t, a + .3, a + .7));
-  if (p > 0) { rect(bx, y, bw * p, S, P.yel); if (p > .8) text(o.slot || 'YOUR NAME', bx + bw / 2, y + S / 2 + 14, { size: Math.min(44, S * .25), weight: 800, track: 3, align: 'center' }); }
-  phraseCells(t, '입니다', bx + bw + 40, y, S, a + .5, { step: .1 });
-  if (o.labels) [['I', x + S + 5], [o.slotLab || 'NAME', bx + bw / 2], ['AM', bx + bw + 40 + 1.5 * S + 10]].forEach(([m, cx], k) =>
-    rise(m, cx, y + S + 70, { size: 44, weight: 800, track: 4, col: P.blue, align: 'center' }, seg(t, a + .9 + k * .2, a + 1.3 + k * .2)));
-}
-// a small party: a floor, three guests in grey at the back, two people at the front
-function party(t, a) {
+
+// =====================================================================================
+// Lesson 10 pictures: number cells with digits, equations of blocks, a market stall, bank notes, a phone, a lift panel
+// =====================================================================================
+const N10 = [['일', 'il'], ['이', 'i'], ['삼', 'sam'], ['사', 'sa'], ['오', 'o'], ['육', 'yuk'], ['칠', 'chil'], ['팔', 'pal'], ['구', 'gu'], ['십', 'sip']];
+// a market stall: awning, poles, counter, a scarf with a price tag; the seller behind the counter, you in front
+function market(t, a, o = {}) {
   const p = eo(seg(t, a, a + .5)); if (p <= 0) return;
   rect(120, 820, 1680 * p, 8, P.ink);
-  [[260, .7], [1640, .62], [1780, .7]].forEach(([x, s]) => person(x, 820, 150 * s, P.tint, { face: 1 }));
+  rect(990, 360, 10, 460 * p, P.ink); rect(1700, 360, 10, 460 * p, P.ink);
+  for (let k = 0; k < 8; k++) { const q = back(seg(t, a + .2 + k * .05, a + .5 + k * .05)); if (q > 0) rect(980 + k * 92, 300, 92, 64 * q, k % 2 ? P.paper : P.red); }
+  line([[980, 300], [1716, 300]], P.ink, 4);
+  person(1350, 820, 160, P.red, { face: -1, arm: o.sellArm });
+  rect(1010, 620, 690, 200, P.blue);
+  rect(1070, 586, 210, 34, P.yel); for (let k = 0; k < 4; k++) rect(1090 + k * 50, 586, 14, 34, P.red);
+  line([[1176, 520], [1176, 586]], P.ink, 2, [6, 5]);
+  const tg = back(seg(t, a + .6, a + 1.0)); if (tg > 0) { g.save(); g.translate(1176, 520); g.rotate(Math.sin((t - a) * 2) * .06); rect(-70 * tg, -60, 140 * tg, 60, P.paper); line([[-70, -60], [70, -60], [70, 0], [-70, 0], [-70, -60]], P.ink, 3);
+    if (tg > .9) text(o.tag || '?', 0, -18, { size: o.tag ? 30 : 44, weight: 800, align: 'center', col: P.red }); g.restore(); }
+  const yx = o.youX ?? 640; person(yx, 820, 160, P.blue, { face: 1, walk: o.walk, arm: o.youArm });
+}
+// the Korean won sign drawn from a W and two bars (no font needed)
+function wonSign(x, y, s, col, p = 1) { if (p <= 0) return; text('W', x, y, { size: s, weight: 800, align: 'center', col }); rect(x - s * .5, y - s * .42, s * p, s * .07, col); rect(x - s * .5, y - s * .26, s * p, s * .07, col); }
+// a numbers card: the Korean in cells, the romanisation, a blue block with the digits
+function numCard(t, w, rom, num, a, b, lk, o = {}) {
+  wipe(t, a, b, 0, 0, W, 900, () => {
+    if (o.lab) rise(o.lab, 170, 150, { size: 28, weight: 800, track: 6, col: P.red }, seg(t, a + .1, a + .5));
+    const n = [...w.replace(/[ ?]/g, '')].length, S = o.S || (n > 4 ? 150 : n > 3 ? 170 : 220);
+    phraseCells(t, w, 170, 200, S, a + .2, { hl: o.hl, step: .12 });
+    if (o.said) rkr(`[${o.said}]`, 170, 200 + S + 100, 64, seg(t, a + .8, a + 1.2), 0, P.red);
+    const rx = o.said ? 190 + measure(`[${o.said}]`, 64, 700, KR) : 170;
+    rise(rom.toUpperCase(), rx, 200 + S + 100, { size: 60, weight: 800, track: 2, col: P.red }, seg(t, a + .9, a + 1.3));
+    if (o.mean) rise(o.mean.toUpperCase(), 172, 200 + S + 170, { size: 36, weight: 700, track: 5, col: P.blue }, seg(t, a + 1.1, a + 1.5));
+    const p = back(seg(t, a + .4, a + .9)); if (p > 0) { const bw = Math.max(420, measure(num, 140, 800) + 120); rect(1740 - bw * p, 600, bw * p, 230, P.blue);
+      if (p > .9) text(num, 1740 - bw / 2, 718, { size: num.length > 6 ? 110 : 140, weight: 800, col: P.paper, align: 'center', base: 'middle' }); }
+    if (lk) speaker(t, 1720, 260, lk.t0, lk.t0 + lk.dur);
+    if (o.rep) countdown(t, 1000, 730, 64, o.rep[0], o.rep[1], 'YOUR TURN');
+    if (o.dots) for (let k = 0; k < o.dots[1]; k++) rect(170 + k * 34, 860, 22, 22, k < o.dots[0] ? P.ink : k === o.dots[0] ? P.red : P.tint);
+  });
+}
+// an equation of number words: terms are {w, n} (cells with digits under) or an operator string
+function eqPanel(t, a, b, terms, lk, o = {}) {
+  wipe(t, a, b, 0, 0, W, 900, () => {
+    if (o.lab) rise(o.lab, 170, 170, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, a + .1, a + .5));
+    const S = o.S || 160, y = o.y || 270; let x = 170;
+    terms.forEach((tm, i) => {
+      const ap = (o.at && o.at[i] != null) ? o.at[i] : a + .3 + i * .3;
+      if (typeof tm === 'string') { rise(tm, x + 45, y + S * .72, { size: 110, weight: 800, col: P.red, align: 'center' }, seg(t, ap, ap + .3)); x += 100; return; }
+      const wd = phraseW(tm.w, S);
+      if (tm.res && t >= ap) { const q = eo(seg(t, ap, ap + .3)); rect(x - 16, y - 16, (wd + 32) * q, S + 32, P.yel); }
+      phraseCells(t, tm.w, x, y, S, ap, { step: .12 });
+      rise(tm.n, x + wd / 2, y + S + 90, { size: tm.res ? 76 : 60, weight: 800, align: 'center', col: tm.res ? P.red : P.blue }, seg(t, ap + .2, ap + .6));
+      if (tm.r) rise(tm.r.toUpperCase(), x + wd / 2, y + S + 150, { size: 30, weight: 700, track: 3, align: 'center' }, seg(t, ap + .4, ap + .8));
+      x += wd + 30;
+    });
+    if (o.note) rise(o.note, 170, 760, { size: 40, weight: 800, track: 2, fam: MIX }, seg(t, o.noteAt ?? a + 1.2, (o.noteAt ?? a + 1.2) + .4));
+    if (lk) speaker(t, 1720, 170, lk.t0, lk.t0 + lk.dur);
+    if (o.rep) countdown(t, 1650, 720, 64, o.rep[0], o.rep[1], 'YOUR TURN');
+  });
+}
+// the 1–10 grid: two rows of five cells, digit and romanisation under each
+function grid10(t, at, hl, o = {}) {
+  N10.forEach(([w, rom], i) => {
+    const S = 170, x = 170 + (i % 5) * 230, y = i < 5 ? 170 : 520, a = at(i); if (t < a) return;
+    sCell(t, w, x, y, S, o.instant ? -1e9 : a, hl(i), { tb: o.instant ? -1e9 : a + .3 });
+    rise(String(i + 1), x + S / 2, y + S + 64, { size: 54, weight: 800, align: 'center', col: P.blue }, o.instant ? 1 : seg(t, a + .1, a + .4));
+    rise(rom.toUpperCase(), x + S / 2, y + S + 112, { size: 30, weight: 800, track: 3, align: 'center', col: P.red }, o.instant ? 1 : seg(t, a + .2, a + .5));
+  });
+}
+// a phone: an ink body, a paper screen showing a string; o.lit: index of the lit character
+function phone(t, x, y, a, str, o = {}) {
+  const p = back(seg(t, a, a + .45)); if (p <= 0) return;
+  g.save(); g.translate(x + 200, y + 360); g.scale(p, p); g.translate(-x - 200, -y - 360);
+  g.fillStyle = P.ink; g.beginPath(); g.roundRect(x, y, 400, 720, 50); g.fill();
+  rect(x + 26, y + 90, 348, 140, P.paper); disc(x + 200, y + 660, 26, P.grey); rect(x + 160, y + 40, 80, 12, P.grey);
+  font(str.length > 9 ? 40 : 62, 800, SANS, 0); const wd = g.measureText(str).width; let cx = x + 200 - wd / 2;
+  [...str].forEach((ch, k) => { const cw = g.measureText(ch).width; if (o.lit != null && k === o.lit) rect(cx - 2, y + 112, cw + 4, 96, P.yel);
+    text(ch, cx, y + 182, { size: str.length > 9 ? 40 : 62, weight: 800, col: o.lit != null && k === o.lit ? P.red : P.ink }); cx += cw; });
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) { const k = r * 3 + c, lab = ['1', '2', '3', '4', '5', '6', '7', '8', '9', '', '0', ''][k]; if (!lab) continue;
+    const bx = x + 90 + c * 110, by = y + 290 + r * 90, on = o.key === lab; disc(bx, by, 34, on ? P.red : P.paper); text(lab, bx, by + 2, { size: 34, weight: 800, align: 'center', base: 'middle', col: on ? P.paper : P.ink }); }
+  g.restore();
+}
+// a lift panel: floor buttons, 4 is written F
+function liftPanel(t, x, y, a, p4) {
+  const p = back(seg(t, a, a + .45)); if (p <= 0) return;
+  rect(x, y, 360, 640 * p, P.tint); line([[x, y], [x + 360, y], [x + 360, y + 640 * p], [x, y + 640 * p], [x, y]], P.ink, 4);
+  if (p < .9) return; rise('LIFT', x + 180, y - 24, { size: 26, weight: 800, track: 6, align: 'center' }, 1);
+  ['1', '2', '3', 'F', '5', '6', '7', '8'].forEach((lab, k) => { const bx = x + 110 + (k % 2) * 140, by = y + 560 - Math.floor(k / 2) * 140, f = lab === 'F';
+    const q = f ? back(seg(t, p4, p4 + .4)) : 1; disc(bx, by, 50 * (f ? Math.max(1, 1 + .2 * q * (1 - seg(t, p4 + .4, p4 + .8))) : 1), f && q > 0 ? P.red : P.paper);
+    text(f && q <= 0 ? '4' : lab, bx, by + 2, { size: 48, weight: 800, align: 'center', base: 'middle', col: f && q > 0 ? P.paper : P.ink }); });
 }
 
 // =====================================================================================
-// SCENE 1 · WELCOME (the hook: Minjun introduces himself at a party — what do you say?)
+// SCENE 1 · WELCOME (the hook: a price at a Seoul market, said fast)
 // =====================================================================================
 function scene1(t) {
-  const lp = LK('partyko'), tw = T0('wait'), tk = T0('known'), tg = T0('goal'), end = SC(1).t1 - .3;
+  const lm = LK('mko'), ls = LK('sellko'), tw = T0('wait'), tk = T0('known'), tt = T0('two'), tg = T0('goal'), end = SC(1).t1 - .3;
   wipe(t, .1, tk - .3, 0, 0, W, 900, () => {
-    party(t, .2);
-    const mx = lerp(1500, 1100, eio(seg(t, .6, 3.0))), bw = .25 * eo(seg(t, lp.t0 - .2, lp.t0 + .1)) * (1 - eio(seg(t, lp.t0 + 1.2, lp.t0 + 1.6)));
-    person(mx, 820, 160, P.blue, { face: -1, bow: bw, walk: t > .6 && t < 3 ? (t - .6) * 9 : 0 });
-    person(640, 820, 160, P.red, { face: 1 });
-    bubble(t, 900, 150, 720, 230, mx, 430, lp.t0 - .2, tk - .5, P.paper, () => {
-      line([[900, 150], [1620, 150], [1620, 380], [900, 380], [900, 150]], P.ink, 4);
-      kr('안녕하세요.', 940, 240, 62); kr('저는 민준입니다.', 940, 330, 62, P.blue); });
-    nameTag(mx, 610, 'MINJUN', seg(t, tw, tw + .4));
-    bubble(t, 330, 230, 360, 150, 640, 430, tw + .6, tk - .5, P.yel, () => text('?', 510, 360, { size: 140, weight: 800, align: 'center', col: P.red }));
-    rise('YOU', 640, 880, { size: 26, weight: 800, track: 5, align: 'center', col: P.red }, seg(t, tw + .6, tw + 1));
+    const wk = seg(t, .4, 2.4);
+    market(t, .2, { youX: lerp(300, 640, eio(wk)), walk: wk > 0 && wk < 1 ? t * 9 : 0, youArm: t > lm.t0 - .3 && t < lm.t0 + 1.5 ? t * 6 : 0 });
+    bubble(t, 330, 160, 520, 150, 640, 420, lm.t0 - .2, tk - .5, P.paper, () => { line([[330, 160], [850, 160], [850, 310], [330, 310], [330, 160]], P.ink, 4); kr('얼마예요?', 370, 262, 72, P.blue); });
+    bubble(t, 940, 80, 780, 150, 1330, 300, ls.t0 - .2, tk - .5, P.yel, () => kr('만 오천 원이에요.', 980, 182, 68, P.red));
+    const wp = back(seg(t, tw, tw + .5)); if (wp > 0) { rect(170, 520, 380 * wp, 220, P.red); if (wp > .9) { wonSign(280, 690, 150, P.paper); text('?', 450, 690, { size: 150, weight: 800, align: 'center', col: P.paper }); } }
+    rise('HOW MUCH?', 176, 800, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, tw + .3, tw + .7));
   });
-  // the title card
   wipe(t, tk - .3, end, 0, 0, W, 900, () => {
     const out = tk - .3;
-    cline(150, 300, 1150, 300, t, out + .1, end - .3); cline(150, 640, 1150, 640, t, out + .2, end - .25); cline(150, 150, 150, 860, t, out, end - .35);
+    cline(150, 300, 1100, 300, t, out + .1, end - .3); cline(150, 640, 1100, 640, t, out + .2, end - .25); cline(150, 150, 150, 860, t, out, end - .35);
     const ys = back(seg(t, out + .3, out + .8)); if (ys > 0) rect(96, 96, 160 * ys, 160 * ys, P.yel);
-    rise('LESSON 9', 218, 226, { size: 34, weight: 700, track: 8 }, seg(t, out + .5, out + 1.0));
+    rise('LESSON 10', 218, 226, { size: 34, weight: 700, track: 8 }, seg(t, out + .5, out + 1.0));
     rise('LEARN KOREAN FROM ZERO', 156, 292, { size: 40, weight: 300, track: 9 }, seg(t, out + .8, out + 1.3));
-    rise('INTRODUCE', 140, 450, { size: 150, weight: 800, track: -4 }, seg(t, out + 1.0, out + 1.6));
-    rise('YOURSELF', 140, 600, { size: 150, weight: 800, track: -4 }, seg(t, out + 1.2, out + 1.8));
-    const hp = back(seg(t, out + 1.8, out + 2.3)); if (hp > 0) rect(146, 680, 330 * hp, 104, P.yel);
-    rkr('자기소개', 166, 760, 76, seg(t, out + 2.0, out + 2.5));
-    rise('= SELF-INTRODUCTION', 510, 758, { size: 46, weight: 300, track: 6 }, seg(t, out + 2.2, out + 2.7));
-    [['이름', 'YOUR NAME', P.red], ['나라', 'YOUR COUNTRY', P.yel], ['직업', 'WHAT YOU DO', P.blue], ['만나서 반갑습니다', 'NICE TO MEET YOU', P.ink]].forEach(([w, m, c], k) => {
-      const a = tg + .5 + k * .8, y = 250 + k * 150, sq = back(seg(t, a, a + .4));
-      if (sq > 0) rect(1260, y - 70, 80 * sq, 80 * sq, c);
-      rkr(w, 1370, y, 58, seg(t, a + .1, a + .5)); rise(m, 1374, y + 50, { size: 26, weight: 800, track: 4, col: P.blue }, seg(t, a + .3, a + .7)); });
+    rise('KOREAN', 140, 450, { size: 150, weight: 800, track: -4 }, seg(t, out + 1.0, out + 1.6));
+    rise('NUMBERS', 140, 600, { size: 150, weight: 800, track: -4 }, seg(t, out + 1.2, out + 1.8));
+    const hp = back(seg(t, out + 1.8, out + 2.3)); if (hp > 0) rect(146, 680, 220 * hp, 104, P.yel);
+    rkr('숫자', 166, 760, 76, seg(t, out + 2.0, out + 2.5));
+    rise('= NUMBERS', 400, 758, { size: 46, weight: 300, track: 6 }, seg(t, out + 2.2, out + 2.7));
+    // two sets of numbers
+    [['SET 1 · SINO-KOREAN', '일 · 이 · 삼', 'TODAY', P.red, tt + .4], ['SET 2 · NATIVE KOREAN', '하나 · 둘 · 셋', 'LESSON 11', P.grey, tt + 1.2]].forEach(([h, w, tag, c, a], k) => {
+      const y = 150 + k * 230, p = back(seg(t, a, a + .4)); if (p <= 0) return;
+      rect(1200, y, 560 * p, 190, k ? P.tint : P.paper); rect(1200, y, 12, 190, c);
+      if (p > .9) { text(h, 1236, y + 50, { size: 26, weight: 800, track: 3, col: k ? P.ink : P.red }); kr(w, 1236, y + 140, 66, k ? P.grey : P.ink);
+        text(tag, 1740, y + 176, { size: 22, weight: 800, track: 3, align: 'right', col: k ? P.grey : P.blue }); } });
+    // where you use them
+    [['PRICES', 0], ['PHONE NUMBERS', 1], ['DATES', 2]].forEach(([m, k]) => { const a = tg + .3 + k * .5, y = 690 + k * 62, sq = back(seg(t, a, a + .3));
+      if (sq > 0) rect(1210, y - 34, 36 * sq, 36 * sq, [P.red, P.blue, P.yel][k]); rise(m, 1270, y, { size: 36, weight: 800, track: 4 }, seg(t, a + .1, a + .5)); });
   });
 }
 
 // =====================================================================================
-// SCENE 2 · NICE TO MEET YOU: 만나서 반갑습니다 [반갑씀니다], 반가워요, 처음 뵙겠습니다
+// SCENE 2 · ONE TO TEN: 일 … 십, 일 vs 이, 사 and the lift, all ten, your turn
 // =====================================================================================
 function scene2(t) {
-  const s = SC(2), tn = T0('nice'), ln = LK('niceko'), tp = T0('parts'), ts = T0('said'), tr = T0('rule'), lsd = LK('saidko'), tt = T0('together'), ln2 = LK('niceko2'), l0 = T0(['lad', 0]), tb = T0('bow');
-  phraseCard(t, '만나서 반갑습니다', 'mannaseo bangapseumnida', 'nice to meet you', tn - .4, tp - .4, ln, { lab: 'NICE TO MEET YOU', S: 150 });
-  // two halves: because we met · I'm glad
-  wipe(t, tp - .4, ts - .4, 0, 0, W, 900, () => {
-    const le = enOf('parts'), h2 = le.t0 + le.dur * .38, h3 = le.t0 + le.dur * .72, W1 = '만나서 반갑습니다';
-    phraseCells(t, W1, 170, 200, 150, tp - .3, { step: .05, hl: t < h2 ? [0, 2] : t < h3 ? [3, 7] : [0, 7] });
-    const x0 = 170, x1 = sylX(W1, 170, 150, 2) + 150, x2 = sylX(W1, 170, 150, 3), x3 = sylX(W1, 170, 150, 7) + 150;
-    rise('BECAUSE WE MET', (x0 + x1) / 2, 450, { size: 40, weight: 800, track: 3, col: P.blue, align: 'center' }, seg(t, tp + .2, tp + .6));
-    rise("I'M GLAD", (x2 + x3) / 2, 450, { size: 40, weight: 800, track: 3, col: P.red, align: 'center' }, seg(t, h2, h2 + .4));
-    rise("“BECAUSE WE MET, I'M GLAD!”", 170, 680, { size: 72, weight: 800, track: -1 }, seg(t, h3, h3 + .5));
+  const s = SC(2), tten = T0('ten'), til = T0('il'), tf = T0('four'), ta = T0('all'), ty = T0('you'), lil = LK('ilko'), lall = LK('allko'), ly = enOf('you');
+  wipe(t, tten - .4, til - .4, 0, 0, W, 900, () => {
+    rise('LISTEN AND REPEAT', 170, 120, { size: 28, weight: 800, track: 6, col: P.red }, seg(t, tten, tten + .4));
+    let cur = -1; N10.forEach((_, i) => { if (t >= LK('n', i).t0 - .2) cur = i; });
+    grid10(t, i => LK('n', i).t0 - .25, i => hlOf(t, LK('n', i)));
+    if (cur >= 0) { const l = LK('n', cur), p = back(seg(t, l.t0 - .2, l.t0 + .1));
+      if (p > 0) { rect(1440, 170, 300 * p, 300, P.blue); if (p > .9) text(String(cur + 1), 1590, 330, { size: 200, weight: 800, align: 'center', base: 'middle', col: P.paper }); }
+      speaker(t, 1590, 560, l.t0, l.t0 + l.dur); const r = repWin(l); countdown(t, 1590, 720, 60, r[0], r[1], 'YOUR TURN'); }
   });
-  changePanel(t, '반갑습니다', '반갑씀니다', 2, ts - .4, tt - .4, tr + .6, lsd, { S: 180, rule: 'ㅅ → ㅆ · ㅂ → ㅁ', rep: repWin(lsd) });
-  phraseCard(t, '만나서 반갑습니다', 'mannaseo bangapseumnida', 'say it with me', tt - .4, l0 - .4, ln2, { lab: 'ALL TOGETHER', S: 150, rep: repWin(ln2) });
-  ladder(t, [['반가워요', 'FRIENDS · SOFTER', l0 + .1], ['반갑습니다', 'ALMOST EVERYONE', l0 + .5], ['처음 뵙겠습니다', 'FIRST MEETING', T0(['lad', 2]) - .2]], l0 - .4, tb - .4,
-    k => { let c = 0; if (t >= T0(['lad', 2]) - .1) c = 2; return k === c; }, { title: 'HOW POLITE?' });
-  wipe(t, tb - .4, s.t1 - .3, 0, 0, W, 900, () => {
-    rise('WITH A SMALL BOW', 170, 170, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, tb, tb + .4));
-    const bw = .3 * eio(seg(t, tb + .6, tb + 1.0)) * (1 - eio(seg(t, tb + 2.4, tb + 2.8)));
-    person(700, 820, 200, P.blue, { bow: bw, face: 1 }); person(1220, 820, 200, P.red, { bow: bw, face: -1 });
-    bubble(t, 420, 210, 560, 110, 720, 340, tb + .3, s.t1, P.tint, () => kr('만나서 반갑습니다', 450, 285, 52));
-    bubble(t, 1000, 210, 520, 110, 1200, 340, tb + .9, s.t1, P.yel, () => kr('처음 뵙겠습니다', 1030, 285, 52, P.red));
+  wipe(t, til - .4, tf - .4, 0, 0, W, 900, () => {
+    rise('CAREFUL!', 170, 150, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, til, til + .4));
+    [['일', 'IL', '1', 'ENDS WITH AN L SOUND'], ['이', 'I', '2', 'JUST THE VOWEL']].forEach(([w, r, n, note], k) => {
+      const x = 170 + k * 620, a = til + .2 + k * .6, h = lil && t >= lil.t0 ? (k === 0 ? hlOf(t, { t0: lil.t0, dur: lil.dur * .45 }) : hlOf(t, { t0: lil.t0 + lil.dur * .5, dur: lil.dur * .5 })) : 0;
+      sCell(t, w, x, 200, 300, a, h, { tb: a + .6 });
+      rise(n, x + 400, 330, { size: 160, weight: 800, col: P.blue }, seg(t, a + .3, a + .7));
+      rise(r, x + 400, 440, { size: 60, weight: 800, track: 3, col: P.red }, seg(t, a + .4, a + .8));
+      rise(note, x, 620, { size: 30, weight: 800, track: 3, col: k ? P.ink : P.red }, seg(t, a + 1.0, a + 1.4)); });
+    if (lil) { speaker(t, 1720, 260, lil.t0, lil.t0 + lil.dur); const r = repWin(lil); countdown(t, 1650, 720, 64, r[0], r[1], 'YOUR TURN'); }
+  });
+  wipe(t, tf - .4, ta - .4, 0, 0, W, 900, () => {
+    const le = enOf('four'), tl = le.t0 + le.dur * .45;
+    sCell(t, '사', 170, 200, 280, tf, 0, { tb: tf + .5 });
+    rise('4 = SA', 520, 330, { size: 90, weight: 800, col: P.blue }, seg(t, tf + .3, tf + .7));
+    rise('SOUNDS LIKE “DEATH”', 176, 620, { size: 54, weight: 800, track: 1, col: P.red }, seg(t, le.t0 + le.dur * .2, le.t0 + le.dur * .2 + .4));
+    rise('SO MANY LIFTS SHOW F FOR FLOOR 4', 176, 700, { size: 34, weight: 500, track: 4 }, seg(t, tl, tl + .4));
+    liftPanel(t, 1300, 170, tl - .3, tl + .5);
+  });
+  wipe(t, ta - .4, ty - .4, 0, 0, W, 900, () => {
+    rise('ALL TEN · SAY THEM WITH ME', 170, 120, { size: 28, weight: 800, track: 6, col: P.red }, seg(t, ta, ta + .4));
+    const idx = lall && t >= lall.t0 ? Math.min(9, Math.floor((t - lall.t0) / lall.dur * 10)) : -1;
+    grid10(t, () => -1e9, i => i === idx && t < lall.t0 + lall.dur + .3 ? 1 : 0, { instant: true });
+    if (lall) speaker(t, 1590, 300, lall.t0, lall.t0 + lall.dur);
+  });
+  wipe(t, ty - .4, s.t1 - .3, 0, 0, W, 900, () => {
+    rise('YOUR TURN', 170, 330, { size: 170, weight: 800, track: -3, col: P.red }, seg(t, ty, ty + .5));
+    rise('COUNT FROM 1 TO 10 ON YOUR OWN', 176, 440, { size: 50, weight: 300, track: 5 }, seg(t, ty + .4, ty + .9));
+    for (let k = 0; k < 10; k++) { const p = back(seg(t, ty + .8 + k * .08, ty + 1.1 + k * .08)); if (p > 0) { rect(176 + k * 120, 540, 90 * p, 90 * p, k % 3 === 0 ? P.blue : k % 3 === 1 ? P.yel : P.red); if (p > .9) text(String(k + 1), 221 + k * 120, 600, { size: 40, weight: 800, align: 'center', col: k % 3 === 1 ? P.ink : P.paper }); } }
+    countdown(t, 1600, 330, 90, ly.t0 + ly.dur + .1, s.t1 - .5, 'COUNT!');
   });
 }
 
 // =====================================================================================
-// SCENE 3 · I AM …: 저 + 는 + 입니다 [임니다], names, no space, your turn, 제 이름은 [이르믄], 이름이 뭐예요?
+// SCENE 3 · ELEVEN TO 99: building blocks, 십일 [시빌], 이십, 이십오, never 일십, practice, 33
 // =====================================================================================
 function scene3(t) {
-  const s = SC(3), tpat = T0('pat'), tj = T0('jeo'), lj = LK('jeoko'), tne = T0('neun'), lne = LK('neunko'), ti = T0('imnida'), li = LK('imko'), te = T0('ex'), le1 = LK('exko'), te2 = T0('ex2'), le2 = LK('ex2ko'),
-    tgl = T0('glue'), ty = T0('you'), tnm = T0('name'), lnm = LK('nameko'), tl = T0('link'), ll = LK('linkko'), ta = T0('ask'), la = LK('askko');
-  wipe(t, tpat - .4, tj - .4, 0, 0, W, 900, () => {
-    rise('THE MOST USEFUL SENTENCE', 170, 170, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, tpat, tpat + .4));
-    pattern(t, 170, 260, 190, tpat + .2, { labels: true });
-    rise('I AM …', 170, 720, { size: 110, weight: 800, track: -2 }, seg(t, tpat + 2.4, tpat + 2.9));
+  const s = SC(3), tb = T0('blocks'), te = T0('eleven'), tl = T0('link'), ttw = T0('twenty'), ttf = T0('tf'), tn = T0('notil'), tli = T0('list'), tq = T0('q33'), lq = LK('q33ko');
+  wipe(t, tb - .4, te - .4, 0, 0, W, 900, () => {
+    rise('BIGGER NUMBERS =', 170, 330, { size: 110, weight: 800, track: -2 }, seg(t, tb, tb + .5));
+    rise('BUILDING BLOCKS', 170, 470, { size: 110, weight: 800, track: -2, col: P.red }, seg(t, tb + .3, tb + .8));
+    [P.blue, P.yel, P.red, P.ink].forEach((c, k) => { const p = back(seg(t, tb + .6 + k * .2, tb + 1.0 + k * .2)); if (p > 0) rect(1300 + (k % 2) * 200, 640 - Math.floor(k / 2) * 200 - 180 * p + 180 - 180, 180, 180 * p, c); });
   });
-  // 저 = I, 는 = topic
-  wipe(t, tj - .4, ti - .4, 0, 0, W, 900, () => {
-    phraseCells(t, '저', 170, 200, 260, tj);
-    rise('JEO', 300, 560, { size: 60, weight: 800, track: 2, col: P.red, align: 'center' }, seg(t, tj + .5, tj + .9));
-    rise('I · POLITE', 300, 620, { size: 32, weight: 800, track: 4, col: P.blue, align: 'center' }, seg(t, tj + .8, tj + 1.2));
-    if (t >= tne - .2) { phraseCells(t, '는', 450, 200, 260, tne - .2, { mark: { 0: P.red } });
-      rise('NEUN', 580, 560, { size: 60, weight: 800, track: 2, col: P.red, align: 'center' }, seg(t, tne + .2, tne + .6));
-      rise('TOPIC', 580, 620, { size: 32, weight: 800, track: 4, col: P.blue, align: 'center' }, seg(t, tne + .4, tne + .8)); }
-    rise('저는 = “AS FOR ME”', 900, 380, { size: 70, weight: 800, fam: MIX }, seg(t, tne + 1.0, tne + 1.5));
-    speaker(t, 1720, 260, lj.t0, lj.t0 + lj.dur); speaker(t, 1720, 260, lne.t0, lne.t0 + lne.dur);
+  eqPanel(t, te - .4, tl - .4, [{ w: '십', n: '10', r: 'sip' }, '+', { w: '일', n: '1', r: 'il' }, '=', { w: '십일', n: '11', r: 'sibil', res: 1 }], null,
+    { lab: 'TEN + ONE', S: 200, at: [te + .2, te + .5, te + 1.0, te + 1.6, te + 2.0] });
+  const ll = LK('linkko');
+  linkPanel(t, { w: '십일', said: '시빌', rom: 'si-bil', mean: 'eleven · 11', j: 0, move: 'ㅂ' }, tl - .4, ttw - .4, tl + enOf('link').dur * .45, ll, { S: 240, note: 'ㅂ MOVES · LESSON 7' });
+  if (ll) { const r = repWin(ll); wipe(t, tl - .4, ttw - .4, 0, 0, W, 900, () => countdown(t, 1650, 790, 56, r[0], r[1], 'YOUR TURN')); }
+  eqPanel(t, ttw - .4, ttf - .4, [{ w: '이', n: '2', r: 'i' }, '×', { w: '십', n: '10', r: 'sip' }, '=', { w: '이십', n: '20', r: 'isip', res: 1 }], LK('twko'),
+    { lab: 'TWO TENS', S: 200, at: [ttw + .3, ttw + .6, ttw + 1.0, ttw + 1.5, ttw + 1.9] });
+  const ltf = LK('tfko');
+  eqPanel(t, ttf - .4, tn - .4, [{ w: '이', n: '2' }, '×', { w: '십', n: '10' }, '+', { w: '오', n: '5' }, '=', { w: '이십오', n: '25', r: 'isibo', res: 1 }], ltf,
+    { lab: 'TWO TENS AND A FIVE', S: 170, at: [ttf + .2, ttf + .4, ttf + .7, ttf + 1.0, ttf + 1.3, ttf + 1.7, ttf + 2.0], rep: repWin(ltf) });
+  wipe(t, tn - .4, tli - .4, 0, 0, W, 900, () => {
+    rise('ONE RULE', 170, 150, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, tn, tn + .4));
+    const le = enOf('notil'), tx = le.t0 + le.dur * .55;
+    phraseCells(t, '십', 170, 220, 260, tn + .2); rise('10 = SIP', 170, 580, { size: 64, weight: 800, col: P.blue }, seg(t, tn + .5, tn + .9));
+    check(560, 330, 120, P.blue, seg(t, tn + .8, tn + 1.2));
+    phraseCells(t, '일십', 900, 220, 260, tx - .4, { mono: P.grey }); rise('NEVER IL-SIP', 900, 580, { size: 64, weight: 800, col: P.red }, seg(t, tx, tx + .4));
+    cross(1170, 350, 300, P.red, seg(t, tx, tx + .5));
   });
-  changePanel(t, '입니다', '임니다', 0, ti - .4, te - .4, ti + enOf('imnida').dur * .5, li, { S: 220, rule: 'ㅂ → ㅁ · = AM / IS', rep: repWin(li) });
-  // two people, two names
-  wipe(t, te - .4, tgl - .4, 0, 0, W, 900, () => {
-    person(520, 860, 170, P.blue, { face: 1 }); person(1400, 860, 170, P.red, { face: -1 });
-    nameTag(520, 670, 'MINJUN', seg(t, te, te + .4)); nameTag(1400, 670, 'SARAH', seg(t, te2, te2 + .4));
-    bubble(t, 170, 170, 660, 190, 520, 450, le1.t0 - .2, tgl, P.tint, () => { kr('저는 민준입니다', 210, 262, 62, P.blue); text('JEONEUN MINJUN-IMNIDA', 212, 322, { size: 28, weight: 800, track: 2, col: P.red }); });
-    bubble(t, 1060, 170, 660, 190, 1400, 450, le2.t0 - .2, tgl, P.yel, () => { kr('저는 사라입니다', 1100, 262, 62, P.red); text('JEONEUN SARA-IMNIDA', 1102, 322, { size: 28, weight: 800, track: 2, col: P.ink }); });
-    speaker(t, 960, 240, le1.t0, le1.t0 + le1.dur); speaker(t, 960, 240, le2.t0, le2.t0 + le2.dur);
+  const X = [['삼십', 'samsip', '30'], ['사십칠', 'sasipchil', '47'], ['육십', 'yuksip', '60'], ['구십구', 'gusipgu', '99']];
+  X.forEach(([w, rom, n], i) => { const l = LK('x', i), a = i ? l.t0 - .4 : tli - .4, b = i < 3 ? LK('x', i + 1).t0 - .4 : tq - .4;
+    numCard(t, w, rom, n, a, b, l, { lab: 'LISTEN AND REPEAT', rep: repWin(l), dots: [i, 4] }); });
+  wipe(t, tq - .4, s.t1 - .3, 0, 0, W, 900, () => {
+    rise('NOW YOU', 170, 150, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, tq, tq + .4));
+    rise('HOW DO YOU SAY', 170, 290, { size: 90, weight: 800, track: -1 }, seg(t, tq + .2, tq + .6));
+    const p = back(seg(t, tq + .5, tq + .9)); if (p > 0) { rect(1010, 190, 300 * p, 140, P.yel); if (p > .9) text('33?', 1160, 300, { size: 110, weight: 800, align: 'center', col: P.red }); }
+    countdown(t, 1600, 300, 80, enOf('q33').t0 + enOf('q33').dur + .1, lq.t0 - .1, 'SAY IT');
+    const rp = seg(t, lq.t0 - .1, lq.t0 + .25);
+    if (rp > 0) { rect(160, 420, 640 * eo(rp), 220, P.yel); phraseCells(t, '삼십삼', 180, 440, 180, lq.t0 - .1, { instant: true });
+      rise('SAMSIPSAM', 180, 740, { size: 60, weight: 800, track: 2, col: P.red }, seg(t, lq.t0 + .1, lq.t0 + .5));
+      rise('3 × 10 + 3', 900, 580, { size: 80, weight: 800, col: P.blue }, seg(t, lq.t0 + .3, lq.t0 + .7)); }
+    speaker(t, 1600, 560, lq.t0, lq.t0 + lq.dur);
   });
-  // joined, no space
-  wipe(t, tgl - .4, ty - .4, 0, 0, W, 900, () => {
-    rise('NAME + 입니다 · NO SPACE', 170, 170, { size: 30, weight: 800, track: 6, col: P.red, fam: MIX }, seg(t, tgl, tgl + .4));
-    phraseCells(t, '민준입니다', 170, 220, 190, tgl + .1, { step: .06, hl: [2, 4] });
-    check(1250, 320, 110, P.blue, seg(t, tgl + 1.2, tgl + 1.6));
-    phraseCells(t, '민준 입니다', 170, 560, 130, tgl + 1.6, { step: .05, col: P.tint });
-    cross(sylX('민준 입니다', 170, 130, 1) + 130 + 22, 625, 90, P.red, seg(t, tgl + 2.2, tgl + 2.6));
-  });
-  // your turn
-  wipe(t, ty - .4, tnm - .4, 0, 0, W, 900, () => {
-    rise('NOW YOU', 170, 170, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, ty, ty + .4));
-    pattern(t, 170, 260, 190, ty + .1, { labels: true });
-    const le = enOf('you'); countdown(t, 960, 720, 70, le.t0 + le.dur + .1, tnm - .5, 'SAY YOUR NAME');
-  });
-  phraseCard(t, '제 이름은 사라입니다', 'je ireumeun sara-imnida', 'my name is Sarah', tnm - .4, tl - .4, lnm, { lab: 'MY NAME IS …', S: 140, hl: [0, 2] });
-  linkPanel(t, { w: '이름은', said: '이르믄', rom: 'i-reu-meun', mean: 'my name (topic)', j: 1, move: 'ㅁ' }, tl - .4, ta - .4, tl + enOf('link').dur * .55, ll, { S: 210, note: 'ㅁ MOVES · LESSON 7' });
-  if (t > ll.t0 + ll.dur && t < ta - .4) countdown(t, 1720, 470, 56, ...repWin(ll), 'YOUR TURN');
-  phraseCard(t, '이름이 뭐예요?', 'ireumi mwoyeyo?', "what's your name?", ta - .4, s.t1 - .3, la, { lab: 'ASKING', S: 190, said: '이르미 뭐예요', saidAt: la.t0, rep: repWin(la) });
 }
 
 // =====================================================================================
-// SCENE 4 · WHERE ARE YOU FROM: country + 사람, six countries, in the sentence, 어느 나라 사람이에요?
+// SCENE 4 · BIG NUMBERS: 백 · 천 · 만, counting in ten-thousands, 오만, no 일, practice
 // =====================================================================================
-const CTRY = [['미국 사람', 'miguk saram', 'AMERICAN'], ['영국 사람', 'yeongguk saram', 'BRITISH'], ['캐나다 사람', 'kaenada saram', 'CANADIAN'],
-  ['호주 사람', 'hoju saram', 'AUSTRALIAN'], ['인도 사람', 'indo saram', 'INDIAN'], ['한국 사람', 'hanguk saram', 'KOREAN']];
-function globe(x, y, r, p) { if (p <= 0) return; disc(x, y, r * p, P.blue); if (p > .8) { [-.5, 0, .5].forEach(k => rect(x - r * Math.sqrt(1 - k * k), y + k * r - 3, 2 * r * Math.sqrt(1 - k * k), 6, P.tint)); g.save(); g.strokeStyle = P.tint; g.lineWidth = 6; g.beginPath(); g.ellipse(x, y, r * .45, r, 0, 0, TAU); g.stroke(); g.restore(); } }
 function scene4(t) {
-  const s = SC(4), tc = T0('country'), lsr = LK('saramko'), teq = T0('eq'), leq = LK('eqko'), tl = T0('list'), tse = T0('sent'), lse = LK('sentko'), tf = T0('from'), lf = LK('fromko'), tyo = T0('yours');
-  wipe(t, tc - .4, teq - .4, 0, 0, W, 900, () => {
-    rise('YOUR COUNTRY', 170, 170, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, tc, tc + .4));
-    globe(1400, 420, 200, back(seg(t, tc + .2, tc + .7)));
-    phraseCells(t, '사람', 170, 230, 220, tc + 1.0);
-    rise('SARAM', 170, 560, { size: 64, weight: 800, track: 2, col: P.red }, seg(t, lsr.t0, lsr.t0 + .4));
-    rise('= PERSON', 170, 630, { size: 40, weight: 800, track: 5, col: P.blue }, seg(t, lsr.t0 + .3, lsr.t0 + .7));
-    rise('COUNTRY + 사람', 170, 790, { size: 56, weight: 800, track: 2, fam: MIX }, seg(t, lsr.t0 + 1.0, lsr.t0 + 1.4));
-    speaker(t, 1720, 230, lsr.t0, lsr.t0 + lsr.dur);
+  const s = SC(4), tg = T0('group'), to = T0('oman'), tn = T0('noil'), tl = T0('list2');
+  wipe(t, T0('big', 0) - .4, tg - .4, 0, 0, W, 900, () => {
+    rise('THE BIG ONES', 170, 140, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, T0('big', 0), T0('big', 0) + .4));
+    [['백', 'BAEK', '100', P.yel], ['천', 'CHEON', '1,000', P.blue], ['만', 'MAN', '10,000', P.red]].forEach(([w, r, n, c], k) => {
+      const a = T0('big', k), lk = LK('bko', k), x = 170 + k * 540, sq = back(seg(t, a, a + .4)); if (sq <= 0) return;
+      rect(x, 200, 440, 300 * sq, k === 2 ? P.tint : P.paper); rect(x, 200, 440, 14 * sq, c);
+      sCell(t, w, x + 120, 250, 200, a + .1, hlOf(t, lk));
+      rise(n, x + 220, 600, { size: 80, weight: 800, align: 'center', col: k === 2 ? P.red : P.ink }, seg(t, a + .3, a + .7));
+      rise(r, x + 220, 670, { size: 40, weight: 800, track: 4, align: 'center', col: P.blue }, seg(t, a + .4, a + .8));
+      rise(`${n.replace(/[^0]/g, '').length} ZEROS`, x + 220, 730, { size: 26, weight: 700, track: 4, align: 'center', col: P.grey }, seg(t, a + .6, a + 1.0));
+      if (lk) speaker(t, x + 400, 250, lk.t0, lk.t0 + lk.dur); });
+    rise('ITS OWN WORD!', 1250, 820, { size: 40, weight: 800, track: 3, col: P.red }, seg(t, T0('big', 2) + 1.4, T0('big', 2) + 1.8));
   });
-  // 미국 + 사람 = AMERICAN
-  wipe(t, teq - .4, tl - .4, 0, 0, W, 900, () => {
-    phraseCells(t, '미국', 170, 260, 190, teq);
-    plus(680, 355, 70, P.red, seg(t, teq + .6, teq + 1.0));
-    phraseCells(t, '사람', 780, 260, 190, teq + 1.0);
-    equals(1300, 355, 70, P.red, seg(t, teq + 1.5, teq + 1.9));
-    rise('AMERICAN', 1380, 380, { size: 80, weight: 800, col: P.blue }, seg(t, leq.t0 + .2, leq.t0 + .6));
-    rise('AMERICA', 265, 540, { size: 34, weight: 800, track: 4, col: P.blue, align: 'center' }, seg(t, teq + .4, teq + .8));
-    rise('PERSON', 875, 540, { size: 34, weight: 800, track: 4, col: P.blue, align: 'center' }, seg(t, teq + 1.2, teq + 1.6));
-    rise('MIGUK SARAM', 170, 680, { size: 64, weight: 800, track: 2, col: P.red }, seg(t, leq.t0, leq.t0 + .4));
-    speaker(t, 1720, 230, leq.t0, leq.t0 + leq.dur);
+  wipe(t, tg - .4, to - .4, 0, 0, W, 900, () => {
+    const le = enOf('group'), tk = le.t0 + le.dur * .5, D = [...'50000'], dx = 120;
+    const row = (y, lab, col, split, a, name) => {
+      rise(lab, 170, y - 120, { size: 28, weight: 800, track: 6, col }, seg(t, a, a + .4));
+      D.forEach((d, k) => rise(d, 200 + k * dx + (k >= split ? 60 : 0), y, { size: 150, weight: 800, col: k >= split ? col : P.ink }, seg(t, a + .1 + k * .06, a + .5 + k * .06)));
+      const x0 = 200 + split * dx + 60 - 10, x1 = 200 + 5 * dx + 60, p = eio(seg(t, a + .6, a + 1.1));
+      if (p > 0) { rect(x0, y + 30, (x1 - x0) * p, 10, col); rect(x0, y + 10, 10, 30, col); if (p > .95) rect(x1 - 10, y + 10, 10, 30, col); }
+      rise(name, x1 + 50, y - 30, { size: 46, weight: 800, track: 2, col, fam: MIX }, seg(t, a + 1.0, a + 1.4));
+    };
+    row(330, 'ENGLISH', P.blue, 2, tg, 'FIFTY THOUSAND');
+    if (t > tk - .3) row(700, 'KOREAN', P.red, 1, tk, 'FIVE 만 = 오만');
   });
-  // six countries
-  wipe(t, tl - .4, tse - .4, 0, 0, W, 900, () => {
-    rise('LISTEN AND REPEAT', 170, 150, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, tl, tl + .4));
-    let cur = -1; for (let i = 0; i < 5; i++) if (t >= LK(['c', i]).t0 - .3) cur = i + 1;
-    CTRY.forEach(([w, rom, m], i) => {
-      const x = 170 + (i % 2) * 800, y = 190 + ((i / 2) | 0) * 220, a = i ? LK(['c', i - 1]).t0 - .3 : tl, p = back(seg(t, a, a + .35)); if (p <= 0) return;
-      rect(x, y, 740 * p, 190, i === cur ? P.yel : P.tint); if (p < .8) return;
-      kr(w, x + 34, y + 92, 64, i === cur ? P.red : P.ink);
-      text(rom.toUpperCase(), x + 36, y + 150, { size: 28, weight: 800, track: 2, col: P.red });
-      text(m, x + 700, y + 150, { size: 28, weight: 800, track: 3, col: P.blue, align: 'right' });
-      if (i === cur && i > 0) { const l = LK(['c', i - 1]); speaker(t, x + 660, y + 60, l.t0, l.t0 + l.dur); countdown(t, x + 640, y + 82, 46, ...repWin(l), ''); }
-    });
+  const lo = LK('omanko');
+  eqPanel(t, to - .4, tn - .4, [{ w: '오', n: '5', r: 'o' }, '×', { w: '만', n: '10,000', r: 'man' }, '=', { w: '오만', n: '50,000', r: 'oman', res: 1 }], lo,
+    { lab: 'FIVE TEN-THOUSANDS', S: 210, at: [to + .5, to + .8, to + 1.1, to + 1.6, to + 2.0], rep: repWin(lo) });
+  wipe(t, tn - .4, tl - .4, 0, 0, W, 900, () => {
+    rise('NO 일 IN FRONT', 170, 150, { size: 30, weight: 800, track: 6, col: P.red, fam: MIX }, seg(t, tn, tn + .4));
+    const le = enOf('noil');
+    [['일십', '십', '10'], ['일백', '백', '100'], ['일천', '천', '1,000']].forEach(([bad, ok, n], k) => {
+      const a = tn + .3 + k * le.dur * .25, y = 210 + k * 220;
+      phraseCells(t, bad, 170, y, 160, a, { mono: P.grey }); cross(330, y + 80, 200, P.red, seg(t, a + .4, a + .8));
+      arrow(560, y + 80, 700, y + 80, P.ink, eio(seg(t, a + .6, a + .9)));
+      phraseCells(t, ok, 760, y, 160, a + .7); check(1000, y + 80, 90, P.blue, seg(t, a + .9, a + 1.2));
+      rise(n, 1100, y + 110, { size: 80, weight: 800, col: P.blue }, seg(t, a + 1.0, a + 1.4)); });
   });
-  phraseCard(t, '저는 미국 사람입니다', 'jeoneun miguk saram-imnida', "I'm American", tse - .4, tf - .4, lse, { lab: 'IN THE SENTENCE', S: 140, rep: repWin(lse) });
-  // which country? your turn
-  wipe(t, tf - .4, s.t1 - .3, 0, 0, W, 900, () => {
-    person(470, 860, 170, P.blue, { face: 1 }); person(1450, 860, 170, P.red, { face: -1 });
-    nameTag(470, 670, 'MINJUN', seg(t, tf, tf + .4)); nameTag(1450, 670, 'YOU', seg(t, tf, tf + .4));
-    bubble(t, 170, 150, 760, 230, 470, 450, lf.t0 - .2, s.t1, P.tint, () => { kr('어느 나라 사람이에요?', 205, 240, 58, P.blue);
-      text('EONEU NARA SARAMIEYO?', 207, 300, { size: 28, weight: 800, track: 2, col: P.red }); text('WHICH COUNTRY ARE YOU FROM?', 207, 348, { size: 26, weight: 800, track: 3, col: P.ink }); });
-    bubble(t, 1000, 290, 740, 130, 1450, 450, tyo, s.t1, P.yel, () => kr('저는 ______ 사람입니다', 1030, 375, 52, P.red));
-    speaker(t, 960, 230, lf.t0, lf.t0 + lf.dur);
-    const le = enOf('yours'); countdown(t, 960, 560, 60, le.t0 + le.dur + .1, s.t1 - .5, 'YOUR TURN');
-  });
+  const B = [['이백', 'ibaek', '200'], ['삼천', 'samcheon', '3,000'], ['이만', 'iman', '20,000'], ['만 오천', 'man ocheon', '15,000']];
+  B.forEach(([w, rom, n], i) => { const l = LK('b', i), a = i ? l.t0 - .4 : tl - .4, b = i < 3 ? LK('b', i + 1).t0 - .4 : s.t1 - .3;
+    numCard(t, w, rom, n, a, b, l, { lab: 'LISTEN AND REPEAT', rep: repWin(l), dots: [i, 4] }); });
 }
 
 // =====================================================================================
-// SCENE 5 · WHAT DO YOU DO: four jobs with pictures, the 선생님 trap, 저는 학생입니다, 잘 부탁드립니다
+// SCENE 5 · PRICES: 원, the notes, 만 원 [마눤], 이거 얼마예요?, … 원이에요, back to the market
 // =====================================================================================
-const JOBS = [['학생', 'haksaeng', 'STUDENT'], ['회사원', 'hoesawon', 'OFFICE WORKER'], ['의사', 'uisa', 'DOCTOR'], ['교사', 'gyosa', 'TEACHER']];
-function jobIcon(k, x, y, s) {
-  if (k === 0) { rect(x - s * .5, y - s * .35, s * .48, s * .7, P.blue); rect(x + s * .02, y - s * .35, s * .48, s * .7, P.blue); rect(x - s * .02, y - s * .35, s * .04, s * .7, P.paper); }  // an open book
-  if (k === 1) { rect(x - s * .5, y - s * .25, s, s * .6, P.ink); rect(x - s * .18, y - s * .4, s * .36, s * .1, P.ink); rect(x - s * .5, y, s, s * .05, P.yel); }   // a briefcase
-  if (k === 2) { rect(x - s * .14, y - s * .45, s * .28, s * .9, P.red); rect(x - s * .45, y - s * .14, s * .9, s * .28, P.red); }   // a red cross
-  if (k === 3) { rect(x - s * .55, y - s * .4, s * 1.1, s * .7, P.ink); rect(x - s * .4, y - s * .2, s * .5, s * .05, P.paper); rect(x - s * .4, y, s * .3, s * .05, P.paper); rect(x - s * .1, y + s * .3, s * .2, s * .2, P.ink); }   // a blackboard
-}
 function scene5(t) {
-  const s = SC(5), tj = T0('job'), ttr = T0('trap'), tjs = T0('jsent'), ljs = LK('jsentko'), te = T0('end'), lek = LK('endko'), tm = T0('endmean'), le2 = LK('endko2');
-  wipe(t, tj - .4, ttr - .4, 0, 0, W, 900, () => {
-    rise('FOUR JOBS', 170, 150, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, tj, tj + .4));
-    let cur = -1; for (let i = 0; i < 4; i++) if (t >= T0(['j', i]) - .3) cur = i;
-    JOBS.forEach(([w, rom, m], i) => {
-      const x = 170 + i * 400, a = T0(['j', i]) - .3, p = back(seg(t, a, a + .35)); if (p <= 0) return;
-      rect(x, 200, 360, 470 * p, i === cur ? P.yel : P.tint); if (p < .8) return;
-      jobIcon(i, x + 180, 330, 150);
-      kr(w, x + 180, 530, 84, i === cur ? P.red : P.ink, 'center');
-      text(rom.toUpperCase(), x + 180, 590, { size: 30, weight: 800, track: 2, col: P.red, align: 'center' });
-      text(m, x + 180, 640, { size: 24, weight: 800, track: 3, col: P.blue, align: 'center' });
-      if (i === cur) { const l = LK(['jko', i]); speaker(t, x + 310, 240, l.t0, l.t0 + l.dur); countdown(t, x + 180, 770, 50, ...repWin(l), 'YOUR TURN'); }
-    });
+  const s = SC(5), tw = T0('won'), tb = T0('bills'), tm = T0('mw'), ta = T0('ask'), ti = T0('ieyo'), th = T0('hook'), th2 = T0('hook2'), lhk = LK('hookko');
+  wipe(t, tw - .4, tb - .4, 0, 0, W, 900, () => {
+    const lw = LK('wonko');
+    const p = back(seg(t, tw + .1, tw + .5)); if (p > 0) { disc(470, 470, 260 * p, P.yel); if (p > .9) wonSign(470, 560, 260, P.ink); }
+    sCell(t, '원', 900, 260, 260, tw + .5, hlOf(t, lw));
+    rise('WON', 1220, 400, { size: 110, weight: 800, col: P.red }, seg(t, tw + .8, tw + 1.2));
+    rise('KOREAN MONEY', 1226, 470, { size: 36, weight: 700, track: 5, col: P.blue }, seg(t, tw + 1.0, tw + 1.4));
+    rise('NUMBER + 원', 906, 680, { size: 60, weight: 800, track: 2, fam: MIX }, seg(t, tw + 1.5, tw + 1.9));
+    if (lw) speaker(t, 1720, 260, lw.t0, lw.t0 + lw.dur);
   });
-  // the 선생님 trap
-  wipe(t, ttr - .4, tjs - .4, 0, 0, W, 900, () => {
-    const le = enOf('trap'), r1 = le.t0 + le.dur * .55, r2 = le.t0 + le.dur * .8;
-    rise('CAREFUL!', 170, 170, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, ttr, ttr + .4));
-    phraseCells(t, '선생님', 170, 210, 170, ttr + .1, { mark: { 2: P.red } });
-    rise('님 = A TITLE OF RESPECT', 760, 320, { size: 50, weight: 800, track: 2, fam: MIX, col: P.red }, seg(t, ttr + 1.6, ttr + 2.1));
-    rise('FOR YOUR TEACHER, NOT FOR YOU', 760, 380, { size: 30, weight: 800, track: 3, col: P.blue }, seg(t, ttr + 2.2, ttr + 2.6));
-    phraseCells(t, '저는 선생님입니다', 170, 480, 110, r1, { step: .05, col: P.tint });
-    cross(1250, 535, 90, P.red, seg(t, r1 + .6, r1 + 1.0));
-    phraseCells(t, '저는 교사입니다', 170, 650, 110, r2, { step: .05 });
-    check(1250, 705, 100, P.blue, seg(t, r2 + .6, r2 + 1.0));
+  wipe(t, tb - .4, tm - .4, 0, 0, W, 900, () => {
+    const le = enOf('bills');
+    rise('THE NOTES', 170, 140, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, tb, tb + .4));
+    [['천 원', '1,000', P.blue], ['오천 원', '5,000', P.red], ['만 원', '10,000', P.yel], ['오만 원', '50,000', P.ink]].forEach(([w, n, c], k) => {
+      const a = le.t0 + le.dur * (.35 + k * .15), x = 170 + (k % 2) * 800, y = 190 + Math.floor(k / 2) * 330, p = back(seg(t, a - .2, a + .2)); if (p <= 0) return;
+      const fg = c === P.yel ? P.ink : P.paper;
+      g.save(); g.translate(x + 350, y + 140); g.rotate((k % 2 ? 1 : -1) * .02); g.scale(p, p); g.translate(-x - 350, -y - 140);
+      rect(x, y, 700, 280, c); line([[x + 20, y + 20], [x + 680, y + 20], [x + 680, y + 260], [x + 20, y + 260], [x + 20, y + 20]], fg, 3);
+      ringS(x + 560, y + 140, 60, 80, fg); kr(w, x + 50, y + 150, 76, fg); text(n, x + 50, y + 225, { size: 48, weight: 800, col: fg }); g.restore(); });
   });
-  phraseCard(t, '저는 학생입니다', 'jeoneun haksaeng-imnida', "I'm a student", tjs - .4, te - .4, ljs, { lab: "I'M A STUDENT", S: 170, rep: repWin(ljs) });
-  // 잘 부탁드립니다
-  wipe(t, te - .4, s.t1 - .3, 0, 0, W, 900, () => {
-    rise('THE KOREAN WAY TO FINISH', 170, 160, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, te, te + .4));
-    phraseCells(t, '잘 부탁드립니다', 170, 210, 170, te + .1, { step: .06 });
-    rkr('[잘 부탁드림니다]', 170, 510, 64, seg(t, lek.t0, lek.t0 + .4), 0, P.red);
-    rise('JAL BUTAKDEURIMNIDA', 820, 506, { size: 52, weight: 800, track: 2, col: P.red }, seg(t, lek.t0 + .3, lek.t0 + .7));
-    rise('WORD FOR WORD: “PLEASE TREAT ME WELL”', 170, 620, { size: 36, weight: 700, track: 3, col: P.grey }, seg(t, tm, tm + .4));
-    rise('= I LOOK FORWARD TO KNOWING YOU', 170, 690, { size: 46, weight: 800, track: 2, col: P.blue }, seg(t, tm + 1.6, tm + 2.0));
-    const bw = .3 * eio(seg(t, le2.t0, le2.t0 + .4)) * (1 - eio(seg(t, le2.t0 + 1.6, le2.t0 + 2.0)));
-    person(1680, 880, 130, P.blue, { bow: bw, face: -1 });
-    speaker(t, 1720, 260, lek.t0, lek.t0 + lek.dur); speaker(t, 1720, 260, le2.t0, le2.t0 + le2.dur);
-    countdown(t, 1350, 770, 56, ...repWin(le2), 'YOUR TURN');
+  const lmw = LK('mwko');
+  linkPanel(t, { w: '만원', said: '마눤', rom: 'ma-nwon', mean: '10,000 won', j: 0, move: 'ㄴ' }, tm - .4, ta - .4, tm + enOf('mw').dur * .45, lmw, { S: 240, note: 'ㄴ SLIDES ACROSS' });
+  if (lmw) { const r = repWin(lmw); wipe(t, tm - .4, ta - .4, 0, 0, W, 900, () => countdown(t, 1650, 790, 56, r[0], r[1], 'YOUR TURN')); }
+  const lak = LK('askko');
+  numCard(t, '이거 얼마예요?', 'igeo eolmayeyo?', '?', ta - .4, ti - .4, lak, { lab: 'ASK THE PRICE', mean: 'how much is this?', S: 170, rep: repWin(lak) });
+  const lie = LK('ieko');
+  numCard(t, '삼천 원이에요', 'samcheon won-ieyo', '3,000', ti - .4, th - .4, lie, { lab: '… 이에요 = IT IS …', mean: "it's 3,000 won", S: 160, hl: [3, 5], rep: repWin(lie) });
+  wipe(t, th - .4, th2 - .4, 0, 0, W, 900, () => {
+    market(t, th - .2, { tag: '15,000', sellArm: t * 6 });
+    bubble(t, 940, 80, 780, 150, 1330, 300, th + .3, th2 - .4, P.yel, () => kr('만 오천 원이에요.', 980, 182, 68, P.red));
+    rise('BACK TO THE MARKET', 170, 170, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, th, th + .4));
+  });
+  const le2 = enOf('hook2');
+  eqPanel(t, th2 - .4, s.t1 - .3, [{ w: '만', n: '10,000', r: 'man' }, '+', { w: '오천', n: '5,000', r: 'ocheon' }, '=', { w: '만 오천 원', n: '15,000 WON', res: 1 }], lhk,
+    { lab: 'SO HOW MUCH?', S: 150, at: [th2 + .2, le2.t0 + le2.dur * .3, le2.t0 + le2.dur * .35, le2.t0 + le2.dur * .65, le2.t0 + le2.dur * .7], rep: repWin(lhk) });
+}
+
+// =====================================================================================
+// SCENE 6 · PHONE NUMBERS: one digit at a time, 공 (not 영), 공일공, a whole number, yours
+// =====================================================================================
+function scene6(t) {
+  const s = SC(6), tp = T0('phone'), tg = T0('gong'), tye = T0('yeong'), t10 = T0('010'), tf = T0('full'), tag = T0('again'), ty = T0('yours');
+  wipe(t, tp - .4, tg - .4, 0, 0, W, 900, () => {
+    rise('PHONE NUMBERS', 170, 300, { size: 120, weight: 800, track: -2 }, seg(t, tp, tp + .5));
+    rise('ONE DIGIT AT A TIME', 176, 400, { size: 50, weight: 300, track: 6, col: P.red }, seg(t, tp + .4, tp + .9));
+    const k = Math.floor(clamp((t - tp - 1) / 2.4) * 4); phone(t, 1250, 110, tp + .3, '2345', { lit: t > tp + 1 ? Math.min(3, k) : null });
+  });
+  const lg = LK('gongko');
+  numCard(t, '공', 'gong', '0', tg - .4, tye - .4, lg, { lab: 'ZERO IN A PHONE NUMBER', S: 260 });
+  wipe(t, tye - .4, t10 - .4, 0, 0, W, 900, () => {
+    [['IN MATHS', '영', 'YEONG', P.tint, P.ink], ['IN PHONE NUMBERS', '공', 'GONG', P.yel, P.red]].forEach(([h, w, r, bg, c], k) => {
+      const a = tye + .2 + k * (enOf('yeong').dur * .5), x = 170 + k * 800, p = back(seg(t, a, a + .4)); if (p <= 0) return;
+      rect(x, 180, 700, 600 * p, bg);
+      if (p > .9) { text(h, x + 40, 240, { size: 30, weight: 800, track: 5, col: c }); text('0', x + 520, 520, { size: 260, weight: 800, align: 'center', col: P.blue }); text(r, x + 40, 720, { size: 50, weight: 800, track: 3, col: c }); }
+      sCell(t, w, x + 50, 300, 260, a + .3, 0); });
+  });
+  const l10 = LK('010ko');
+  wipe(t, t10 - .4, tf - .4, 0, 0, W, 900, () => {
+    rise('KOREAN MOBILES START WITH', 170, 150, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, t10, t10 + .4));
+    const k = l10 && t >= l10.t0 ? Math.min(2, Math.floor((t - l10.t0) / l10.dur * 3)) : null;
+    phraseCells(t, '공일공', 170, 260, 230, t10 + .3, { hl: k != null && t < l10.t0 + l10.dur + .2 ? [k, k] : null });
+    rise('GONG-IL-GONG', 170, 640, { size: 70, weight: 800, track: 2, col: P.red }, seg(t, t10 + .9, t10 + 1.3));
+    phone(t, 1250, 110, t10 + .2, '010', { lit: k != null && t < l10.t0 + l10.dur + .2 ? k : null });
+    if (l10) { const r = repWin(l10); countdown(t, 1000, 760, 60, r[0], r[1], 'YOUR TURN'); }
+  });
+  const ROWS = ['공일공에', '이삼사오에', '육칠팔구'], NUM = '010-2345-6789';
+  const whole = (a, b, l, lab, rep) => wipe(t, a, b, 0, 0, W, 900, () => {
+    rise(lab, 170, 140, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, a + .4, a + .8));
+    // which syllable is heard (13 syllables, the dash 에 included), spread over the clip
+    const k = l && t >= l.t0 && t < l.t0 + l.dur + .1 ? Math.min(12, Math.floor((t - l.t0) / l.dur * 13)) : -1;
+    let base = 0; ROWS.forEach((w, r) => { const n = [...w].length, hl = k >= base && k < base + n ? [k - base, k - base] : null;
+      phraseCells(t, w, 170, 190 + r * 200, 150, a + .5 + r * .3, { hl, step: .06, mark: w.endsWith('에') ? { [n - 1]: P.blue } : null }); base += n; });
+    const map = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], ch = k < 0 ? null : map[k];
+    phone(t, 1300, 110, a + .4, NUM, { lit: ch, key: ch != null && NUM[ch] !== '-' ? NUM[ch] : null });
+    rise('에 = THE DASH', 1000, 830, { size: 34, weight: 800, track: 3, col: P.blue, fam: MIX }, seg(t, a + 1.2, a + 1.6));
+    if (l) speaker(t, 1180, 190, l.t0, l.t0 + l.dur);
+    if (rep) countdown(t, 1000, 700, 56, rep[0], rep[1], 'YOUR TURN');
+  });
+  whole(tf - .4, tag - .4, LK('fullko'), 'A WHOLE NUMBER', null);
+  const l2 = LK('fullko2'); whole(tag - .4, ty - .4, l2, 'SAY IT WITH ME', repWin(l2));
+  wipe(t, ty - .4, s.t1 - .3, 0, 0, W, 900, () => {
+    const le = enOf('yours');
+    rise('YOUR TURN', 170, 330, { size: 170, weight: 800, track: -3, col: P.red }, seg(t, ty, ty + .5));
+    rise('SAY YOUR OWN PHONE NUMBER IN KOREAN', 176, 440, { size: 44, weight: 300, track: 5 }, seg(t, ty + .4, ty + .9));
+    rkr('공일공에 …', 176, 600, 80, seg(t, ty + .8, ty + 1.2), 0, P.blue);
+    phone(t, 1300, 110, ty + .3, '010-____-____');
+    countdown(t, 1000, 700, 70, le.t0 + le.dur + .1, s.t1 - .5, 'SAY IT');
   });
 }
 
 // =====================================================================================
-// SCENE 6 · PRACTICE: Sarah meets Minjun (seven chat lines), then seven tasks: say it first, then listen
+// SCENE 7 · PRACTICE: shopping at the market (dialogue), then seven tasks: say it first, then listen
 // =====================================================================================
-const DIA = [['min', '처음 뵙겠습니다', 'cheoeum boepgetseumnida', 'How do you do?'], ['sara', '저는 사라입니다', 'jeoneun sara-imnida', "I'm Sarah."],
-  ['min', '저는 민준입니다', 'jeoneun minjun-imnida', "I'm Minjun."], ['min', '어느 나라 사람이에요?', 'eoneu nara saramieyo?', 'Where are you from?'],
-  ['sara', '캐나다 사람입니다', 'kaenada saram-imnida', "I'm Canadian."], ['min', '만나서 반갑습니다', 'mannaseo bangapseumnida', 'Nice to meet you.'],
-  ['sara', '잘 부탁드립니다', 'jal butakdeurimnida', 'Please treat me well.']];
-const SIT = [['Say: nice to meet you.', '만나서 반갑습니다', 'mannaseo bangapseumnida'], ["Say: I'm a student.", '저는 학생입니다', 'jeoneun haksaeng-imnida'],
-  ["Ask: what's your name?", '이름이 뭐예요?', 'ireumi mwoyeyo?'], ["Say: I'm Korean.", '저는 한국 사람입니다', 'jeoneun hanguk saram-imnida'],
-  ['Say: my name is Sarah.', '제 이름은 사라입니다', 'je ireumeun sara-imnida'], ["Say: I'm an office worker.", '저는 회사원입니다', 'jeoneun hoesawon-imnida'],
-  ['End your introduction politely.', '잘 부탁드립니다', 'jal butakdeurimnida']];
-function scene6(t) {
-  const s = SC(6), td = T0('dia'), tr = T0('rules');
-  const d0 = LK(['dia', 0]).t0 - .7;
+const DIA = [['you', '이거 얼마예요?', 'igeo eolmayeyo?', 'How much is this?'], ['sel', '만 오천 원이에요', 'man ocheon won-ieyo', "It's 15,000 won."],
+  ['you', '이거는요?', 'igeoneunyo?', 'And this one?'], ['sel', '오천 원이에요', 'ocheon won-ieyo', "It's 5,000 won."],
+  ['you', '이거 주세요', 'igeo juseyo', 'This one, please.'], ['sel', '감사합니다', 'gamsahamnida', 'Thank you.']];
+const SIT = [['Say: seven.', '칠', 'chil'], ['Say: eleven.', '십일', 'sibil'], ['Say: forty-seven.', '사십칠', 'sasipchil'],
+  ['Say: one hundred.', '백', 'baek'], ['Say: twenty thousand.', '이만', 'iman'],
+  ['Ask: how much is this?', '이거 얼마예요?', 'igeo eolmayeyo?'], ['Read the start of a phone number: 010.', '공일공', 'gong-il-gong']];
+function scene7(t) {
+  const s = SC(7), td = T0('dia'), tdd = T0('diadone'), tr = T0('rules');
+  const d0 = LK('dia', 0).t0 - .7;
   wipe(t, td - .4, d0, 0, 0, W, 900, () => {
-    party(t, td - .2);
-    person(620, 820, 160, P.red, { face: 1 }); person(1150, 820, 160, P.blue, { face: -1 });
-    nameTag(620, 610, 'SARAH', seg(t, td + .2, td + .6)); nameTag(1150, 610, 'MINJUN', seg(t, td + .4, td + .8));
-    rise(`${DIA.length} LINES`, 760, 300, { size: 110, weight: 800, track: -2, col: P.red }, seg(t, td + .3, td + .8));
-    rise('A WHOLE INTRODUCTION', 766, 370, { size: 34, weight: 700, track: 6 }, seg(t, td + .5, td + 1.0));
+    market(t, td - .2, {});
+    rise('SHOPPING!', 170, 300, { size: 130, weight: 800, track: -2, col: P.red }, seg(t, td + .3, td + .8));
+    rise('LISTEN AND FOLLOW', 176, 370, { size: 34, weight: 700, track: 6 }, seg(t, td + .5, td + 1.0));
   });
   wipe(t, d0, tr - .4, 0, 0, W, 900, () => {
-    rise('SARAH MEETS MINJUN', 170, 140, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, d0 + .4, d0 + .8));
-    rise('LISTEN AND FOLLOW', 170 + measure('SARAH MEETS MINJUN', 30, 800, SANS, 6) + 30, 140, { size: 30, weight: 500, track: 6 }, seg(t, d0 + .6, d0 + 1.0));
-    let cur = -1; DIA.forEach((_, i) => { if (t >= LK(['dia', i]).t0 - .3) cur = i; });
-    const first = Math.max(0, cur - 3), sc = cur > 3 ? eio(seg(t, LK(['dia', cur]).t0 - .3, LK(['dia', cur]).t0)) : 1;
+    rise('AT THE MARKET', 170, 140, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, d0 + .4, d0 + .8));
+    let cur = -1; DIA.forEach((_, i) => { if (t >= LK('dia', i).t0 - .3) cur = i; });
+    const first = Math.max(0, cur - 3), sc = cur > 3 ? eio(seg(t, LK('dia', cur).t0 - .3, LK('dia', cur).t0)) : 1;
     g.save(); g.beginPath(); g.rect(0, 175, W, 715); g.clip();
     DIA.forEach(([who, w, rom, note], i) => {
       if (i > cur || i < first - 1) return;
-      const l = LK(['dia', i]), slot = i - first, y = 200 + slot * 170 + (cur > 3 ? (1 - sc) * 170 : 0), sa = who === 'sara';
-      const bw = 820, x = sa ? 170 : 1750 - bw, p = back(seg(t, l.t0 - .3, l.t0), 1.3); if (p <= 0) return;
-      rect(x, y, bw * p, 140, sa ? P.yel : P.tint);
-      if (p > .8) { kr(w, x + 30, y + 78, 56, sa ? P.red : P.blue); text(rom.toUpperCase(), x + 32, y + 120, { size: 24, weight: 800, track: 2, col: P.ink });
+      const l = LK('dia', i), slot = i - first, y = 200 + slot * 170 + (cur > 3 ? (1 - sc) * 170 : 0), me = who === 'you';
+      const bw = 820, x = me ? 170 : 1750 - bw, p = back(seg(t, l.t0 - .3, l.t0), 1.3); if (p <= 0) return;
+      rect(x, y, bw * p, 140, me ? P.tint : P.yel);
+      if (p > .8) { kr(w, x + 30, y + 78, 56, me ? P.blue : P.red); text(rom.toUpperCase(), x + 32, y + 120, { size: 24, weight: 800, track: 2, col: P.ink });
         text(note.toUpperCase(), x + bw - 24, y + 120, { size: 22, weight: 700, track: 2, col: P.grey, align: 'right' });
-        text(sa ? 'SARAH' : 'MINJUN', sa ? x + bw + 20 : x - 20, y + 80, { size: 22, weight: 800, track: 3, col: sa ? P.red : P.blue, align: sa ? 'left' : 'right' }); }
-      if (i === cur) speaker(t, x + bw - 60, y + 50, l.t0, l.t0 + l.dur, sa ? P.red : P.blue);
+        text(me ? 'YOU' : 'SELLER', me ? x + bw + 20 : x - 20, y + 80, { size: 22, weight: 800, track: 3, col: me ? P.blue : P.red, align: me ? 'left' : 'right' }); }
+      if (i === cur) speaker(t, x + bw - 60, y + 50, l.t0, l.t0 + l.dur, me ? P.blue : P.red);
     });
     g.restore();
+    const dp = back(seg(t, tdd + .3, tdd + .7)); if (dp > 0) { rect(1180, 90, 560 * dp, 80, P.red); if (dp > .9) { wonSign(1240, 152, 56, P.paper); text('5,000 · SOLD!', 1290, 150, { size: 44, weight: 800, col: P.paper }); } }
   });
-  const s0 = LK(['sit', 0]).t0 - .4;
+  const s0 = LK('sit', 0).t0 - .4;
   wipe(t, tr - .4, s0, 0, 0, W, 900, () => {
     rise('YOUR TURN', 170, 300, { size: 150, weight: 800, track: -3, col: P.red }, seg(t, tr, tr + .5));
     [['1', 'READ THE TASK'], ['2', 'SAY IT OUT LOUD'], ['3', 'LISTEN AND CHECK']].forEach(([n, m], k) => {
@@ -506,7 +618,7 @@ function scene6(t) {
       rise(m, 300, y, { size: 52, weight: 700, track: 3 }, seg(t, aa + .1, aa + .5)); });
   });
   SIT.forEach(([sit, w, rom], i) => {
-    const le = LK(['sit', i]), lk = LK(['sitko', i]), a = le.t0 - .4, b = i < SIT.length - 1 ? LK(['sit', i + 1]).t0 - .4 : T0('done') - .4;
+    const le = LK('sit', i), lk = LK('sitko', i), a = le.t0 - .4, b = i < SIT.length - 1 ? LK('sit', i + 1).t0 - .4 : T0('done') - .4;
     wipe(t, a, b, 0, 0, W, 900, () => {
       rise(`TASK ${i + 1} / ${SIT.length}`, 170, 160, { size: 30, weight: 800, track: 6, col: P.red }, seg(t, a + .1, a + .5));
       rise('SAY IT FIRST → THEN LISTEN', 1750, 160, { size: 26, weight: 700, track: 4, align: 'right' }, seg(t, a + .2, a + .6));
@@ -514,43 +626,43 @@ function scene6(t) {
       ls.forEach((ln, k) => rise(ln, 170, 300 + k * 90, { size: 76, weight: 800, track: -1 }, seg(t, a + .2 + k * .1, a + .6 + k * .1)));
       countdown(t, 1640, 560, 80, le.t0 + le.dur + .1, lk.t0 - .1, 'SAY IT');
       const rp = seg(t, lk.t0 - .1, lk.t0 + .25);
-      if (rp > 0) { const yy = 420 + ls.length * 90, S2 = phraseW(w, 120) > 1300 ? 100 : 120; rect(160, yy, (phraseW(w, S2) + 40) * eo(rp), S2 + 40, P.yel);
-        phraseCells(t, w, 180, yy + 20, S2, lk.t0 - .1, { step: .05 }); rise(rom.toUpperCase(), 180, yy + S2 + 110, { size: 50, weight: 800, track: 2, col: P.red }, seg(t, lk.t0 + .1, lk.t0 + .5)); }
+      if (rp > 0) { const yy = 420 + ls.length * 90, S2 = 120; rect(160, yy, (phraseW(w, S2) + 40) * eo(rp), S2 + 40, P.yel);
+        phraseCells(t, w, 180, yy + 20, S2, lk.t0 - .1, { instant: true }); rise(rom.toUpperCase(), 180, yy + S2 + 110, { size: 50, weight: 800, track: 2, col: P.red }, seg(t, lk.t0 + .1, lk.t0 + .5)); }
       speaker(t, 1640, 300, lk.t0, lk.t0 + lk.dur);
       for (let k = 0; k < SIT.length; k++) rect(170 + k * 34, 860, 22, 22, k < i ? P.ink : k === i ? P.red : P.tint);
     });
   });
   const tdn = T0('done');
-  wipe(t, tdn - .4, s.t1 - .3, 0, 0, W, 900, () => { rise('GREAT!', 170, 460, { size: 220, weight: 800, col: P.red }, seg(t, tdn, tdn + .5)); rise('NOW TRY YOUR OWN INTRODUCTION', 180, 560, { size: 44, weight: 300, track: 6 }, seg(t, tdn + .4, tdn + .9)); });
+  wipe(t, tdn - .4, s.t1 - .3, 0, 0, W, 900, () => { rise('GREAT!', 170, 460, { size: 220, weight: 800, col: P.red }, seg(t, tdn, tdn + .5)); rise('TODAY: COUNT EVERYTHING YOU SEE IN KOREAN', 180, 560, { size: 44, weight: 300, track: 5 }, seg(t, tdn + .4, tdn + .9)); });
 }
 
 // =====================================================================================
-// SCENE 7 · mini quiz
+// SCENE 8 · mini quiz
 // =====================================================================================
-const QUIZ = [{ q: 'What does 저 mean?', txt: ['I', 'YOU', 'NAME'], ans: 0 }, { q: 'How do Koreans say it?', show: '입니다', txt: ['IP-NIDA', 'IN-NIDA', 'IM-NIDA'], ans: 2 },
-  { q: "You're a teacher. You say…", words: ['저는 선생님입니다', '저는 교사입니다', '저는 학생입니다'], ans: 1 }, { q: 'What is she asking?', txt: ['YOUR NAME', 'YOUR JOB', 'YOUR COUNTRY'], ans: 2 }];
-function scene7(t) {
-  const s = SC(7);
-  const q0 = LK(['ask', 0]).t0 - .9, qi = s.t0 + 3.5;
+const QUIZ = [{ q: 'What number is it?', show: '팔', txt: ['6', '8', '9'], ans: 1 }, { q: 'How do you say 10,000?', words: ['천', '만', '백'], ans: 1 },
+  { q: 'Listen. What is the price?', txt: ['300 WON', '3,000 WON', '30,000 WON'], ans: 1 }, { q: 'Zero in a phone number is…', words: ['영', '공', '일'], ans: 1 }];
+function scene8(t) {
+  const s = SC(8);
+  const q0 = LK('ask', 0).t0 - .9, qi = s.t0 + 3.5;
   wipe(t, qi, q0, 0, 0, W, 900, () => {
     rise('4 QUESTIONS', 170, 430, { size: 150, weight: 800, track: -3 }, seg(t, qi + .1, qi + .6));
     for (let k = 0; k < 4; k++) { const p = back(seg(t, qi + .5 + k * .15, qi + .9 + k * .15)); if (p > 0) disc(220 + k * 110, 560, 36 * p, P.tint); }
     rise('PAUSE THE VIDEO IF YOU NEED MORE TIME', 176, 700, { size: 36, weight: 500, track: 5, col: P.blue }, seg(t, qi + .9, qi + 1.4));
   });
   for (let q = 0; q < 4; q++) {
-    const la = LK(['ask', q]), lp = LK(['play', q]), ln = enOf(['ans', q]), a = la.t0 - .9, b = q < 3 ? LK(['ask', q + 1]).t0 - .9 : s.t1 - .4, Q7 = QUIZ[q];
+    const la = LK('ask', q), lp = LK('play', q), ln = enOf(['ans', q]), a = la.t0 - .9, b = q < 3 ? LK('ask', q + 1).t0 - .9 : s.t1 - .4, Q8 = QUIZ[q];
     wipe(t, a, b, 0, 0, W, 900, () => {
       rise(`QUESTION ${q + 1} / 4`, 200, 170, { size: 28, weight: 700, track: 6, col: P.red }, seg(t, a + .2, a + .6));
-      rise(Q7.q, 196, 270, { size: 72, weight: 800, track: -1, fam: MIX }, seg(t, a + .4, a + .9));
+      rise(Q8.q, 196, 270, { size: 72, weight: 800, track: -1, fam: MIX }, seg(t, a + .4, a + .9));
       if (lp) speaker(t, 1450, 230, lp.t0, lp.t0 + lp.dur);
-      if (Q7.show) { const p = back(seg(t, a + .5, a + .9)); if (p > 0) { rect(1230, 165, 470 * p, 150, P.yel); if (p > .9) kr(Q7.show, 1465, 275, 90, P.ink, 'center'); } }
+      if (Q8.show) { const p = back(seg(t, a + .5, a + .9)); if (p > 0) { rect(1230, 140, 470 * p, 170, P.yel); if (p > .9) kr(Q8.show, 1465, 265, 110, P.ink, 'center'); } }
       const rv = seg(t, ln.t0, ln.t0 + .35);
-      [0, 1, 2].forEach(k => { const BW = 470, BH = 220, x = 200 + k * (BW + 40), y = 340, ok = k === Q7.ans, ap = seg(t, a + .7 + k * .15, a + 1.1 + k * .15); if (ap <= 0) return;
+      [0, 1, 2].forEach(k => { const BW = 470, BH = 220, x = 200 + k * (BW + 40), y = 340, ok = k === Q8.ans, ap = seg(t, a + .7 + k * .15, a + 1.1 + k * .15); if (ap <= 0) return;
         if (ok && rv > 0) rect(x - 16, y - 16, BW + 32, (BH + 32) * eo(rv), P.yel);
         rect(x, y, BW, BH, P.paper); line([[x, y], [x + BW, y], [x + BW, y + BH], [x, y + BH], [x, y]], P.grey, 3);
         const dim = rv > .5 && !ok;
-        if (Q7.txt) { font(40, 800, SANS, 0); const ls = wrap(Q7.txt[k], BW - 60); ls.forEach((ln2, j) => text(ln2, x + BW / 2, y + BH / 2 + 14 + (j - (ls.length - 1) / 2) * 50, { size: 40, weight: 800, align: 'center', col: dim ? P.tint : P.ink })); }
-        else text(Q7.words[k], x + BW / 2, y + BH / 2 + 4, { size: Math.min(58, 400 / [...Q7.words[k]].length), weight: 700, fam: KR, align: 'center', base: 'middle', col: dim ? P.tint : P.ink });
+        if (Q8.txt) text(Q8.txt[k], x + BW / 2, y + BH / 2 + 4, { size: Q8.txt[k].length > 3 ? 54 : 110, weight: 800, align: 'center', base: 'middle', col: dim ? P.tint : P.ink });
+        else text(Q8.words[k], x + BW / 2, y + BH / 2 + 4, { size: 110, weight: 700, fam: KR, align: 'center', base: 'middle', col: dim ? P.tint : P.ink });
         rise('ABC'[k], x + BW / 2, y + BH + 70, { size: 44, weight: 800, align: 'center', col: dim ? P.grey : P.ink }, ap);
         if (ok && rv > 0) check(x + BW - 30, y + BH - 30, 80, P.red, seg(t, ln.t0 + .2, ln.t0 + .7));
       });
@@ -562,26 +674,26 @@ function scene7(t) {
 }
 
 // =====================================================================================
-// SCENE 8 · ending, and the end screen
+// SCENE 9 · ending, and the end screen
 // =====================================================================================
-function scene8(t) {
-  const s = SC(8), tn = T0('next'), a = s.t0 + 2.6, t2 = T0('sum2');
+function scene9(t) {
+  const s = SC(9), tn = T0('next'), a = s.t0 + 2.6, t2 = T0('sum2');
   wipe(t, a, tn - .4, 0, 0, W, 900, () => {
     rise('TODAY', 170, 170, { size: 30, weight: 800, track: 8, col: P.red }, seg(t, a + .1, a + .5));
-    [['만나서 반갑습니다', 'NICE TO MEET YOU', P.red], ['저는 … 입니다', 'I AM …', P.yel], ['제 이름은 …', 'MY NAME IS …', P.blue], ['미국 사람', 'COUNTRY + 사람 = AMERICAN', P.ink], ['학생 · 의사 · 교사', 'STUDENT · DOCTOR · TEACHER', P.ink], ['잘 부탁드립니다', 'PLEASE TREAT ME WELL', P.red]].forEach(([w, m, c], k) => {
+    [['일 이 삼 … 십', '1 – 10', P.red], ['십일 · 이십오 · 구십구', '11 – 99', P.yel], ['백 · 천 · 만', '100 · 1,000 · 10,000', P.blue], ['얼마예요?', 'HOW MUCH IS IT?', P.ink], ['… 원이에요', "IT'S … WON", P.ink], ['공일공', 'PHONE NUMBERS · 공 = 0', P.red]].forEach(([w, m, c], k) => {
       const aa = a + .3 + k * .45, x = 170 + (k % 2) * 820, y = 300 + ((k / 2) | 0) * 160, sq = back(seg(t, aa, aa + .4));
       if (sq > 0) rect(x, y - 56, 56 * sq, 56 * sq, c);
       rkr(w, x + 86, y, 56, seg(t, aa + .1, aa + .5)); rise(m, x + 90, y + 46, { size: 24, weight: 800, track: 3, col: P.blue, fam: MIX }, seg(t, aa + .3, aa + .7)); });
-    const p = back(seg(t, t2 + 1.4, t2 + 1.8)); if (p > 0) { rect(990, 730, 760 * p, 120, P.yel); if (p > .9) { kr('저는 민준입니다.', 1020, 778, 36, P.blue); kr('→ 만나서 반갑습니다!', 1020, 830, 40, P.red); } }
+    const p = back(seg(t, t2 + .2, t2 + .6)); if (p > 0) { rect(990, 730, 760 * p, 120, P.yel); if (p > .9) { kr('만 오천 원이에요', 1020, 778, 36, P.blue); text('= 15,000 WON', 1020, 830, { size: 40, weight: 800, col: P.red }); } }
   });
   wipe(t, tn - .4, END - .4, 0, 0, W, 900, () => {
-    rise('NEXT · LESSON 10', 160, 220, { size: 32, weight: 700, track: 6, col: P.red }, seg(t, tn, tn + .5));
-    rise('NUMBERS', 152, 360, { size: 150, weight: 800, track: -3 }, seg(t, tn + .2, tn + .8));
-    rise('SINO-KOREAN NUMBERS · PRICES · PHONE NUMBERS', 160, 430, { size: 34, weight: 300, track: 5 }, seg(t, tn + .6, tn + 1.1));
-    const le = enOf('next'), b = le.t0 + le.dur * .3;
-    [['일', '1'], ['이', '2'], ['삼', '3']].forEach(([w, n], k) => { const aa = b + k * .5, x = 160 + k * 220;
-      const p = back(seg(t, aa, aa + .4)); if (p > 0) rect(x, 500, 180 * p, 180, P.tint);
-      rkr(w, x + 90, 630, 110, seg(t, aa + .1, aa + .5), 0, P.ink, 'center'); rise(n, x + 90, 740, { size: 44, weight: 800, align: 'center', col: P.blue }, seg(t, aa + .3, aa + .7)); });
+    rise('NEXT · LESSON 11', 160, 220, { size: 32, weight: 700, track: 6, col: P.red }, seg(t, tn, tn + .5));
+    rise('NATIVE NUMBERS', 152, 360, { size: 150, weight: 800, track: -3 }, seg(t, tn + .2, tn + .8));
+    rise('COUNTING THINGS · SAYING YOUR AGE', 160, 430, { size: 34, weight: 300, track: 5 }, seg(t, tn + .6, tn + 1.1));
+    const le = enOf('next'), b = le.t0 + le.dur * .45;
+    [['하나', '1'], ['둘', '2'], ['셋', '3']].forEach(([w, n], k) => { const aa = b + k * .5, x = 160 + k * 260;
+      const p = back(seg(t, aa, aa + .4)); if (p > 0) rect(x, 500, 220 * p, 180, P.tint);
+      rkr(w, x + 110, 630, 96, seg(t, aa + .1, aa + .5), 0, P.ink, 'center'); rise(n, x + 110, 740, { size: 44, weight: 800, align: 'center', col: P.blue }, seg(t, aa + .3, aa + .7)); });
     const tb = T0('bye'), bp = back(seg(t, tb + .5, tb + 1));
     if (bp > 0) { rect(1380, 640, 380 * bp, 110, P.red); if (bp > .9) text('SUBSCRIBE', 1570, 698, { size: 46, weight: 800, track: 4, col: P.light, align: 'center', base: 'middle' }); }
   });
@@ -589,11 +701,11 @@ function scene8(t) {
 function endScreen(t) {
   const a = END;
   cline(140, 300, 1780, 300, t, a, 1e9, P.grey); cline(140, 860, 1780, 860, t, a + .1, 1e9, P.grey);
-  ['반', '가', '워', '요'].forEach((c, i) => syl3(c, 150 + i * 160, 150, 120, t, a + .2 + i * .1, { tb: a + .8 + i * .1 }));
+  ['감', '사', '합', '니', '다'].forEach((c, i) => syl3(c, 150 + i * 160, 150, 120, t, a + .2 + i * .1, { tb: a + .8 + i * .1 }));
   rise('THANK YOU FOR LEARNING WITH US!', 152, 450, { size: 88, weight: 800, track: -2 }, seg(t, a + .6, a + 1.2));
   rise('SUBSCRIBE FOR MORE KOREAN LESSONS!', 156, 560, { size: 56, weight: 300, track: 6, col: P.blue }, seg(t, a + 1.0, a + 1.6));
-  const bp = back(seg(t, a + 1.4, a + 1.9)); if (bp > 0) rect(160, 640, (measure('NEXT: LESSON 10 – NUMBERS', 50, 800, SANS, 1) + 60) * bp, 120, P.yel);
-  rise('NEXT: LESSON 10 – NUMBERS', 190, 720, { size: 50, weight: 800, track: 1 }, seg(t, a + 1.8, a + 2.3));
+  const bp = back(seg(t, a + 1.4, a + 1.9)); if (bp > 0) rect(160, 640, (measure('NEXT: LESSON 11 – NATIVE NUMBERS', 50, 800, SANS, 1) + 60) * bp, 120, P.yel);
+  rise('NEXT: LESSON 11 – NATIVE NUMBERS', 190, 720, { size: 50, weight: 800, track: 1 }, seg(t, a + 1.8, a + 2.3));
   disc(1700, lerp(560, 700, back(seg(t, a + 1.6, a + 2.1), 1.2)), 60 * clamp(seg(t, a + 1.6, a + 1.8) * 3), P.red);
-  rise('LEARN KOREAN FROM ZERO · 잘 부탁드립니다', 160, 940, { size: 30, weight: 700, fam: KR, track: 4 }, seg(t, a + 2.4, a + 2.9));
+  rise('LEARN KOREAN FROM ZERO · 하나 둘 셋', 160, 940, { size: 30, weight: 700, fam: KR, track: 4 }, seg(t, a + 2.4, a + 2.9));
 }

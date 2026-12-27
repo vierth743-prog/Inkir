@@ -1,0 +1,16 @@
+Angkor — credits for third-party material
+
+Style and engine: Lemo-Opuscar "Shadow Puppetry" style (github.com/lemomo-ai/lemo-opuscar, styles/shadow-puppet); film.js imports the
+style demo's WebGL screen compositor (gl.js) and hide-carving tools (carve.js) from the library. tools/video_png.mjs and tools/mux.sh are
+copies of the library's render tools.
+
+Voice-over: ElevenLabs text-to-speech (eleven_multilingual_v2), voice ID CwhRBWXzGAHq8TQ4Fs17 (the user's chosen voice; use is subject to
+the user's ElevenLabs plan and terms).
+
+Script: written for the channel (length checked with vidIQ's script tools; topic from vidIQ outliers).
+
+Music: original score (music/score.py), performed with CC0 samples from the Lemo-Opuscar sampler library (see music/CREDITS.txt).
+Sound effects: synthesised in mix.py.
+
+Fonts: Cormorant Garamond (Christian Thalmann), SIL Open Font License 1.1 (fonts/OFL-cormorant.txt).
+Facts: see FACTS.md. Puppets are illustrative.

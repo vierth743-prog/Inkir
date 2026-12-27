@@ -1,0 +1,475 @@
+1
+00:00:01,000 --> 00:00:07,860
+You're at a market in Seoul. You point at a warm scarf and ask: eolmayeyo? How much is it?
+
+2
+00:00:07,860 --> 00:00:09,100
+얼마예요? – eolmayeyo? (how much is it?)
+
+3
+00:00:09,100 --> 00:00:10,920
+And the seller answers.
+
+4
+00:00:10,920 --> 00:00:12,757
+만 오천 원이에요. – man ocheon won-ieyo.
+
+5
+00:00:12,857 --> 00:00:16,877
+So, how much do you pay? By the end of this lesson, you'll know.
+
+6
+00:00:17,177 --> 00:00:23,637
+Welcome back to our Korean course! Last time you introduced yourself. Today: numbers.
+
+7
+00:00:23,737 --> 00:00:31,177
+Korean has two sets of numbers. Today you learn the first set, the Sino-Korean numbers, which came from Chinese.
+
+8
+00:00:31,177 --> 00:00:35,957
+You use them for prices, phone numbers and dates.
+
+9
+00:00:36,157 --> 00:00:37,957
+Let's start!
+
+10
+00:00:43,367 --> 00:00:47,627
+Here are one to ten. Listen and repeat after each number.
+
+11
+00:00:47,727 --> 00:00:49,527
+일 – il (1)
+
+12
+00:00:50,187 --> 00:00:51,987
+이 – i (2)
+
+13
+00:00:52,627 --> 00:00:54,427
+삼 – sam (3)
+
+14
+00:00:55,177 --> 00:00:56,977
+사 – sa (4)
+
+15
+00:00:57,597 --> 00:00:59,397
+오 – o (5)
+
+16
+00:00:59,977 --> 00:01:01,777
+육 – yuk (6)
+
+17
+00:01:02,547 --> 00:01:04,347
+칠 – chil (7)
+
+18
+00:01:05,037 --> 00:01:06,837
+팔 – pal (8)
+
+19
+00:01:07,567 --> 00:01:09,367
+구 – gu (9)
+
+20
+00:01:10,057 --> 00:01:11,857
+십 – sip (10)
+
+21
+00:01:12,477 --> 00:01:19,497
+Careful with one and two. Il ends with an l sound. I is just the vowel.
+
+22
+00:01:19,497 --> 00:01:21,297
+일, 이 – il, i (1, 2)
+
+23
+00:01:23,287 --> 00:01:33,467
+And four, sa, sounds just like the Sino-Korean word for death. That's why many Korean lifts show F instead of four!
+
+24
+00:01:33,767 --> 00:01:36,647
+Now all ten in a row. Say them with me.
+
+25
+00:01:36,647 --> 00:01:45,237
+일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 – il, i, sam, sa, o, yuk, chil, pal, gu, sip
+
+26
+00:01:45,537 --> 00:01:49,537
+Your turn. Count from one to ten on your own!
+
+27
+00:02:00,337 --> 00:02:05,637
+Here's the good news: bigger numbers are just building blocks.
+
+28
+00:02:05,637 --> 00:02:10,077
+Eleven is ten plus one: sip, il. Sibil.
+
+29
+00:02:10,077 --> 00:02:17,737
+Hear it? The ㅂ slides into the empty seat, just like in Lesson Seven. Si-bil.
+
+30
+00:02:17,737 --> 00:02:19,537
+십일 [시빌] – sibil (11)
+
+31
+00:02:20,887 --> 00:02:25,987
+Twenty is two tens: i, sip. Isip.
+
+32
+00:02:25,987 --> 00:02:27,107
+이십 – isip (20)
+
+33
+00:02:27,107 --> 00:02:32,007
+And twenty-five is two tens and a five: isibo.
+
+34
+00:02:32,007 --> 00:02:33,807
+이십오 [이시보] – isibo (25)
+
+35
+00:02:35,207 --> 00:02:41,227
+One rule: ten alone is just sip. Never il-sip.
+
+36
+00:02:41,327 --> 00:02:43,137
+Listen and repeat.
+
+37
+00:02:43,137 --> 00:02:44,937
+삼십 – samsip (30)
+
+38
+00:02:46,337 --> 00:02:48,137
+사십칠 – sasipchil (47)
+
+39
+00:02:49,687 --> 00:02:51,487
+육십 – yuksip (60)
+
+40
+00:02:52,797 --> 00:02:54,597
+구십구 – gusipgu (99)
+
+41
+00:02:56,107 --> 00:03:00,517
+Now you. How do you say thirty-three? Say it first, then listen.
+
+42
+00:03:03,817 --> 00:03:05,617
+삼십삼 – samsipsam (33)
+
+43
+00:03:10,497 --> 00:03:13,967
+Now the big ones. One hundred is baek.
+
+44
+00:03:13,967 --> 00:03:15,137
+백 – baek (100)
+
+45
+00:03:15,137 --> 00:03:17,597
+One thousand is cheon.
+
+46
+00:03:17,597 --> 00:03:19,227
+천 – cheon (1,000)
+
+47
+00:03:19,227 --> 00:03:22,967
+And ten thousand has its own word: man.
+
+48
+00:03:22,967 --> 00:03:24,227
+만 – man (10,000)
+
+49
+00:03:24,227 --> 00:03:31,987
+This is the big surprise. English counts big numbers in thousands. Korean counts them in ten-thousands.
+
+50
+00:03:31,987 --> 00:03:37,087
+So fifty thousand is not fifty cheon. It's five man: oman.
+
+51
+00:03:37,087 --> 00:03:38,887
+오만 – oman (50,000)
+
+52
+00:03:40,227 --> 00:03:47,547
+And just like ten, there's no il in front. A hundred is just baek. A thousand is just cheon.
+
+53
+00:03:47,647 --> 00:03:49,547
+Listen and repeat.
+
+54
+00:03:49,547 --> 00:03:51,347
+이백 – ibaek (200)
+
+55
+00:03:52,527 --> 00:03:54,327
+삼천 – samcheon (3,000)
+
+56
+00:03:55,897 --> 00:03:57,697
+이만 – iman (20,000)
+
+57
+00:03:58,977 --> 00:04:00,777
+만 오천 – man ocheon (15,000)
+
+58
+00:04:07,137 --> 00:04:11,917
+Korean money is the won. Just say the number, then won.
+
+59
+00:04:11,917 --> 00:04:13,047
+원 – won (Korean money)
+
+60
+00:04:13,047 --> 00:04:20,107
+Here are the notes you'll use: cheon won, ocheon won, man won and oman won.
+
+61
+00:04:20,207 --> 00:04:28,907
+Listen to man won. The ㄴ slides across into won: ma-nwon.
+
+62
+00:04:28,907 --> 00:04:30,707
+만 원 [마눤] – man won (10,000 won)
+
+63
+00:04:32,167 --> 00:04:38,777
+To ask the price, point and say: igeo eolmayeyo? How much is this?
+
+64
+00:04:38,777 --> 00:04:40,577
+이거 얼마예요? – igeo eolmayeyo? (how much is this?)
+
+65
+00:04:42,357 --> 00:04:45,537
+The answer ends with ieyo. It is.
+
+66
+00:04:45,537 --> 00:04:47,337
+삼천 원이에요 – samcheon won-ieyo (it's 3,000 won)
+
+67
+00:04:49,237 --> 00:04:53,457
+Now back to the market. The seller said: man ocheon won-ieyo.
+
+68
+00:04:53,457 --> 00:05:00,477
+Man is ten thousand. Ocheon is five thousand. Fifteen thousand won!
+
+69
+00:05:00,477 --> 00:05:02,277
+만 오천 원이에요 – man ocheon won-ieyo (it's 15,000 won)
+
+70
+00:05:09,027 --> 00:05:14,387
+Phone numbers are read one digit at a time, with these same numbers.
+
+71
+00:05:14,387 --> 00:05:17,407
+Zero in a phone number is gong.
+
+72
+00:05:17,407 --> 00:05:18,796
+공 – gong (0 in phone numbers)
+
+73
+00:05:18,796 --> 00:05:24,156
+In maths, zero is yeong. But for phones, say gong.
+
+74
+00:05:24,256 --> 00:05:27,676
+Korean mobile numbers start with gong il gong.
+
+75
+00:05:27,676 --> 00:05:29,476
+공일공 – gong-il-gong (010)
+
+76
+00:05:30,996 --> 00:05:35,606
+Here's a whole number. Many Koreans say e for the dash.
+
+77
+00:05:35,606 --> 00:05:38,192
+공일공에 이삼사오에 육칠팔구 – gong-il-gong-e i-sam-sa-o-e yuk-chil-pal-gu
+
+78
+00:05:38,692 --> 00:05:41,522
+Once more. This time, say it along with me.
+
+79
+00:05:41,522 --> 00:05:44,108
+공일공에 이삼사오에 육칠팔구 – 010-2345-6789
+
+80
+00:05:47,708 --> 00:05:52,288
+Now you. Say your own phone number in Korean!
+
+81
+00:06:03,288 --> 00:06:08,418
+Let's go shopping! You're back at the market. Listen and follow.
+
+82
+00:06:09,318 --> 00:06:11,118
+YOU: 이거 얼마예요? – igeo eolmayeyo?
+
+83
+00:06:11,798 --> 00:06:13,598
+SELLER: 만 오천 원이에요 – man ocheon won-ieyo
+
+84
+00:06:14,448 --> 00:06:16,248
+YOU: 이거는요? – igeoneunyo?
+
+85
+00:06:16,778 --> 00:06:18,578
+SELLER: 오천 원이에요 – ocheon won-ieyo
+
+86
+00:06:19,439 --> 00:06:21,239
+YOU: 이거 주세요 – igeo juseyo
+
+87
+00:06:21,659 --> 00:06:23,289
+SELLER: 감사합니다 – gamsahamnida
+
+88
+00:06:23,289 --> 00:06:27,619
+Two prices, and you bought the cheaper one. Now you!
+
+89
+00:06:28,119 --> 00:06:32,139
+Your turn. Read the task, say it first, then listen and check.
+
+90
+00:06:33,039 --> 00:06:35,059
+Say: seven.
+
+91
+00:06:38,159 --> 00:06:39,949
+칠 – chil
+
+92
+00:06:39,949 --> 00:06:41,749
+Say: eleven.
+
+93
+00:06:44,829 --> 00:06:46,629
+십일 – sibil
+
+94
+00:06:46,779 --> 00:06:49,439
+Say: forty-seven.
+
+95
+00:06:52,539 --> 00:06:54,339
+사십칠 – sasipchil
+
+96
+00:06:54,689 --> 00:06:56,629
+Say: one hundred.
+
+97
+00:06:59,729 --> 00:07:01,499
+백 – baek
+
+98
+00:07:01,499 --> 00:07:03,759
+Say: twenty thousand.
+
+99
+00:07:06,859 --> 00:07:08,659
+이만 – iman
+
+100
+00:07:08,739 --> 00:07:11,079
+Ask: how much is this?
+
+101
+00:07:14,179 --> 00:07:15,979
+이거 얼마예요? – igeo eolmayeyo?
+
+102
+00:07:16,559 --> 00:07:20,499
+Read the start of a phone number: 010.
+
+103
+00:07:23,599 --> 00:07:25,319
+공일공 – gong-il-gong
+
+104
+00:07:25,319 --> 00:07:29,449
+Great! Today, try counting everything you see in Korean.
+
+105
+00:07:35,149 --> 00:07:37,219
+Let's test what you learned!
+
+106
+00:07:37,519 --> 00:07:40,879
+Question one: what number is pal?
+
+107
+00:07:45,379 --> 00:07:47,949
+Eight! Pal is eight.
+
+108
+00:07:48,749 --> 00:07:51,969
+Question two: how do you say ten thousand?
+
+109
+00:07:56,469 --> 00:08:00,499
+Man! Korean counts big numbers in ten-thousands.
+
+110
+00:08:00,499 --> 00:08:02,259
+만 – man (10,000)
+
+111
+00:08:02,259 --> 00:08:05,619
+Question three. Listen. What's the price?
+
+112
+00:08:05,619 --> 00:08:07,419
+?
+
+113
+00:08:11,219 --> 00:08:14,189
+Three thousand won! Samcheon won.
+
+114
+00:08:14,989 --> 00:08:18,969
+Last one. In a phone number, zero is...
+
+115
+00:08:23,469 --> 00:08:26,039
+Gong! Gong il gong.
+
+116
+00:08:30,639 --> 00:08:37,029
+Great job! Now you can count to ninety-nine, say big numbers, prices and phone numbers.
+
+117
+00:08:37,129 --> 00:08:43,789
+So next time a seller says man ocheon won-ieyo, you'll know: fifteen thousand won.
+
+118
+00:08:43,989 --> 00:08:53,019
+In our next lesson: the second set of numbers, native Korean! Hana, dul, set. For counting things and saying your age.
+
+119
+00:08:53,119 --> 00:08:59,669
+Don't forget to subscribe, like this video, and join us for Lesson Eleven. Gamsahamnida!

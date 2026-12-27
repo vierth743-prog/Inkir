@@ -1,0 +1,598 @@
+{
+ "lines": [
+  {
+   "id": "L01",
+   "t0": 0.7,
+   "dur": 3.22,
+   "sub": "From the ground, Angkor looks like a few temples in a jungle.",
+   "words": [
+    [
+     "from",
+     0.69
+    ],
+    [
+     "the",
+     0.969
+    ],
+    [
+     "ground",
+     1.096
+    ],
+    [
+     "angkor",
+     1.596
+    ],
+    [
+     "looks",
+     1.979
+    ],
+    [
+     "like",
+     2.223
+    ],
+    [
+     "a",
+     2.443
+    ],
+    [
+     "few",
+     2.571
+    ],
+    [
+     "temples",
+     2.815
+    ],
+    [
+     "in",
+     3.233
+    ],
+    [
+     "a",
+     3.36
+    ],
+    [
+     "jungle",
+     3.465
+    ]
+   ]
+  },
+  {
+   "id": "L02",
+   "t0": 4.34,
+   "dur": 2.97,
+   "sub": "From the air, it is a city the size of a modern capital.",
+   "words": [
+    [
+     "from",
+     4.31
+    ],
+    [
+     "the",
+     4.589
+    ],
+    [
+     "air",
+     4.751
+    ],
+    [
+     "it",
+     5.065
+    ],
+    [
+     "is",
+     5.181
+    ],
+    [
+     "a",
+     5.32
+    ],
+    [
+     "city",
+     5.401
+    ],
+    [
+     "the",
+     5.68
+    ],
+    [
+     "size",
+     5.796
+    ],
+    [
+     "of",
+     6.098
+    ],
+    [
+     "a",
+     6.202
+    ],
+    [
+     "modern",
+     6.307
+    ],
+    [
+     "capital",
+     6.713
+    ]
+   ]
+  },
+  {
+   "id": "L03",
+   "t0": 7.73,
+   "dur": 4.68,
+   "sub": "In 2012, archaeologists scanned Cambodia with lasers.",
+   "words": [
+    [
+     "in",
+     7.72
+    ],
+    [
+     "twenty",
+     7.975
+    ],
+    [
+     "twelve",
+     8.347
+    ],
+    [
+     "archaeologists",
+     8.939
+    ],
+    [
+     "scanned",
+     9.787
+    ],
+    [
+     "cambodia",
+     10.123
+    ],
+    [
+     "with",
+     10.773
+    ],
+    [
+     "lasers",
+     11.04
+    ]
+   ]
+  },
+  {
+   "id": "L04",
+   "t0": 12.83,
+   "dur": 6.084,
+   "sub": "Under the forest: streets, ponds and canals across about 1,000 square kilometres.",
+   "words": [
+    [
+     "under",
+     12.83
+    ],
+    [
+     "the",
+     13.12
+    ],
+    [
+     "forest",
+     13.26
+    ],
+    [
+     "streets",
+     14.014
+    ],
+    [
+     "ponds",
+     14.525
+    ],
+    [
+     "and",
+     14.966
+    ],
+    [
+     "canals",
+     15.094
+    ],
+    [
+     "across",
+     15.64
+    ],
+    [
+     "about",
+     16.011
+    ],
+    [
+     "a",
+     16.255
+    ],
+    [
+     "thousand",
+     16.371
+    ],
+    [
+     "square",
+     16.835
+    ],
+    [
+     "kilometres",
+     17.184
+    ]
+   ]
+  },
+  {
+   "id": "L05",
+   "t0": 19.334,
+   "dur": 4.68,
+   "sub": "This was the heart of the Khmer Empire, and its engine was water.",
+   "words": [
+    [
+     "this",
+     19.324
+    ],
+    [
+     "was",
+     19.614
+    ],
+    [
+     "the",
+     19.8
+    ],
+    [
+     "heart",
+     19.997
+    ],
+    [
+     "of",
+     20.288
+    ],
+    [
+     "the",
+     20.392
+    ],
+    [
+     "khmer",
+     20.531
+    ],
+    [
+     "empire",
+     20.903
+    ],
+    [
+     "and",
+     21.727
+    ],
+    [
+     "its",
+     21.925
+    ],
+    [
+     "engine",
+     22.099
+    ],
+    [
+     "was",
+     22.424
+    ],
+    [
+     "water",
+     22.656
+    ]
+   ]
+  },
+  {
+   "id": "L06",
+   "t0": 24.435,
+   "dur": 5.74,
+   "sub": "Giant reservoirs, like the 8-kilometre West Baray, stored monsoon rain for the rice fields.",
+   "words": [
+    [
+     "giant",
+     24.435
+    ],
+    [
+     "reservoirs",
+     24.853
+    ],
+    [
+     "like",
+     25.631
+    ],
+    [
+     "the",
+     25.84
+    ],
+    [
+     "eight-kilometre",
+     26.049
+    ],
+    [
+     "west",
+     26.78
+    ],
+    [
+     "baray",
+     27.07
+    ],
+    [
+     "stored",
+     27.941
+    ],
+    [
+     "monsoon",
+     28.348
+    ],
+    [
+     "rain",
+     28.893
+    ],
+    [
+     "for",
+     29.149
+    ],
+    [
+     "the",
+     29.276
+    ],
+    [
+     "rice",
+     29.404
+    ],
+    [
+     "fields",
+     29.683
+    ]
+   ]
+  },
+  {
+   "id": "L07",
+   "t0": 30.595,
+   "dur": 1.16,
+   "sub": "Then the climate turned.",
+   "words": [
+    [
+     "then",
+     30.535
+    ],
+    [
+     "the",
+     30.802
+    ],
+    [
+     "climate",
+     30.918
+    ],
+    [
+     "turned",
+     31.336
+    ]
+   ]
+  },
+  {
+   "id": "L08",
+   "t0": 32.175,
+   "dur": 6.29,
+   "sub": "Tree rings show decades of drought in the 14th and 15th centuries, broken by violent monsoons.",
+   "words": [
+    [
+     "tree",
+     32.165
+    ],
+    [
+     "rings",
+     32.525
+    ],
+    [
+     "show",
+     32.838
+    ],
+    [
+     "decades",
+     33.198
+    ],
+    [
+     "of",
+     33.732
+    ],
+    [
+     "drought",
+     33.872
+    ],
+    [
+     "in",
+     34.255
+    ],
+    [
+     "the",
+     34.348
+    ],
+    [
+     "fourteenth",
+     34.464
+    ],
+    [
+     "and",
+     34.963
+    ],
+    [
+     "fifteenth",
+     35.114
+    ],
+    [
+     "centuries",
+     35.613
+    ],
+    [
+     "broken",
+     36.635
+    ],
+    [
+     "by",
+     37.03
+    ],
+    [
+     "violent",
+     37.273
+    ],
+    [
+     "monsoons",
+     37.703
+    ]
+   ]
+  },
+  {
+   "id": "L09",
+   "t0": 38.885,
+   "dur": 4.46,
+   "sub": "Canals filled with sand, banks gave way, and the water machine failed.",
+   "words": [
+    [
+     "canals",
+     38.855
+    ],
+    [
+     "filled",
+     39.424
+    ],
+    [
+     "with",
+     39.703
+    ],
+    [
+     "sand",
+     39.9
+    ],
+    [
+     "banks",
+     40.515
+    ],
+    [
+     "gave",
+     40.898
+    ],
+    [
+     "way",
+     41.177
+    ],
+    [
+     "and",
+     41.827
+    ],
+    [
+     "the",
+     42.036
+    ],
+    [
+     "water",
+     42.152
+    ],
+    [
+     "machine",
+     42.454
+    ],
+    [
+     "failed",
+     42.86
+    ]
+   ]
+  },
+  {
+   "id": "L10",
+   "t0": 43.765,
+   "dur": 3.05,
+   "sub": "The royal court moved south. The temples stayed.",
+   "words": [
+    [
+     "the",
+     43.725
+    ],
+    [
+     "royal",
+     43.934
+    ],
+    [
+     "court",
+     44.271
+    ],
+    [
+     "moved",
+     44.573
+    ],
+    [
+     "south",
+     44.863
+    ],
+    [
+     "the",
+     45.583
+    ],
+    [
+     "temples",
+     45.757
+    ],
+    [
+     "stayed",
+     46.221
+    ]
+   ]
+  },
+  {
+   "id": "L11",
+   "t0": 47.235,
+   "dur": 3.95,
+   "sub": "The city around them vanished into the trees, until lasers found it again.",
+   "words": [
+    [
+     "the",
+     47.185
+    ],
+    [
+     "city",
+     47.406
+    ],
+    [
+     "around",
+     47.707
+    ],
+    [
+     "them",
+     48.009
+    ],
+    [
+     "vanished",
+     48.23
+    ],
+    [
+     "into",
+     48.694
+    ],
+    [
+     "the",
+     48.903
+    ],
+    [
+     "trees",
+     49.019
+    ],
+    [
+     "until",
+     49.53
+    ],
+    [
+     "lasers",
+     49.925
+    ],
+    [
+     "found",
+     50.401
+    ],
+    [
+     "it",
+     50.668
+    ],
+    [
+     "again",
+     50.772
+    ]
+   ]
+  }
+ ],
+ "end": 51.585,
+ "dur": 54.185
+}

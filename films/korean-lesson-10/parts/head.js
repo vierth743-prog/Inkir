@@ -1,4 +1,4 @@
-// "Learn Korean | Lesson 9 – Introduce Yourself in Korean (저는 … 입니다)" · Lemo-Opuscar Bauhaus Shapes, 1920×1080, 30 fps (TREATMENT.md).
+// "Learn Korean | Lesson 10 – Korean Numbers (일 이 삼, prices, phone numbers)" · Lemo-Opuscar Bauhaus Shapes, 1920×1080, 30 fps (TREATMENT.md).
 // One timeline (timeline.json, built from the ElevenLabs clips) drives every shape. Every syllable is built stroke by stroke;
 // a moving final consonant (batchim) is red and flies into the empty ㅇ seat of the next syllable. ?from=s starts later, ?subs=0 hides subtitles.
 const W = 1920, H = 1080, Q = new URLSearchParams(location.search), FROM = +(Q.get('from') || 0), TEX = Q.get('tex') !== '0';
@@ -7,7 +7,7 @@ const TL = await fetch('timeline.json').then(r => r.json());
 const SANS = 'Jost', KR = 'NotoSansKR', MIX = 'Jost, NotoSansKR';
 await Promise.all(['800 100px Jost', '600 40px Jost', '500 40px Jost', '300 100px Jost'].map(f => document.fonts.load(f)));
 await Promise.all(['700 100px NotoSansKR', '500 40px NotoSansKR', '600 40px NotoSansKR'].map(f => document.fonts.load(f,
-  'ㄱㄲㄳㄴㄵㄶㄷㄸㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅃㅄㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ가각간감갑개거겁겠계고과괜교구국그귿글금기까께꼬꽃나냉너녕노느는니님다단도드디따라람래료르름리림립마막만많맙머먹모묘무물뭐믄미민바박밖반받발밥방베뵙부블비빠사삼생서선세소손송수습시십싸쌍써씀아악안앞양어엄업에역연영예오옷외요우울웃워원유으은을음읍응읒읓읔읕읖읗의이인일임입있자잘장저제조좋죄주준즈지직집짜차찮채책처치침카캐커퀴키타탁티파페편피하학한함합해호회히')));
+  'ㄱㄲㄳㄴㄵㄶㄷㄸㄹㄺㄻㄼㄽㄾㄿㅀㅁㅂㅃㅄㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ가간감거공구귿기까나눤는니다둘디따라리마만미바받백번보부비빌빠사삼세셋숫습시십싸쌍아얼에역연영예오옷요원육은을음읍응읒읓읔읕읖읗이일자전주즈지짜차천치칠침카퀴키타터티파팔피하합호화히')));
 
 // ---------- palette: obangsaek, the five traditional Korean colours, given Bauhaus roles ----------
 const P = { paper: '#F7F4EC', red: '#D7383B', blue: '#2448A8', yel: '#F3BE2E', tint: '#DCE3EC', ink: '#1A2238', light: '#F7F4EC', grey: '#B9C2CF' };

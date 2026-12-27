@@ -20,7 +20,7 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - 2026-12-24: no backlog; no new Short (ElevenLabs still 19 credits).
 - 2026-12-25: no backlog; no new Short (ElevenLabs still 19 credits).
 - 2026-12-26: no backlog; no new Short (ElevenLabs still 19 credits).
-- 2026-12-27: no backlog; no new Short (ElevenLabs still 19 credits).
+- 2026-12-27: ElevenLabs credits are back. Made a new Short: **Angkor — "They Hid A Massive City In The Jungle"** (shadow-puppet style, 54 s, films/angkor/angkor.mp4, metadata in films/angkor/UPLOAD.md). **BACKLOG — NOT published**: waiting for the owner's approval (the trigger prompt is not approval). Target slot once approved: 18:31 America/New_York.
 
 ## Published
 | Date (UTC) | Video | Style | YouTube |
@@ -40,4 +40,4 @@ Channel: Vanished Eras (@vanished_eras, UCxT1BSEc9GOOsgIdYWQxXOA). Uploads go th
 - films/korean-lesson-1/korean-lesson-1.mp4 — Korean Lesson 1: made for the owner only. Never upload it.
 
 ## Topics and styles already used (do not repeat a topic; prefer a style not used recently)
-Mohenjo-daro (Blueprint) · Doggerland (3D Map Explainer) · Derinkuyu (Line-Art Cutaway) · Poverty Point (LiDAR Survey) · Çatalhöyük (Low-poly Isometric Island) · Korean lesson (Silkscreen Travel Poster) · Unfinished Obelisk, Aswan (Copperplate Engraving) · Nuraghi, Sardinia (Risograph Print) · Lothal, Gujarat (Woodcut Print) · Great Zimbabwe (Silhouette Rhythm)
+Mohenjo-daro (Blueprint) · Doggerland (3D Map Explainer) · Derinkuyu (Line-Art Cutaway) · Poverty Point (LiDAR Survey) · Çatalhöyük (Low-poly Isometric Island) · Korean lesson (Silkscreen Travel Poster) · Unfinished Obelisk, Aswan (Copperplate Engraving) · Nuraghi, Sardinia (Risograph Print) · Lothal, Gujarat (Woodcut Print) · Great Zimbabwe (Silhouette Rhythm) · Angkor (Shadow Puppetry)

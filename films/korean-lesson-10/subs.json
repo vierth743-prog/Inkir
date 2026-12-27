@@ -1,0 +1,597 @@
+[
+ {
+  "t0": 1.0,
+  "t1": 8.06,
+  "text": "You're at a market in Seoul. You point at a warm scarf and ask: eolmayeyo? How much is it?"
+ },
+ {
+  "t0": 7.86,
+  "t1": 9.66,
+  "text": "얼마예요? – eolmayeyo? (how much is it?)"
+ },
+ {
+  "t0": 9.1,
+  "t1": 11.12,
+  "text": "And the seller answers."
+ },
+ {
+  "t0": 10.92,
+  "t1": 12.757,
+  "text": "만 오천 원이에요. – man ocheon won-ieyo."
+ },
+ {
+  "t0": 12.857,
+  "t1": 16.877,
+  "text": "So, how much do you pay? By the end of this lesson, you'll know."
+ },
+ {
+  "t0": 17.177,
+  "t1": 23.637,
+  "text": "Welcome back to our Korean course! Last time you introduced yourself. Today: numbers."
+ },
+ {
+  "t0": 23.737,
+  "t1": 31.277,
+  "text": "Korean has two sets of numbers. Today you learn the first set, the Sino-Korean numbers, which came from Chinese."
+ },
+ {
+  "t0": 31.177,
+  "t1": 35.957,
+  "text": "You use them for prices, phone numbers and dates."
+ },
+ {
+  "t0": 36.157,
+  "t1": 37.957,
+  "text": "Let's start!"
+ },
+ {
+  "t0": 43.367,
+  "t1": 47.627,
+  "text": "Here are one to ten. Listen and repeat after each number."
+ },
+ {
+  "t0": 47.727,
+  "t1": 49.527,
+  "text": "일 – il (1)"
+ },
+ {
+  "t0": 50.187,
+  "t1": 51.987,
+  "text": "이 – i (2)"
+ },
+ {
+  "t0": 52.627,
+  "t1": 54.427,
+  "text": "삼 – sam (3)"
+ },
+ {
+  "t0": 55.177,
+  "t1": 56.977,
+  "text": "사 – sa (4)"
+ },
+ {
+  "t0": 57.597,
+  "t1": 59.397,
+  "text": "오 – o (5)"
+ },
+ {
+  "t0": 59.977,
+  "t1": 61.777,
+  "text": "육 – yuk (6)"
+ },
+ {
+  "t0": 62.547,
+  "t1": 64.347,
+  "text": "칠 – chil (7)"
+ },
+ {
+  "t0": 65.037,
+  "t1": 66.837,
+  "text": "팔 – pal (8)"
+ },
+ {
+  "t0": 67.567,
+  "t1": 69.367,
+  "text": "구 – gu (9)"
+ },
+ {
+  "t0": 70.057,
+  "t1": 71.857,
+  "text": "십 – sip (10)"
+ },
+ {
+  "t0": 72.477,
+  "t1": 79.697,
+  "text": "Careful with one and two. Il ends with an l sound. I is just the vowel."
+ },
+ {
+  "t0": 79.497,
+  "t1": 81.297,
+  "text": "일, 이 – il, i (1, 2)"
+ },
+ {
+  "t0": 83.287,
+  "t1": 93.467,
+  "text": "And four, sa, sounds just like the Sino-Korean word for death. That's why many Korean lifts show F instead of four!"
+ },
+ {
+  "t0": 93.767,
+  "t1": 96.747,
+  "text": "Now all ten in a row. Say them with me."
+ },
+ {
+  "t0": 96.647,
+  "t1": 105.237,
+  "text": "일, 이, 삼, 사, 오, 육, 칠, 팔, 구, 십 – il, i, sam, sa, o, yuk, chil, pal, gu, sip"
+ },
+ {
+  "t0": 105.537,
+  "t1": 109.537,
+  "text": "Your turn. Count from one to ten on your own!"
+ },
+ {
+  "t0": 120.337,
+  "t1": 125.637,
+  "text": "Here's the good news: bigger numbers are just building blocks."
+ },
+ {
+  "t0": 125.637,
+  "t1": 130.277,
+  "text": "Eleven is ten plus one: sip, il. Sibil."
+ },
+ {
+  "t0": 130.077,
+  "t1": 137.937,
+  "text": "Hear it? The ㅂ slides into the empty seat, just like in Lesson Seven. Si-bil."
+ },
+ {
+  "t0": 137.737,
+  "t1": 139.537,
+  "text": "십일 [시빌] – sibil (11)"
+ },
+ {
+  "t0": 140.887,
+  "t1": 146.187,
+  "text": "Twenty is two tens: i, sip. Isip."
+ },
+ {
+  "t0": 145.987,
+  "t1": 147.787,
+  "text": "이십 – isip (20)"
+ },
+ {
+  "t0": 147.107,
+  "t1": 152.207,
+  "text": "And twenty-five is two tens and a five: isibo."
+ },
+ {
+  "t0": 152.007,
+  "t1": 153.807,
+  "text": "이십오 [이시보] – isibo (25)"
+ },
+ {
+  "t0": 155.207,
+  "t1": 161.227,
+  "text": "One rule: ten alone is just sip. Never il-sip."
+ },
+ {
+  "t0": 161.327,
+  "t1": 163.237,
+  "text": "Listen and repeat."
+ },
+ {
+  "t0": 163.137,
+  "t1": 164.937,
+  "text": "삼십 – samsip (30)"
+ },
+ {
+  "t0": 166.337,
+  "t1": 168.137,
+  "text": "사십칠 – sasipchil (47)"
+ },
+ {
+  "t0": 169.687,
+  "t1": 171.487,
+  "text": "육십 – yuksip (60)"
+ },
+ {
+  "t0": 172.797,
+  "t1": 174.597,
+  "text": "구십구 – gusipgu (99)"
+ },
+ {
+  "t0": 176.107,
+  "t1": 180.517,
+  "text": "Now you. How do you say thirty-three? Say it first, then listen."
+ },
+ {
+  "t0": 183.817,
+  "t1": 185.617,
+  "text": "삼십삼 – samsipsam (33)"
+ },
+ {
+  "t0": 190.497,
+  "t1": 194.167,
+  "text": "Now the big ones. One hundred is baek."
+ },
+ {
+  "t0": 193.967,
+  "t1": 195.767,
+  "text": "백 – baek (100)"
+ },
+ {
+  "t0": 195.137,
+  "t1": 197.797,
+  "text": "One thousand is cheon."
+ },
+ {
+  "t0": 197.597,
+  "t1": 199.397,
+  "text": "천 – cheon (1,000)"
+ },
+ {
+  "t0": 199.227,
+  "t1": 203.167,
+  "text": "And ten thousand has its own word: man."
+ },
+ {
+  "t0": 202.967,
+  "t1": 204.767,
+  "text": "만 – man (10,000)"
+ },
+ {
+  "t0": 204.227,
+  "t1": 212.087,
+  "text": "This is the big surprise. English counts big numbers in thousands. Korean counts them in ten-thousands."
+ },
+ {
+  "t0": 211.987,
+  "t1": 217.287,
+  "text": "So fifty thousand is not fifty cheon. It's five man: oman."
+ },
+ {
+  "t0": 217.087,
+  "t1": 218.887,
+  "text": "오만 – oman (50,000)"
+ },
+ {
+  "t0": 220.227,
+  "t1": 227.547,
+  "text": "And just like ten, there's no il in front. A hundred is just baek. A thousand is just cheon."
+ },
+ {
+  "t0": 227.647,
+  "t1": 229.647,
+  "text": "Listen and repeat."
+ },
+ {
+  "t0": 229.547,
+  "t1": 231.347,
+  "text": "이백 – ibaek (200)"
+ },
+ {
+  "t0": 232.527,
+  "t1": 234.327,
+  "text": "삼천 – samcheon (3,000)"
+ },
+ {
+  "t0": 235.897,
+  "t1": 237.697,
+  "text": "이만 – iman (20,000)"
+ },
+ {
+  "t0": 238.977,
+  "t1": 240.777,
+  "text": "만 오천 – man ocheon (15,000)"
+ },
+ {
+  "t0": 247.137,
+  "t1": 252.117,
+  "text": "Korean money is the won. Just say the number, then won."
+ },
+ {
+  "t0": 251.917,
+  "t1": 253.717,
+  "text": "원 – won (Korean money)"
+ },
+ {
+  "t0": 253.047,
+  "t1": 260.107,
+  "text": "Here are the notes you'll use: cheon won, ocheon won, man won and oman won."
+ },
+ {
+  "t0": 260.207,
+  "t1": 269.107,
+  "text": "Listen to man won. The ㄴ slides across into won: ma-nwon."
+ },
+ {
+  "t0": 268.907,
+  "t1": 270.707,
+  "text": "만 원 [마눤] – man won (10,000 won)"
+ },
+ {
+  "t0": 272.167,
+  "t1": 278.977,
+  "text": "To ask the price, point and say: igeo eolmayeyo? How much is this?"
+ },
+ {
+  "t0": 278.777,
+  "t1": 280.577,
+  "text": "이거 얼마예요? – igeo eolmayeyo? (how much is this?)"
+ },
+ {
+  "t0": 282.357,
+  "t1": 285.737,
+  "text": "The answer ends with ieyo. It is."
+ },
+ {
+  "t0": 285.537,
+  "t1": 287.337,
+  "text": "삼천 원이에요 – samcheon won-ieyo (it's 3,000 won)"
+ },
+ {
+  "t0": 289.237,
+  "t1": 293.657,
+  "text": "Now back to the market. The seller said: man ocheon won-ieyo."
+ },
+ {
+  "t0": 293.457,
+  "t1": 300.677,
+  "text": "Man is ten thousand. Ocheon is five thousand. Fifteen thousand won!"
+ },
+ {
+  "t0": 300.477,
+  "t1": 302.277,
+  "text": "만 오천 원이에요 – man ocheon won-ieyo (it's 15,000 won)"
+ },
+ {
+  "t0": 309.027,
+  "t1": 314.487,
+  "text": "Phone numbers are read one digit at a time, with these same numbers."
+ },
+ {
+  "t0": 314.387,
+  "t1": 317.607,
+  "text": "Zero in a phone number is gong."
+ },
+ {
+  "t0": 317.407,
+  "t1": 319.207,
+  "text": "공 – gong (0 in phone numbers)"
+ },
+ {
+  "t0": 318.796,
+  "t1": 324.156,
+  "text": "In maths, zero is yeong. But for phones, say gong."
+ },
+ {
+  "t0": 324.256,
+  "t1": 327.876,
+  "text": "Korean mobile numbers start with gong il gong."
+ },
+ {
+  "t0": 327.676,
+  "t1": 329.476,
+  "text": "공일공 – gong-il-gong (010)"
+ },
+ {
+  "t0": 330.996,
+  "t1": 335.806,
+  "text": "Here's a whole number. Many Koreans say e for the dash."
+ },
+ {
+  "t0": 335.606,
+  "t1": 338.192,
+  "text": "공일공에 이삼사오에 육칠팔구 – gong-il-gong-e i-sam-sa-o-e yuk-chil-pal-gu"
+ },
+ {
+  "t0": 338.692,
+  "t1": 341.722,
+  "text": "Once more. This time, say it along with me."
+ },
+ {
+  "t0": 341.522,
+  "t1": 344.108,
+  "text": "공일공에 이삼사오에 육칠팔구 – 010-2345-6789"
+ },
+ {
+  "t0": 347.708,
+  "t1": 352.288,
+  "text": "Now you. Say your own phone number in Korean!"
+ },
+ {
+  "t0": 363.288,
+  "t1": 368.418,
+  "text": "Let's go shopping! You're back at the market. Listen and follow."
+ },
+ {
+  "t0": 369.318,
+  "t1": 371.118,
+  "text": "YOU: 이거 얼마예요? – igeo eolmayeyo?"
+ },
+ {
+  "t0": 371.798,
+  "t1": 373.598,
+  "text": "SELLER: 만 오천 원이에요 – man ocheon won-ieyo"
+ },
+ {
+  "t0": 374.448,
+  "t1": 376.248,
+  "text": "YOU: 이거는요? – igeoneunyo?"
+ },
+ {
+  "t0": 376.778,
+  "t1": 378.578,
+  "text": "SELLER: 오천 원이에요 – ocheon won-ieyo"
+ },
+ {
+  "t0": 379.439,
+  "t1": 381.239,
+  "text": "YOU: 이거 주세요 – igeo juseyo"
+ },
+ {
+  "t0": 381.659,
+  "t1": 383.459,
+  "text": "SELLER: 감사합니다 – gamsahamnida"
+ },
+ {
+  "t0": 383.289,
+  "t1": 387.619,
+  "text": "Two prices, and you bought the cheaper one. Now you!"
+ },
+ {
+  "t0": 388.119,
+  "t1": 392.139,
+  "text": "Your turn. Read the task, say it first, then listen and check."
+ },
+ {
+  "t0": 393.039,
+  "t1": 395.059,
+  "text": "Say: seven."
+ },
+ {
+  "t0": 398.159,
+  "t1": 399.959,
+  "text": "칠 – chil"
+ },
+ {
+  "t0": 399.949,
+  "t1": 401.749,
+  "text": "Say: eleven."
+ },
+ {
+  "t0": 404.829,
+  "t1": 406.629,
+  "text": "십일 – sibil"
+ },
+ {
+  "t0": 406.779,
+  "t1": 409.439,
+  "text": "Say: forty-seven."
+ },
+ {
+  "t0": 412.539,
+  "t1": 414.339,
+  "text": "사십칠 – sasipchil"
+ },
+ {
+  "t0": 414.689,
+  "t1": 416.629,
+  "text": "Say: one hundred."
+ },
+ {
+  "t0": 419.729,
+  "t1": 421.529,
+  "text": "백 – baek"
+ },
+ {
+  "t0": 421.499,
+  "t1": 423.759,
+  "text": "Say: twenty thousand."
+ },
+ {
+  "t0": 426.859,
+  "t1": 428.659,
+  "text": "이만 – iman"
+ },
+ {
+  "t0": 428.739,
+  "t1": 431.079,
+  "text": "Ask: how much is this?"
+ },
+ {
+  "t0": 434.179,
+  "t1": 435.979,
+  "text": "이거 얼마예요? – igeo eolmayeyo?"
+ },
+ {
+  "t0": 436.559,
+  "t1": 440.499,
+  "text": "Read the start of a phone number: 010."
+ },
+ {
+  "t0": 443.599,
+  "t1": 445.399,
+  "text": "공일공 – gong-il-gong"
+ },
+ {
+  "t0": 445.319,
+  "t1": 449.449,
+  "text": "Great! Today, try counting everything you see in Korean."
+ },
+ {
+  "t0": 455.149,
+  "t1": 457.219,
+  "text": "Let's test what you learned!"
+ },
+ {
+  "t0": 457.519,
+  "t1": 460.879,
+  "text": "Question one: what number is pal?"
+ },
+ {
+  "t0": 465.379,
+  "t1": 467.949,
+  "text": "Eight! Pal is eight."
+ },
+ {
+  "t0": 468.749,
+  "t1": 471.969,
+  "text": "Question two: how do you say ten thousand?"
+ },
+ {
+  "t0": 476.469,
+  "t1": 480.799,
+  "text": "Man! Korean counts big numbers in ten-thousands."
+ },
+ {
+  "t0": 480.499,
+  "t1": 482.299,
+  "text": "만 – man (10,000)"
+ },
+ {
+  "t0": 482.259,
+  "t1": 485.719,
+  "text": "Question three. Listen. What's the price?"
+ },
+ {
+  "t0": 485.619,
+  "t1": 487.419,
+  "text": "?"
+ },
+ {
+  "t0": 491.219,
+  "t1": 494.189,
+  "text": "Three thousand won! Samcheon won."
+ },
+ {
+  "t0": 494.989,
+  "t1": 498.969,
+  "text": "Last one. In a phone number, zero is..."
+ },
+ {
+  "t0": 503.469,
+  "t1": 506.039,
+  "text": "Gong! Gong il gong."
+ },
+ {
+  "t0": 510.639,
+  "t1": 517.029,
+  "text": "Great job! Now you can count to ninety-nine, say big numbers, prices and phone numbers."
+ },
+ {
+  "t0": 517.129,
+  "t1": 523.789,
+  "text": "So next time a seller says man ocheon won-ieyo, you'll know: fifteen thousand won."
+ },
+ {
+  "t0": 523.989,
+  "t1": 533.019,
+  "text": "In our next lesson: the second set of numbers, native Korean! Hana, dul, set. For counting things and saying your age."
+ },
+ {
+  "t0": 533.119,
+  "t1": 539.669,
+  "text": "Don't forget to subscribe, like this video, and join us for Lesson Eleven. Gamsahamnida!"
+ }
+]
